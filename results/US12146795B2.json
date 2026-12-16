@@ -1,0 +1,697 @@
+{
+  "patent_id": "US12146795B2",
+  "model": "gpt-5.4-mini",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "array sensor",
+      "thermal monitor",
+      "two-dimensional image",
+      "pixels",
+      "cells",
+      "zones",
+      "monitored component",
+      "plurality of monitored components",
+      "controller",
+      "heating device",
+      "cooling device",
+      "temperature control device",
+      "array sensor controller",
+      "power source",
+      "data processor",
+      "benchmark temperature data",
+      "substrate processing system",
+      "processing chamber",
+      "power source for processing chamber",
+      "plasma-based processing tool",
+      "showerhead electrode",
+      "substrate-support assembly",
+      "electrostatic chuck (ESC)",
+      "heating elements",
+      "substrate",
+      "gas line",
+      "gas source",
+      "RF power source",
+      "vacuum pump",
+      "fan",
+      "solid-state relay (SSR) controller",
+      "remote solid-state relay (SSR) controller",
+      "EtherCAT-type architecture",
+      "local power source",
+      "IR array sensor",
+      "remote array sensor PCBs",
+      "connector board",
+      "infrared heat",
+      "RF box",
+      "printed circuit board (PCB)",
+      "machine",
+      "hardware processor",
+      "main memory",
+      "static memory",
+      "mass storage device",
+      "network interface device"
+    ],
+    "relationships": [
+      {
+        "source": "array sensor",
+        "relation": "generates",
+        "target": "two-dimensional image"
+      },
+      {
+        "source": "two-dimensional image",
+        "relation": "includes",
+        "target": "pixels"
+      },
+      {
+        "source": "pixels",
+        "relation": "are indicative of",
+        "target": "temperature of a monitored component"
+      },
+      {
+        "source": "two-dimensional image",
+        "relation": "includes",
+        "target": "zones"
+      },
+      {
+        "source": "zones",
+        "relation": "correspond to",
+        "target": "monitored component"
+      },
+      {
+        "source": "zones",
+        "relation": "include",
+        "target": "pixels"
+      },
+      {
+        "source": "controller",
+        "relation": "controls",
+        "target": "heating device"
+      },
+      {
+        "source": "controller",
+        "relation": "controls",
+        "target": "cooling device"
+      },
+      {
+        "source": "heating device",
+        "relation": "adjusts temperature of",
+        "target": "monitored component"
+      },
+      {
+        "source": "cooling device",
+        "relation": "adjusts temperature of",
+        "target": "monitored component"
+      },
+      {
+        "source": "array sensor controller",
+        "relation": "communicates with",
+        "target": "array sensor"
+      },
+      {
+        "source": "array sensor controller",
+        "relation": "communicates with",
+        "target": "controller"
+      },
+      {
+        "source": "array sensor controller",
+        "relation": "is activated by",
+        "target": "power source"
+      },
+      {
+        "source": "data derived from zones",
+        "relation": "is transmitted as feedback to",
+        "target": "data processor"
+      },
+      {
+        "source": "data processor",
+        "relation": "compares feedback data against",
+        "target": "benchmark temperature data"
+      },
+      {
+        "source": "substrate processing system",
+        "relation": "comprises",
+        "target": "processing chamber"
+      },
+      {
+        "source": "substrate processing system",
+        "relation": "comprises",
+        "target": "power source for processing chamber"
+      },
+      {
+        "source": "substrate processing system",
+        "relation": "comprises",
+        "target": "temperature control system"
+      },
+      {
+        "source": "temperature control system",
+        "relation": "comprises",
+        "target": "array sensor"
+      },
+      {
+        "source": "temperature control system",
+        "relation": "comprises",
+        "target": "controller"
+      },
+      {
+        "source": "temperature control system",
+        "relation": "comprises",
+        "target": "array sensor controller"
+      },
+      {
+        "source": "processing chamber",
+        "relation": "includes",
+        "target": "showerhead electrode"
+      },
+      {
+        "source": "processing chamber",
+        "relation": "includes",
+        "target": "substrate-support assembly"
+      },
+      {
+        "source": "substrate-support assembly",
+        "relation": "comprises",
+        "target": "electrostatic chuck (ESC)"
+      },
+      {
+        "source": "substrate-support assembly",
+        "relation": "includes",
+        "target": "heating elements"
+      },
+      {
+        "source": "gas line",
+        "relation": "supplies process gases to",
+        "target": "showerhead electrode"
+      },
+      {
+        "source": "gas source",
+        "relation": "is coupled to",
+        "target": "gas line"
+      },
+      {
+        "source": "RF power source",
+        "relation": "is coupled to",
+        "target": "showerhead electrode"
+      },
+      {
+        "source": "RF power source",
+        "relation": "is coupled to",
+        "target": "substrate-support assembly"
+      },
+      {
+        "source": "vacuum pump",
+        "relation": "evacuates",
+        "target": "processing chamber"
+      },
+      {
+        "source": "array sensor",
+        "relation": "detects",
+        "target": "infrared heat"
+      },
+      {
+        "source": "fan",
+        "relation": "is controlled by",
+        "target": "array sensor temperature monitoring system"
+      },
+      {
+        "source": "remote solid-state relay (SSR) controller",
+        "relation": "performs",
+        "target": "heating and/or cooling operations"
+      },
+      {
+        "source": "EtherCAT-type architecture",
+        "relation": "allows",
+        "target": "direct real-time communication between sensors and controllers"
+      },
+      {
+        "source": "array sensor controller",
+        "relation": "supports",
+        "target": "EtherCAT Core PCB"
+      },
+      {
+        "source": "array sensor controller",
+        "relation": "supports direct mounting of",
+        "target": "IR array sensor"
+      },
+      {
+        "source": "remote array sensor PCBs",
+        "relation": "are connected to",
+        "target": "connector board"
+      },
+      {
+        "source": "single two-dimensional image",
+        "relation": "is divided into",
+        "target": "zones"
+      },
+      {
+        "source": "zones",
+        "relation": "are associated with",
+        "target": "size area or location of component"
+      },
+      {
+        "source": "zones",
+        "relation": "are associated with",
+        "target": "controller"
+      },
+      {
+        "source": "single two-dimensional image",
+        "relation": "provides temperature data for",
+        "target": "plurality of controllers"
+      },
+      {
+        "source": "temperature data",
+        "relation": "is used to control",
+        "target": "multiple temperature control devices"
+      },
+      {
+        "source": "temperature data",
+        "relation": "is used to generate",
+        "target": "warnings or errors"
+      },
+      {
+        "source": "monitored component",
+        "relation": "may be represented in",
+        "target": "two-dimensional image"
+      },
+      {
+        "source": "image pixels",
+        "relation": "may correspond to",
+        "target": "physical location of component"
+      },
+      {
+        "source": "image pixels",
+        "relation": "may correspond to",
+        "target": "temperature of component"
+      }
+    ],
+    "inventive_features": [
+      "Using a single array sensor to generate a two-dimensional thermal image for monitoring temperature over an area rather than a single point",
+      "Dividing the two-dimensional image into zones so different components or thermal areas can be monitored and controlled separately",
+      "Using temperature data from one zoned two-dimensional image to control multiple heating or cooling devices or controllers",
+      "Generating feedback from zone-derived temperature data and comparing it against benchmark thermal fingerprint data",
+      "Allowing reconfiguration of zone-to-component or zone-to-controller associations without hardware changes",
+      "Enabling non-contact temperature monitoring and control in high-EMI or RF environments"
+    ],
+    "optional_features": [
+      "Zones may be mosaiced or combined to monitor a larger region",
+      "Each zone may include pixels associated with a specific component or specific thermal area",
+      "A zone may be associated with a controller, component size, area, or location",
+      "Feedback data may be transmitted to a data processor included in at least one controller",
+      "The controller may control a fan, cooling water switch, or other temperature control device",
+      "An adjustable emissivity value may be associated with each pixel or cell",
+      "The array sensor controller may process zone data to find the hottest pixel using a 'find max' command",
+      "The system may include EtherCAT-type architecture",
+      "The array sensor controller may support an EtherCAT Core PCB and direct mounting of IR array sensors",
+      "Remote array sensor PCBs may connect to a connector board",
+      "The monitored system may be a plasma-based processing tool or a PCB",
+      "The component may be a component in a substrate processing system such as an RF box or substrate-support assembly"
+    ]
+  },
+  "baseline_claim": "1. A method of controlling temperature in a monitored system, the method comprising: generating, by an array sensor, a two-dimensional image including a plurality of pixels indicative of temperature of a component; dividing the two-dimensional image into one or more zones, each zone corresponding to at least a portion of the component; processing data derived from at least one of the one or more zones to generate input data for a controller; and operating the controller to adjust a temperature of the component based on the input data.",
+  "structured_claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone corresponds to a respective monitored component or a respective thermal area of a monitored component; processing temperature data derived from the plurality of zones to generate control input data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+  "optimized_claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers, wherein the data processor compares the feedback against benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone corresponds to a respective monitored component or a respective thermal area of a monitored component; processing temperature data derived from the plurality of zones to generate control input data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.87,
+        "detectability": 0.72,
+        "fidelity": 0.84,
+        "abstraction_risk": 0.23,
+        "complexity": 0.29,
+        "unsupported_features": [
+          "The claim expressly requires that each zone correspond to a respective monitored component or respective thermal area, which is supported but narrower than some disclosure variants allowing association by size, area, or location and association with controllers rather than only components.",
+          "The claim recites a plurality of temperature control devices, which is supported in the disclosure, but it omits the disclosed examples of specific device types and controller architectures (fan, cooling water switch, SSR, EtherCAT)."
+        ],
+        "missing_features": [
+          "The disclosure supports zones being associated with a controller, not only with a monitored component or thermal area.",
+          "The disclosure supports feedback being transmitted to a data processor and compared against benchmark temperature data.",
+          "The disclosure supports a single image controlling multiple controllers/devices, including reconfiguration of zone-to-component mappings without hardware changes.",
+          "The disclosure supports non-contact monitoring in high-EMI/RF environments, but the claim omits this context.",
+          "The disclosure supports optional hottest-pixel / 'find max' processing within a zone.",
+          "The disclosure supports that the array sensor controller is activated by a power source and communicates with both the array sensor and controller."
+        ],
+        "feedback": [
+          "Consider adding explicit support for zone-to-controller association, not just zone-to-component/thermal-area mapping.",
+          "If preserving the core fingerprinting aspect is important, add feedback comparison against benchmark temperature data.",
+          "Clarify antecedent basis for 'at least one of the monitored components' and 'plurality of temperature control devices' if intended to mean multiple separate devices controlled from one image.",
+          "Consider adding the array sensor controller and power source limitation if you want closer alignment with the disclosed system architecture.",
+          "If broader coverage is desired, replace 'each zone corresponds to a respective monitored component or thermal area' with wording that also covers association by size, area, location, or controller."
+        ]
+      },
+      "utility": 0.7816666666666666,
+      "accepted": true,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 1,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers; comparing, by the data processor, the feedback against benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.7,
+        "novelty": 0.9,
+        "detectability": 0.75,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.35,
+        "complexity": 0.45,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly recite that the array sensor controller is activated by a power source and in communication with both the array sensor and the controller.",
+          "The claim omits the disclosed flexibility/reconfigurability aspect that zone-to-component or zone-to-controller associations can change without hardware changes.",
+          "The claim does not expressly state that the system can generate a thermal fingerprint or establish an operational benchmark over time beyond the generic benchmark comparison.",
+          "The claim does not clearly recite non-contact or high-EMI/RF environment operation, which is a notable disclosed use context.",
+          "The claim does not recite that the zones may be mosaiced or combined to monitor a larger region.",
+          "The claim does not expressly include the option that each zone contains pixels associated with a specific component or specific thermal area, rather than only saying each zone is associated with one of those things."
+        ],
+        "feedback": [
+          "Clarify antecedent basis by introducing 'the plurality of controllers' and 'the data processor' in a tighter structural order, or rewrite to keep the claim in standard system-method sequence.",
+          "Consider separating the feedback/comparison step from the control step more cleanly to improve readability and reduce result-oriented phrasing.",
+          "If preserving more disclosure, add the array sensor controller/power source linkage and the reconfigurable zone mapping feature.",
+          "If broadening while preserving core inventiveness, replace the repeated 'respective monitored component, respective thermal area, or controller' wording with a more concise zone-mapping limitation and optionally add dependent claims for the alternatives.",
+          "Consider reciting 'single two-dimensional image' once, then using 'the image' thereafter to reduce repetition.",
+          "If detectability is important, anchor the claim to observable outputs such as zone-level temperature values, controller outputs, or benchmark comparison results."
+        ]
+      },
+      "utility": 0.7216666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 2,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a respective controller; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor; comparing, by the data processor, the feedback to benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.86,
+        "detectability": 0.74,
+        "fidelity": 0.77,
+        "abstraction_risk": 0.22,
+        "complexity": 0.34,
+        "unsupported_features": [
+          "'transmitting the temperature data derived from the plurality of zones as feedback to a data processor' is not expressly tied to a specific controller/data path in the disclosed embodiments beyond general feedback processing",
+          "'comparing, by the data processor, the feedback to benchmark temperature data' is supported in the disclosure, but the claim does not specify the benchmark/fingerprint context or how comparison affects control",
+          "'controlling ... at least one heating device or cooling device ... wherein ... used as feedback for controlling a plurality of temperature control devices' could be read to require multi-device closed-loop control; the disclosure supports this generally but not with detailed control logic in the claim",
+          "'respective controller' association for each zone is optional in the disclosure, but the claim presents it as part of the mandatory zoned-dividing step"
+        ],
+        "missing_features": [
+          "Single array sensor as the sole thermal monitor is not explicitly recited as the key hardware simplification",
+          "Non-contact / high-EMI or RF environment context is omitted",
+          "Reconfiguration of zone-to-component or zone-to-controller associations without hardware changes is omitted",
+          "Plurality of controllers and/or plurality of temperature control devices are not explicitly structured as separate elements with their own controllers",
+          "Specific examples such as IR array sensor, EtherCAT-type architecture, or hot-spot ('find max') processing are omitted",
+          "Benchmark thermal fingerprinting over time is only broadly captured, not the monitoring/fingerprint aspect"
+        ],
+        "feedback": [
+          "Clarify whether each zone maps to a component, thermal area, or controller in the alternative, and avoid implying all three simultaneously if not intended.",
+          "Tighten the feedback/control chain: specify whether zone-derived data is compared to benchmark data before or after generating control input, and how that comparison influences control.",
+          "If the inventive emphasis is the single array sensor enabling multi-device control, recite that the plurality of temperature control devices are controlled from a single two-dimensional image generated by the array sensor.",
+          "Consider reciting that the controller is in communication with both the array sensor and the data processor, if that is important to the intended architecture.",
+          "If you want stronger disclosure alignment, add the optional but core-supported concepts of reconfigurable zone assignment and non-contact monitoring in EMI/RF environments.",
+          "Reduce breadth only if needed for enablement; otherwise the claim is reasonably broad and mostly faithful, but it would benefit from clearer antecedent and operational sequencing."
+        ]
+      },
+      "utility": 0.755,
+      "accepted": false,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 3,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone corresponds to a respective monitored component, a respective thermal area of a monitored component, or a controller associated with a monitored component; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor; comparing, by the data processor, the feedback to benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.93,
+        "detectability": 0.78,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.18,
+        "complexity": 0.34,
+        "unsupported_features": [
+          "'transmitting the temperature data derived from the plurality of zones as feedback to a data processor' is only explicitly disclosed in some examples tied to controller software, not as a universal step in every method embodiment",
+          "'controlling ... at least one heating device or cooling device ... based on the control input data' is supported generally, but the claim ties it to a specific data flow not always spelled out in that exact order",
+          "'the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image' is supported in substance, but the exact phrasing 'used as feedback' and 'from the single two-dimensional image' is more of a synthesis than a verbatim disclosure"
+        ],
+        "missing_features": [
+          "Explicit mention that the array sensor controller is activated by a power source and in communication with both the array sensor and controller",
+          "Explicit recitation that the two-dimensional image may represent the component or that pixels/cells may correspond to physical locations of the component",
+          "Reconfiguration without hardware changes of zone-to-component or zone-to-controller associations",
+          "Optional but disclosure-supported details such as EtherCAT-type architecture, local power source, IR array sensor, or benchmark thermal fingerprint language"
+        ],
+        "feedback": [
+          "The claim captures the core inventive concept well: a single array sensor producing a zoned thermal image used to control multiple thermal devices/components.",
+          "To improve fidelity, consider adding the array sensor controller and its communication/power relationships, since those are central in the disclosure's system architecture and method examples.",
+          "If you want stronger support, align the feedback/comparison step more closely with the disclosed 'thermal fingerprint' or benchmark temperature data language.",
+          "Consider simplifying the final clause to avoid redundancy: 'controlling ... based on the control input data' already implies the zoned image data is being used as feedback.",
+          "The claim is reasonably concrete and detectable, but 'respective thermal area of a monitored component' and 'controller associated with a monitored component' could be tightened for antecedent clarity and consistency with the spec's zone/component association examples."
+        ]
+      },
+      "utility": 0.8016666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 4,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers; comparing, by the data processor, the feedback against benchmark temperature data; and controlling, with the controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.95,
+        "detectability": 0.7,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.28,
+        "complexity": 0.42,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly recite that the array sensor controller is activated by a power source.",
+          "The claim does not expressly recite that the two-dimensional image may represent a thermal fingerprint or that zone data is compared to a fingerprint benchmark over time.",
+          "The claim does not expressly recite reconfiguration of zone-to-component or zone-to-controller associations without hardware changes.",
+          "The claim does not explicitly recite that the array sensor controller itself processes the zone data or supports an EtherCAT-type architecture.",
+          "The claim does not expressly recite that the array sensor is infrared/IR or that the environment is high-EMI/RF/non-contact."
+        ],
+        "feedback": [
+          "Tighten antecedent basis by introducing 'the controller' before later use, or use 'a controller' consistently if multiple controllers are intended.",
+          "Consider clarifying whether 'plurality of controllers' refers to the same controller(s) that receive feedback and control the heating/cooling devices.",
+          "If you want stronger disclosure alignment, add the array sensor controller/power source relationship and optionally the benchmark/fingerprint language.",
+          "The phrase 'temperature data derived from the plurality of zones' is acceptable, but could be simplified to improve readability by specifying whether the data is processed zone-by-zone or aggregated.",
+          "If detecting observability matters, consider reciting observable outputs such as generated control signals, feedback transmission, or benchmark comparison results."
+        ]
+      },
+      "utility": 0.7416666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 5,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones; associating at least one zone of the plurality of zones with at least one of a monitored component, a thermal area of the monitored component, a controller, or a size, area, or location of the monitored component; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor; comparing, by the data processor, the feedback to benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.9,
+        "detectability": 0.76,
+        "fidelity": 0.83,
+        "abstraction_risk": 0.22,
+        "complexity": 0.37,
+        "unsupported_features": [
+          "'dividing the two-dimensional image into a plurality of zones' is disclosed, but the claim does not specify how zones are defined or assigned",
+          "'processing temperature data derived from the plurality of zones to generate control input data' is supported generally, but the specific processing logic is not disclosed",
+          "'transmitting the temperature data derived from the plurality of zones as feedback to a data processor' is supported, but the claim omits the disclosed possibility that the processor may be included in at least one controller",
+          "'controlling ... at least one heating device or cooling device' is supported, but the claim does not recite examples such as fan, cooling water switch, or SSR controller",
+          "'using the temperature data derived from the plurality of zones ... for controlling a plurality of temperature control devices from the single two-dimensional image' is broadly supported, but 'plurality of temperature control devices' is not explicitly tied to separately associated zones/controllers in the disclosure"
+        ],
+        "missing_features": [
+          "The claim omits the disclosed ability to reconfigure zone-to-component or zone-to-controller associations without hardware changes",
+          "The claim omits the disclosed single-image basis for controlling multiple controllers with distinct zone associations",
+          "The claim omits optional but disclosed details such as a representation of the monitored component in the image",
+          "The claim omits the disclosed 'find max' or hottest-pixel processing approach",
+          "The claim omits benchmark/fingerprint language tied to operational health monitoring over time",
+          "The claim omits non-contact / high-EMI or RF environment context that is a core disclosed use case"
+        ],
+        "feedback": [
+          "Clarify the zone association relationship by stating that each zone corresponds to a component, thermal area, controller, or component location, if that is intended",
+          "Consider reciting that the feedback and benchmark comparison support fingerprint-based monitoring or error generation, if preserving that aspect is important",
+          "If multi-device control is central, expressly state that different zones drive different respective temperature control devices or controllers",
+          "Add a reconfigurability limitation only if you want to preserve the disclosed flexibility; otherwise keep it out for breadth",
+          "Tighten antecedent basis by using consistent terms such as 'the monitored component' after initial introduction, and consider whether 'at least one monitored component' should remain singular or be converted to 'a plurality of monitored components' for clarity",
+          "If detectability is important, consider adding observable implementation details such as zone-to-controller mapping, controller outputs, or specific temperature control device types"
+        ]
+      },
+      "utility": 0.7800000000000001,
+      "accepted": false,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 6,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones; associating each zone of the plurality of zones with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers; comparing, by the data processor, the feedback with benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.42,
+        "novelty": 0.94,
+        "detectability": 0.68,
+        "fidelity": 0.76,
+        "abstraction_risk": 0.38,
+        "complexity": 0.57,
+        "unsupported_features": [
+          "'plurality of controllers' is introduced, but the claim does not clearly require or structurally define how many controllers exist or how they are separately used",
+          "'processing temperature data derived from the plurality of zones to generate control input data' is not explicitly described as a separate disclosed inventive step and may be broader functional language",
+          "'transmitting the temperature data derived from the plurality of zones as feedback to a data processor included in at least one controller' partially supports the disclosure, but the 'included in at least one controller' formulation is awkward and not clearly anchored",
+          "'controlling... at least one heating device or cooling device... based on the control input data' is supported generally, but the claim does not specify a fan, heater, cooling water switch, or SSR arrangement disclosed in examples",
+          "'used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image' is somewhat result-oriented and not directly tied to a specific disclosed control architecture"
+        ],
+        "missing_features": [
+          "No express recitation that the array sensor controller is activated by a power source and in communication with both the array sensor and the controller",
+          "No express mention of a single array sensor providing non-contact monitoring in a high-EMI/RF or substrate-processing environment, which is a core contextual disclosure",
+          "No explicit recitation that zones may be reconfigured without hardware changes, which is a notable disclosed advantage",
+          "No explicit benchmark/fingerprint characterization beyond general benchmark temperature data comparison",
+          "No recitation of zone pixels or cells being associated with specific components, specific thermal areas, or zone-to-controller mapping in a more concrete structural way",
+          "No recitation of the controller being a remote solid-state relay controller, EtherCAT architecture, or other disclosed implementation details"
+        ],
+        "feedback": [
+          "Tighten the claim around the disclosed system architecture: recite the array sensor controller, its communication with the array sensor and controller, and optionally the power source if desired for fidelity.",
+          "Replace the broad 'processing temperature data' and 'control input data' language with more concrete disclosed steps, such as zone-specific temperature values being mapped to controller outputs or control signals.",
+          "If the invention emphasis is the zoned single-image approach, keep the zone-to-component/controller association but consider adding that the associations are configurable or reconfigurable without hardware changes.",
+          "Clarify antecedent basis and structure by introducing 'the plurality of zones' consistently and by specifying whether feedback is transmitted to one controller or multiple controllers.",
+          "Consider adding one or two core disclosed context limitations, such as non-contact IR array sensing or use in a substrate processing/RF environment, if broader support is not needed.",
+          "Remove or simplify the final clause if unnecessary, because it overlaps with earlier limitations and adds length without much additional technical meaning."
+        ]
+      },
+      "utility": 0.6416666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7816666666666666
+    },
+    {
+      "iteration": 7,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers; processing temperature data derived from the plurality of zones to generate control input data; transmitting the temperature data derived from the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers, wherein the data processor compares the feedback against benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.92,
+        "detectability": 0.78,
+        "fidelity": 0.81,
+        "abstraction_risk": 0.22,
+        "complexity": 0.24,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicitly recite that the array sensor is used for non-contact monitoring in high-EMI/RF environments, if that is intended as a core use case.",
+          "Explicitly recite the ability to reconfigure zone-to-component or zone-to-controller associations without hardware changes, if that is intended as a core inventive feature.",
+          "Clarify whether the controller controls multiple temperature control devices or only at least one device, to better match the disclosed multi-device control concept.",
+          "If important, recite that the zones may be mosaiced or combined to cover a larger region.",
+          "If important, recite that the array sensor controller may process zone data such as finding a hottest pixel or zone maximum."
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the disclosure and captures the main zoned-array-sensor feedback/control concept.",
+          "Consider simplifying the final clause: 'wherein the temperature data derived from the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image' is somewhat redundant with earlier limitations.",
+          "Improve antecedent clarity by using a consistent term for the monitored target: 'monitored component' versus 'at least one of the monitored components'.",
+          "Consider specifying 'plurality of temperature control devices' earlier if that is a required system aspect, rather than leaving it only in the final clause.",
+          "If you want stronger support and better detectability, add concrete examples of the control devices (fan, heater, cooling water switch) or keep them in dependent claims.",
+          "The phrase 'temperature data derived from the plurality of zones' is sufficiently supported, but could be tightened to 'temperature data for each zone' for clearer structure and easier verification."
+        ]
+      },
+      "utility": 0.7983333333333333,
+      "accepted": true,
+      "accepted_utility": 0.7983333333333333
+    },
+    {
+      "iteration": 8,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers, and wherein the association is reconfigurable without hardware changes; processing temperature data for each zone to generate control input data, wherein the processing includes identifying a hottest pixel or a zone maximum within at least one zone; transmitting the temperature data for each zone as feedback to a data processor included in at least one controller of the plurality of controllers, wherein the data processor compares the feedback against benchmark temperature data; and controlling, with a controller in communication with the array sensor, a plurality of temperature control devices including at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the array sensor is used for non-contact monitoring in a high electromagnetic interference or radio frequency environment.",
+      "scores": {
+        "breadth": 0.68,
+        "novelty": 0.9,
+        "detectability": 0.74,
+        "fidelity": 0.63,
+        "abstraction_risk": 0.22,
+        "complexity": 0.41,
+        "unsupported_features": [
+          "The association is reconfigurable without hardware changes",
+          "Processing includes identifying a hottest pixel or a zone maximum within at least one zone",
+          "Transmitting the temperature data for each zone as feedback to a data processor included in at least one controller",
+          "Controller in communication with the array sensor controls a plurality of temperature control devices",
+          "Use in a high electromagnetic interference or radio frequency environment as a method limitation"
+        ],
+        "missing_features": [
+          "Explicitly reciting an array sensor controller activated by a power source and in communication with the array sensor and controller",
+          "Expressly stating that the two-dimensional image can include one or more zones rather than requiring a plurality of zones",
+          "Clarifying that each zone may correspond to a component, size, area, or location of a component, not only a monitored component or controller",
+          "Including the substrate-processing-system context if intended as part of the core disclosure",
+          "Including the ability to use a single two-dimensional image to control multiple controllers/devices, if that is meant to be central"
+        ],
+        "feedback": [
+          "Tighten antecedent basis and terminology: introduce 'the array sensor,' 'the controller,' and 'the data processor' before later references, and keep 'monitored component' vs. 'at least one monitored component' consistent.",
+          "Consider replacing the absolute 'reconfigurable without hardware changes' with softer language such as 'reconfigurable in software' or 'reconfigurable by reassignment of zones,' if supported in the spec.",
+          "If the hottest-pixel/zone-maximum feature is important, specify the operational step more clearly, e.g., 'determining a maximum temperature pixel in each zone' or 'selecting a hottest pixel value from each zone.'",
+          "The clause 'transmitting the temperature data for each zone as feedback to a data processor included in at least one controller' is somewhat awkward; consider separating transmission and comparison into distinct steps for cleaner claim structure.",
+          "If you want closer fidelity to the disclosure, add the array-sensor-controller architecture and optionally the benchmark fingerprint comparison as separate dependent-claim style limitations rather than packing everything into one independent method claim.",
+          "Detectability would improve if the claim recited observable system interactions such as zone data transmission, controller outputs, and benchmark comparison, while avoiding purely aspirational statements like 'non-contact monitoring in a high EMI environment' unless tied to concrete structure."
+        ]
+      },
+      "utility": 0.7200000000000001,
+      "accepted": false,
+      "accepted_utility": 0.7983333333333333
+    },
+    {
+      "iteration": 9,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers; processing temperature data for the plurality of zones to generate control input data; transmitting the temperature data for the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers, wherein the data processor compares the feedback against benchmark temperature data; and controlling, with a controller in communication with the array sensor, at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data, wherein the temperature data for the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image.",
+      "scores": {
+        "breadth": 0.68,
+        "novelty": 0.9,
+        "detectability": 0.72,
+        "fidelity": 0.81,
+        "abstraction_risk": 0.18,
+        "complexity": 0.34,
+        "unsupported_features": [
+          "'dividing the two-dimensional image into a plurality of zones' is supported, but 'processing temperature data for the plurality of zones to generate control input data' is only implicit and not as expressly phrased in the disclosure",
+          "'transmitting the temperature data for the plurality of zones as feedback to a data processor included in at least one controller of the plurality of controllers' is supported, but the exact 'data processor included in at least one controller' formulation is only one disclosed variant",
+          "'controlling... at least one heating device or cooling device... based on the control input data' is supported generally, but the claim does not tie the controller to specific disclosed device types such as fan, cooling water switch, or SSR controller",
+          "'wherein the temperature data for the plurality of zones is used as feedback for controlling a plurality of temperature control devices from the single two-dimensional image' is supported at a high level but somewhat broad relative to the spec's more concrete zone-to-device/controller mappings"
+        ],
+        "missing_features": [
+          "Explicit recitation that the array sensor controller is activated by a power source and in communication with both the array sensor and controller",
+          "The optional relationship that zones may correspond to size, area, or location of components",
+          "The benchmark comparison framed as thermal fingerprinting / operational health monitoring",
+          "Non-contact operation in high-EMI or RF environments",
+          "The possibility of reconfiguring zone-to-component or zone-to-controller associations without hardware changes"
+        ],
+        "feedback": [
+          "Consider adding the array sensor controller and its communication/power relationship if you want closer alignment to the disclosed system architecture.",
+          "If the intended inventive focus is the fingerprinting/control loop, add language about comparing against a thermal benchmark or fingerprint to detect deviations.",
+          "To improve detectability and specificity, define the zone-to-component/controller mapping more concretely (for example, by size, area, or location).",
+          "If you want stronger novelty preservation, explicitly recite that a single zoned image drives multiple temperature control devices and that the associations can be reconfigured without hardware changes.",
+          "Simplify the last clause slightly to avoid repetition: the same concept is expressed by both 'plurality of zones' feedback and 'single two-dimensional image' feedback controlling multiple devices."
+        ]
+      },
+      "utility": 0.765,
+      "accepted": false,
+      "accepted_utility": 0.7983333333333333
+    },
+    {
+      "iteration": 10,
+      "claim": "A method comprising: generating, with an array sensor, a two-dimensional image including a plurality of pixels indicative of a temperature of at least one monitored component in a non-contact manner, including in a high electromagnetic interference or radio frequency environment; dividing the two-dimensional image into a plurality of zones, wherein each zone is associated with a respective monitored component, a respective thermal area of a monitored component, or a controller among a plurality of controllers, and wherein the association of a zone with the respective monitored component or the controller is reconfigurable without hardware changes; processing temperature data for each zone derived from the plurality of zones to generate control input data, including identifying a hottest pixel or zone maximum in at least one zone; transmitting the temperature data for each zone as feedback to a data processor included in at least one controller of the plurality of controllers, wherein the data processor compares the feedback against benchmark temperature data; and controlling, with a controller in communication with the array sensor, a plurality of temperature control devices including at least one heating device or cooling device to adjust a temperature of at least one of the monitored components based on the control input data.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.87,
+        "detectability": 0.78,
+        "fidelity": 0.64,
+        "abstraction_risk": 0.33,
+        "complexity": 0.58,
+        "unsupported_features": [
+          "including in a high electromagnetic interference or radio frequency environment",
+          "the association of a zone with the respective monitored component or the controller is reconfigurable without hardware changes",
+          "identifying a hottest pixel or zone maximum in at least one zone",
+          "transmitting the temperature data for each zone as feedback to a data processor included in at least one controller of the plurality of controllers",
+          "the data processor compares the feedback against benchmark temperature data",
+          "controlling ... a plurality of temperature control devices including at least one heating device or cooling device"
+        ],
+        "missing_features": [
+          "explicit recitation that the two-dimensional image can represent a plurality of monitored components via zones",
+          "explicit linkage that each zone includes pixels associated with a specific component or specific thermal area",
+          "single-array-sensor / single-image basis for controlling multiple devices or multiple controllers",
+          "non-contact remote temperature sensing advantage without overcommitting to EMI/RF-specific application",
+          "controller-to-device type examples from disclosure such as fan, cooling water switch, or SSR-controlled output"
+        ],
+        "feedback": [
+          "Tighten the preamble and antecedent basis: define 'the plurality of zones' and 'the plurality of controllers' earlier, and consider moving the reconfigurable-association clause closer to the zone definition.",
+          "If breadth is desired, consider removing or softening 'in a high electromagnetic interference or radio frequency environment' unless that environment is essential to the invention; it is supported but may unnecessarily narrow the claim.",
+          "Clarify whether 'temperature data for each zone' means raw zone data, processed zone data, or both; the current wording mixes data and control input generation in a way that could be ambiguous.",
+          "Replace 'hottest pixel or zone maximum' with language tied to the disclosed 'find max' operation or a more general zone extremum determination to improve fidelity and avoid over-specific implementation language.",
+          "Consider explicitly stating that one zoned two-dimensional image is used to control multiple temperature control devices, since that is a core disclosed feature and currently only implied.",
+          "Streamline the final clause by identifying at least one controllable device type or stating 'one or more temperature control devices' to avoid an awkward plurality/singular mismatch and improve claim structure."
+        ]
+      },
+      "utility": 0.6833333333333335,
+      "accepted": false,
+      "accepted_utility": 0.7983333333333333
+    }
+  ]
+}

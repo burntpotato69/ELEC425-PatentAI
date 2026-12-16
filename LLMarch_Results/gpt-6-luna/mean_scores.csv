@@ -1,0 +1,11 @@
+,Baseline,Structured,Agentic
+breadth,0.89,0.875,0.86
+novelty,0.815,0.8500000000000001,0.905
+detectability,0.88,0.855,0.84
+fidelity,0.9,0.93,0.905
+abstraction_risk,0.235,0.22,0.23
+complexity,0.19,0.19,0.25
+utility,0.8433333333333334,0.8500000000000001,0.8383333333333333
+unsupported_count,0.0,0.0,0.0
+missing_count,5.0,6.5,5.5
+word_count,141.0,143.5,165.0

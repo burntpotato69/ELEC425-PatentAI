@@ -1,0 +1,138 @@
+Claims (
+28
+)
+What is claimed is:
+1. An apparatus for wireless communication at a user equipment (UE), comprising:
+one or more processors;
+one or more memories coupled with the one or more processors; and
+instructions stored in the one or more memories and executable by the one or more processors to cause the apparatus to:
+transmit, to a network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating situational information;
+receive, from the network entity based at least in part on transmitting the capability indication, an indication of a configuration for a beam management report indicating that the UE is to transmit the situational information to the network entity in the beam management report;
+collect data at the one or more sensors at the UE based at least in part on the configuration for the beam management report; and
+transmit the beam management report comprising the situational information to the network entity, wherein the situational information is based at least in part on the collected data.
+2. The apparatus of
+claim 1
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+select one or more beams for receiving one or more reference signals from the network entity based at least in part on the situational information, the one or more reference signals being for beam management; and
+receive the one or more reference signals from the network entity using the one or more beams.
+3. The apparatus of
+claim 2
+, wherein:
+the one or more reference signals comprise synchronization signal blocks or channel state information reference signals.
+4. The apparatus of
+claim 1
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+perform one or more first measurements on a first subset of one or more reference signals received from the network entity based at least in part on the situational information; and
+skip performing one or more second measurements on a second subset of the one or more reference signals received from the network entity based at least in part on the situational information.
+5. The apparatus of
+claim 4
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+transmit the one or more first measurements performed on the first subset of the one or more reference signals in the beam management report to the network entity.
+6. The apparatus of
+claim 4
+, wherein:
+the one or more first measurements comprise reference signal received power measurements.
+7. The apparatus of
+claim 1
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+identify a signal reflector based at least in part on one or more of the data collected at the one or more sensors at the UE, measurements performed on one or more reference signals received from the network entity, or a beam codebook at the UE, wherein the situational information indicates a location of the signal reflector.
+8. The apparatus of
+claim 7
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+receive, from the network entity, one or more reference signals reflected by the signal reflector to the UE based at least in part on transmitting the situational information indicating the location of the signal reflector to the network entity;
+perform one or more measurements on the one or more reference signals; and
+transmit the one or more measurements to the network entity in a subsequent beam management report.
+9. The apparatus of
+claim 1
+, wherein the situational information comprises a location of the UE, dimensions of an object detected by the UE, a Doppler spread at the UE, confidence bounds associated with the data collected at the one or more sensors at the UE, or a combination thereof.
+10. An apparatus for wireless communication at a network entity, comprising:
+one or more processors;
+one or more memories coupled with the one or more processors; and
+instructions stored in the one or more memories and executable by the one or more processors to cause the apparatus to:
+receive, from a first user equipment (UE), a capability indication indicating that the first UE is capable of collecting data at one or more sensors and generating situational information;
+transmit, to the first UE based at least in part on receiving the capability indication, an indication of a configuration for a beam management report indicating that the first UE is to transmit the situational information to the network entity in the beam management report; and
+receive, from the first UE, the beam management report comprising the situational information, wherein the situational information is based at least in part on the collected data at the first UE.
+11. The apparatus of
+claim 10
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+select one or more first beams for transmitting one or more first reference signals to the first UE based at least in part on the situational information, the one or more first reference signals being for beam management;
+transmit a request for the first UE to monitor and report measurements performed on the one or more first reference signals;
+transmit an indication of the one or more first beams to the first UE; and
+transmit the one or more first reference signals to the first UE using the one or more first beams.
+12. The apparatus of
+claim 11
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+receive, from the first UE, one or more measurements performed by the first UE on the one or more first reference signals; and
+select a beam for communicating with the first UE based at least in part on the one or more measurements received from the first UE.
+13. The apparatus of
+claim 12
+, wherein:
+the one or more measurements comprise reference signal received power measurements.
+14. The apparatus of
+claim 11
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+select one or more second beams for transmitting one or more second reference signals to a second UE based at least in part on the situational information received from the first UE, the second UE associated with the first UE;
+transmit a request for the second UE to monitor and report measurements performed on the one or more second reference signals;
+transmit an indication of the one or more second beams to the second UE; and
+transmit the one or more second reference signals to the second UE using the one or more second beams.
+15. The apparatus of
+claim 11
+, wherein:
+the one or more first reference signals comprise channel state information reference signals.
+16. The apparatus of
+claim 10
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+identify a signal reflector based at least in part on the situational information received from the first UE in the beam management report, wherein the situational information indicates a location of the signal reflector.
+17. The apparatus of
+claim 16
+, wherein the instructions are further executable by the one or more processors to cause the apparatus to:
+select one or more first beams for transmitting one or more first reference signals to the first UE based at least in part on identifying the signal reflector, the one or more first reference signals being for beam management;
+transmit a request for the first UE to monitor and report measurements performed on the one or more first reference signals;
+transmit an indication of the one or more first beams to the first UE;
+transmit the one or more first reference signals to the first UE using the one or more first beams, the one or more first reference signals reflected by the signal reflector to the first UE; and
+receive, from the first UE in a subsequent beam management report, one or more measurements performed by the first UE on the one or more first reference signals.
+18. The apparatus of
+claim 10
+, wherein the situational information comprises a location of the first UE, dimensions of an object detected by the first UE, a Doppler spread at the first UE, confidence bounds associated with the data collected at the one or more sensors at the first UE, or a combination thereof.
+19. A method for wireless communication at a user equipment (UE), comprising:
+transmitting, to a network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating situational information;
+receiving, from the network entity and based at least in part on transmitting the capability indication, an indication of a configuration for a beam management report indicating that the UE is to transmit the situational information to the network entity in the beam management report;
+collecting data at the one or more sensors at the UE based at least in part on the configuration for the beam management report; and
+transmitting the beam management report comprising the situational information to the network entity, wherein the situational information is based at least in part on the collected data.
+20. The method of
+claim 19
+, further comprising:
+selecting one or more beams for receiving one or more reference signals from the network entity based at least in part on the situational information, the one or more reference signals being for beam management; and
+receiving the one or more reference signals from the network entity using the one or more beams.
+21. The method of
+claim 20
+, wherein the one or more reference signals comprise synchronization signal blocks or channel state information reference signals.
+22. The method of
+claim 19
+, further comprising:
+performing one or more first measurements on a first subset of one or more reference signals received from the network entity based at least in part on the situational information; and
+skipping performing one or more second measurements on a second subset of the one or more reference signals received from the network entity based at least in part on the situational information.
+23. The method of
+claim 22
+, further comprising:
+transmitting the one or more first measurements performed on the first subset of the one or more reference signals in the beam management report to the network entity.
+24. The method of
+claim 22
+, wherein the one or more first measurements comprise reference signal received power measurements.
+25. The method of
+claim 19
+, further comprising:
+identifying a signal reflector based at least in part on one or more of the data collected at the one or more sensors at the UE, measurements performed on one or more reference signals received from the network entity, or a beam codebook at the UE, wherein the situational information indicates a location of the signal reflector.
+26. The method of
+claim 25
+, further comprising:
+receiving, from the network entity, one or more reference signals reflected by the signal reflector to the UE based at least in part on transmitting the situational information indicating the location of the signal reflector to the network entity;
+performing one or more measurements on the one or more reference signals; and
+transmitting the one or more measurements to the network entity in a subsequent beam management report.
+27. The method of
+claim 19
+, wherein the situational information comprises a location of the UE, dimensions of an object detected by the UE, a Doppler spread at the UE, confidence bounds associated with the data collected at the one or more sensors at the UE, or a combination thereof.
+28. A method for wireless communication at a network entity, comprising:
+receiving, from a first user equipment (UE), a capability indication indicating that the first UE is capable of collecting data at one or more sensors and generating situational information;
+transmitting, to the first UE based at least in part on receiving the capability indication, an indication of a configuration for a beam management report indicating that the first UE is to transmit the situational information to the network entity in the beam management report; and
+receiving, from the first UE, the beam management report comprising the situational information, wherein the situational information is based at least in part on the collected data at the first UE.

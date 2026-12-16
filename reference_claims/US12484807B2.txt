@@ -1,0 +1,37 @@
+Claims (
+4
+)
+The invention claimed is:
+1
+. A perspiration analysis device, comprising:
+a wearable sensor comprising:
+a base member that includes a through hole serving as a flow path of liquid and a first recess connected to a first end portion of the through hole;
+a water absorbing structure disposed on a first surface of the base member to come into contact with the liquid flowing into the first recess from a first opening of the through hole on the first end portion;
+a light emitting element configured to radiate light toward the liquid flowing into the first recess from the first opening of the through hole,
+wherein a second end portion of the through hole is disposed on a side of the base member facing a skin of a wearer when the base member is attached to a body of the wearer;
+and a light receiving element configured to receive light emitted from the light emitting element;
+and wherein the received light is one of (1) transmitted through the liquid, or (2) reflected by the liquid;
+and a perspiration amount calculation device configured to calculate an amount of perspiration of the wearer of the wearable sensor based on characteristics of the light received by the light receiving element,
+wherein in a case in which the light receiving element receives the light transmitted through the liquid, the perspiration amount calculation device is configured to set, as the amount of perspiration, a value obtained by multiplying a presumed volume of a droplet of the liquid flowing from the through hole into the first recess by a number of times an amount of received light of the light receiving element is equal to or less than a threshold or the number of times the amount of received light is a minimum value,
+and in a case in which the light receiving element receives the light reflected by the liquid, the perspiration amount calculation device, as the amount of perspiration, a value obtained by multiplying the presumed volume of the droplet of the liquid flowing from the through hole into the first recess by the number of times the amount of received light of the light receiving element is equal to or greater than the threshold or the number of times the amount of received light is a maximum value.
+2
+. A perspiration analysis method, comprising:
+providing a wearable sensor, the wearable sensor comprising:
+a base member that includes a through hole serving as a flow path of a liquid and a first recess connected to a first end portion of the through hole;
+and a water absorbing structure disposed on a first surface of the base member to come into contact with the liquid flowing into the first recess from a first opening of the through hole on the first end portion;
+radiating light from the light emitting element toward the perspiration flowing into the first recess from the first opening of the through hole when the wearable sensor is attached to a body of a wearer;
+receiving light emitted from the light emitting element;
+and wherein the received light is one of (1) transmitted through the liquid, or (2) reflected by the liquid;
+and calculating an amount of perspiration of the wearer of the wearable sensor based on characteristics of light received by the light receiving element wherein the calculating includes:
+setting in a case in which the light receiving element receives the light transmitted through the liquid, as the amount of perspiration, a value obtained by multiplying a presumed volume of a droplet of the liquid flowing from the through hole into the first recess by a number of times an amount of received light of the light receiving element is equal to or less than a threshold or the number of times the amount of received light is a minimum value, and:
+setting in a case in which the light receiving element receives the light reflected by the liquid, as the amount of perspiration, a value obtained by multiplying the presumed volume of the droplet of the liquid flowing from the through hole into the first recess by the number of times the amount of received light of the light receiving element is equal to or greater than the threshold or the number of times the amount of received light is a maximum value.
+3
+. The perspiration analysis method according to
+claim 2
+,
+wherein a second surface of the base member on which a second end portion of the through hole is disposed is hydrophilic, and an inner surface of the through hole is hydrophilic, and wherein an inner surface of the first recess is water repellent.
+4
+. The perspiration analysis method according to
+claim 2
+,
+wherein the base member further includes a second recess on a second surface of the base member on which a second end portion of the through hole is disposed, and wherein the second recess is connected to the second end portion of the through hole.

@@ -1,0 +1,282 @@
+{
+  "patent_id": "US12385980B1",
+  "model": "gpt-5.4-mini",
+  "knowledge_graph": {
+    "entities": [
+      "cloud-based computing system",
+      "edge processing device",
+      "battery pack",
+      "battery cell",
+      "battery module",
+      "supercell",
+      "vehicle",
+      "sensor",
+      "battery management system",
+      "user interface",
+      "display",
+      "AI-SOC neural network",
+      "computer-implemented model",
+      "first private encoder",
+      "shared encoder",
+      "second private encoder",
+      "predictor",
+      "decoder",
+      "training engine",
+      "artificial intelligence engine",
+      "database",
+      "fleet data",
+      "target battery cell",
+      "first training dataset",
+      "second training dataset",
+      "diverse data",
+      "state of charge",
+      "state of health",
+      "open-circuit voltage test",
+      "state of charge test",
+      "drive cycle test",
+      "Ampere-hour count",
+      "control instructions"
+    ],
+    "relationships": [
+      {
+        "source": "sensor",
+        "relation": "measures",
+        "target": "battery cell voltage/current/temperature and related battery parameters"
+      },
+      {
+        "source": "vehicle",
+        "relation": "includes",
+        "target": "sensor"
+      },
+      {
+        "source": "vehicle",
+        "relation": "includes",
+        "target": "battery pack"
+      },
+      {
+        "source": "battery pack",
+        "relation": "includes",
+        "target": "battery module"
+      },
+      {
+        "source": "battery module",
+        "relation": "includes",
+        "target": "supercell"
+      },
+      {
+        "source": "supercell",
+        "relation": "includes",
+        "target": "battery cell"
+      },
+      {
+        "source": "cloud-based computing system",
+        "relation": "receives",
+        "target": "sensor data"
+      },
+      {
+        "source": "training engine",
+        "relation": "trains",
+        "target": "computer-implemented model"
+      },
+      {
+        "source": "artificial intelligence engine",
+        "relation": "uses",
+        "target": "computer-implemented model"
+      },
+      {
+        "source": "computer-implemented model",
+        "relation": "predicts",
+        "target": "state of charge"
+      },
+      {
+        "source": "first training dataset",
+        "relation": "trains",
+        "target": "computer-implemented model"
+      },
+      {
+        "source": "second training dataset",
+        "relation": "fine-tunes",
+        "target": "computer-implemented model"
+      },
+      {
+        "source": "diverse data",
+        "relation": "forms",
+        "target": "first training dataset"
+      },
+      {
+        "source": "diverse data",
+        "relation": "forms",
+        "target": "fleet data"
+      },
+      {
+        "source": "open-circuit voltage test",
+        "relation": "generates",
+        "target": "state of charge labels"
+      },
+      {
+        "source": "state of charge test",
+        "relation": "generates",
+        "target": "training data"
+      },
+      {
+        "source": "drive cycle test",
+        "relation": "generates",
+        "target": "training data"
+      },
+      {
+        "source": "first private encoder",
+        "relation": "outputs features to",
+        "target": "predictor"
+      },
+      {
+        "source": "shared encoder",
+        "relation": "outputs features to",
+        "target": "predictor"
+      },
+      {
+        "source": "second private encoder",
+        "relation": "outputs features to",
+        "target": "decoder"
+      },
+      {
+        "source": "decoder",
+        "relation": "predicts",
+        "target": "auxiliary task predictions"
+      },
+      {
+        "source": "predictor",
+        "relation": "predicts",
+        "target": "state of charge"
+      },
+      {
+        "source": "cloud-based computing system",
+        "relation": "deploys",
+        "target": "shared encoder and predictor"
+      },
+      {
+        "source": "edge processing device",
+        "relation": "executes",
+        "target": "shared encoder and predictor"
+      },
+      {
+        "source": "edge processing device",
+        "relation": "displays",
+        "target": "state of charge on user interface"
+      },
+      {
+        "source": "edge processing device",
+        "relation": "controls",
+        "target": "vehicle or battery pack"
+      },
+      {
+        "source": "state of health",
+        "relation": "used as feature in",
+        "target": "computer-implemented model"
+      },
+      {
+        "source": "cloud-based computing system",
+        "relation": "retraines based on",
+        "target": "auxiliary task prediction error"
+      },
+      {
+        "source": "cloud-based computing system",
+        "relation": "transmits updated weights to",
+        "target": "edge processing device"
+      },
+      {
+        "source": "first private encoder",
+        "relation": "is frozen during retraining of",
+        "target": "shared encoder architecture"
+      },
+      {
+        "source": "predictor",
+        "relation": "may be frozen during continuous learning of",
+        "target": "shared encoder architecture"
+      },
+      {
+        "source": "Ampere-hour count",
+        "relation": "is derived by",
+        "target": "coulomb counting"
+      },
+      {
+        "source": "battery management system",
+        "relation": "transmits SOC to",
+        "target": "user interface"
+      },
+      {
+        "source": "control instructions",
+        "relation": "modify",
+        "target": "vehicle operating parameters"
+      }
+    ],
+    "inventive_features": [
+      "Two-stage model training using a broadly pre-trained dataset from multiple battery cells and a target-cell-specific dataset",
+      "Domain adaptation architecture with private encoder(s), shared encoder, predictor, and optional decoder for auxiliary tasks",
+      "Deployment of only a subset of the trained model, especially shared encoder and predictor, to an edge processing device for real-time SOC inference",
+      "Continuous learning loop that compares auxiliary task predictions against received data, checks an error threshold, and selectively retrains only tunable components using fleet data",
+      "Use of auxiliary tasks and self-supervised learning to improve SOC prediction when direct SOC labels are limited or unavailable",
+      "Use of diverse training data spanning multiple chemistries, cell patterns, temperatures, charging/discharging regimes, and stress/edge cases, including synthetic data augmentation",
+      "Use of SOC/OCV and drive cycle tests to generate labeled training data for SOC estimation",
+      "Ability to use predicted SOC to control vehicle or battery pack operation"
+    ],
+    "optional_features": [
+      "Sensors may include current, voltage, temperature, accelerometer, pressure, capacitance, resistance, thermal sensor, or camera",
+      "Battery data may include cell voltage, current, temperature, capacitance, resistance, current count, and state of health",
+      "Open-circuit voltage testing may involve charging/discharging in small increments with rest periods for transients to dissipate",
+      "Synthetic data may be generated using simulated battery usage conditions including rare events and extreme temperatures",
+      "The target battery cell data may correspond to a single battery chemistry and cell structure",
+      "The model may also use state of health predictions as an input feature for SOC estimation",
+      "Loss/error metrics may include mean squared error or mean absolute error",
+      "The machine learning components may be neural networks, expert systems, SVMs, or other computer-implemented models",
+      "Edge preprocessing may filter noise and extract features before inference",
+      "The system may present SOC on a display and generate warnings when SOC is low or degrading",
+      "Control actions may include changing vehicle speed, RPM, drivetrain behavior, power steering, air conditioning, charging/discharging rate, and current/voltage consumption",
+      "The disclosed techniques may apply to lithium-ion batteries, solid state batteries, and multiple application domains such as EVs, consumer electronics, storage, aerospace, telecom, and wearables"
+    ]
+  },
+  "baseline_claim": "1. A computer-implemented method comprising: receiving, at a cloud-based computing system, sensor data pertaining to a target battery cell of a battery pack, the sensor data comprising voltage, current, temperature, or some combination thereof; generating, using the sensor data and fleet data pertaining to a plurality of battery cells, a computer-implemented model trained to predict a state of charge of the target battery cell, wherein the computer-implemented model includes one or more pre-trained components having frozen weights and one or more tunable components having tunable weights; determining, using the one or more tunable components, a plurality of auxiliary task predictions; determining whether a difference between the plurality of auxiliary task predictions and the sensor data satisfies an error threshold; responsive to determining that the difference satisfies the error threshold, modifying, using the fleet data, the tunable weights of the one or more tunable components while leaving the frozen weights of the one or more pre-trained components unmodified; and transmitting, to an edge processing device, the tunable weights to cause the one or more tunable components to be updated at the edge processing device.",
+  "structured_claim": "1. A computer-implemented method comprising: receiving, from one or more sensors associated with a battery pack, sensor data comprising at least one of voltage, current, temperature, Ampere-hour count, or state of health; generating, at a cloud-based computing system, a computer-implemented model trained to predict state of charge of a target battery cell, wherein the computer-implemented model comprises a domain adaptation architecture including a first private encoder pre-trained using first data pertaining to a plurality of battery cells in a fleet, a shared encoder trained using the first data and second data pertaining to the target battery cell, and a predictor trained to predict the state of charge of the target battery cell using output from the first private encoder and the shared encoder; deploying, to an edge processing device, the shared encoder and the predictor to cause the edge processing device to predict the state of charge of the battery pack when the sensor data is received; determining, at the cloud-based computing system, whether a difference between one or more auxiliary task predictions generated by the computer-implemented model and the sensor data satisfies an error threshold; responsive to determining that the difference satisfies the error threshold, retraining the shared encoder using fleet data while leaving the first private encoder and the predictor unmodified; and transmitting updated parameters of the shared encoder to the edge processing device.",
+  "optimized_claim": "1. A computer-implemented method comprising: receiving, from one or more sensors associated with a battery pack, sensor data comprising at least one of voltage, current, temperature, Ampere-hour count, or state of health; generating, at a cloud-based computing system, a computer-implemented model trained to predict state of charge of a target battery cell, wherein the computer-implemented model comprises a domain adaptation architecture including a first private encoder pre-trained using first data pertaining to a plurality of battery cells in a fleet, a shared encoder trained using the first data and second data pertaining to the target battery cell, and a predictor trained to predict the state of charge of the target battery cell using output from the first private encoder and the shared encoder; deploying, to an edge processing device, the shared encoder and the predictor to cause the edge processing device to predict the state of charge of the battery pack when the sensor data is received; determining, at the cloud-based computing system, whether a difference between one or more auxiliary task predictions generated by the computer-implemented model and the sensor data satisfies an error threshold; responsive to determining that the difference satisfies the error threshold, retraining the shared encoder using fleet data while leaving the first private encoder and the predictor unmodified; and transmitting updated parameters of the shared encoder to the edge processing device.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A computer-implemented method comprising: receiving, from one or more sensors associated with a battery pack, sensor data comprising at least one of voltage, current, temperature, Ampere-hour count, or state of health; generating, at a cloud-based computing system, a computer-implemented model trained to predict state of charge of a target battery cell, wherein the computer-implemented model comprises a domain adaptation architecture including a first private encoder pre-trained using first data pertaining to a plurality of battery cells in a fleet, a shared encoder trained using the first data and second data pertaining to the target battery cell, and a predictor trained to predict the state of charge of the target battery cell using output from the first private encoder and the shared encoder; deploying, to an edge processing device, the shared encoder and the predictor to cause the edge processing device to predict the state of charge of the battery pack when the sensor data is received; determining, at the cloud-based computing system, whether a difference between one or more auxiliary task predictions generated by the computer-implemented model and the sensor data satisfies an error threshold; responsive to determining that the difference satisfies the error threshold, retraining the shared encoder using fleet data while leaving the first private encoder and the predictor unmodified; and transmitting updated parameters of the shared encoder to the edge processing device.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.91,
+        "detectability": 0.78,
+        "fidelity": 0.69,
+        "abstraction_risk": 0.23,
+        "complexity": 0.37,
+        "unsupported_features": [
+          "\"sensor data\" as a generalized input without specifying whether it is preprocessed or whether the edge device, cloud system, or both receive it before inference/retraining",
+          "\"predict the state of charge of the battery pack\" after training a model described as predicting the state of charge of a target battery cell; the disclosure supports both, but the claim blends them without clarifying the mapping",
+          "\"one or more auxiliary task predictions generated by the computer-implemented model\" because the disclosure ties auxiliary predictions more specifically to a decoder or tunable components in the architecture",
+          "\"retraining the shared encoder using fleet data\" while leaving the first private encoder and the predictor unmodified is supported in one continuous-learning embodiment, but the claim omits the disclosed role of the decoder/second private encoder in the retraining loop",
+          "\"transmitting updated parameters of the shared encoder\" is supported, but the disclosure more fully describes redeploying the shared encoder (and sometimes predictor) rather than only transmitting parameters"
+        ],
+        "missing_features": [
+          "Explicit use of a second private encoder and/or decoder for auxiliary task prediction in the domain adaptation architecture",
+          "Explicit statement that the shared encoder and predictor are the components deployed to edge while other components remain in the cloud",
+          "Specific training relation that the first private encoder is pre-trained on fleet data and the shared encoder is trained using both fleet data and target-cell data before deployment",
+          "Explicit mention of self-supervised learning or auxiliary-task-based training as the mechanism for generating the auxiliary task predictions",
+          "Noise filtering / feature extraction at the edge before inference",
+          "Explicit statement that the target battery cell data may be a single target chemistry/cell structure",
+          "Optional but disclosed use of state of health as an input feature in the predictor",
+          "More precise error comparison language (e.g., comparing auxiliary task predictions against measured values or predicted auxiliary task values)"
+        ],
+        "feedback": [
+          "Clarify the model architecture: if the claim is meant to cover the fuller embodiment, add the optional second private encoder and decoder, or state that the model comprises at least these components.",
+          "Resolve the battery cell vs. battery pack inconsistency: the model predicts SOC of a target battery cell, but the deployed edge inference predicts SOC of a battery pack. Choose one or expressly state that pack SOC is inferred using a cell-trained model.",
+          "Tie the auxiliary-task retraining step to the disclosed self-supervised loop more explicitly, e.g., by comparing auxiliary predictions to corresponding sensor-derived targets or reconstructed values.",
+          "If broad coverage is desired, keep the deployment step but add that only the shared encoder and predictor are deployed to the edge, while the private encoder remains in the cloud and is frozen during retraining.",
+          "Consider adding that the shared encoder is retrained in response to threshold exceedance while the predictor and first private encoder remain frozen, if that is the intended inventive core.",
+          "If detectability is important, specify observable inputs/outputs for the auxiliary-task error, such as voltage/current/temperature reconstruction error or another measurable auxiliary target.",
+          "Tighten antecedent basis and consistency: use one term consistently for \"computer-implemented model\" versus \"shared encoder and predictor,\" and decide whether the cloud system receives sensor data directly or only indirectly through the edge device."
+        ]
+      },
+      "utility": 0.75,
+      "accepted": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+Claims (
+18
+)
+The invention claimed is:
+1. A brightness control apparatus, applied to a display panel, wherein the brightness control apparatus comprises an optical detection circuit and an integrated circuit chip connected with the optical detection circuit, wherein
+the optical detection circuit comprises at least one transistor, configured to detect a light intensity of light to be detected corresponding to an environment where the display panel is located and generate an electrical signal corresponding to the light intensity of the light to be detected; and
+the integrated circuit chip is configured to generate a brightness detection value of the light to be detected based on the electrical signal corresponding to the light intensity of the light to be detected, and adjust display brightness of the display panel according to the brightness detection value of the light to be detected;
+wherein the optical detection circuit comprises a detection transistor unit and a reference transistor unit, wherein
+the detection transistor unit comprises at least one first transistor, configured to be illuminated by the light to be detected, detect the light intensity of the light to be detected, and generate a first electrical signal corresponding to the light intensity of the light to be detected; and
+the reference transistor unit comprises at least one second transistor, configured to be not illuminated by the light to be detected, and generate a second electrical signal corresponding to a light intensity in case of not being illuminated by the light to be detected;
+wherein the integrated circuit chip comprises a power supply module, connected with a first terminal of the detection transistor unit, a first terminal of the reference transistor unit, a control terminal of the detection transistor unit, and a control terminal of the reference transistor unit, and configured to provide working voltages to the detection transistor unit and the reference transistor unit; the integrated circuit chip comprises a first pin, the power supply module is connected with the first terminal of the detection transistor unit through the first pin and a first lead-out line, and is connected with the first terminal of the reference transistor unit through the first pin and the first lead-out line.
+2. The brightness control apparatus according to
+claim 1
+, wherein the integrated circuit chip comprises a first pin, a second pin, and a third pin; the power supply module is connected with the control terminal of the detection transistor unit through the second pin and a second lead-out line; the power supply module is connected with the control terminal of the reference transistor unit through the third pin and a third lead-out line; and the power supply module is configured to provide the working voltages to the detection transistor unit and the reference transistor unit through the first pin, the second pin, and the third pin.
+3. The brightness control apparatus according to
+claim 1
+, wherein
+the power supply module is configured to transmit a first square-wave timing signal to the detection transistor unit and the reference transistor unit, wherein each clock cycle of an input signal in the first square-wave timing signal comprises a first time period with a first low-level signal and a second time period with a first high-level signal, and a rising edge of the first high-level signal in the first square-wave timing signal is located before a falling edge of frame synchronization idle time Vporch;
+the power supply module is configured to provide and transmit a second square-wave timing signal to the detection transistor unit, wherein each clock cycle of a first control signal in the second square-wave timing signal comprises a first time period with a second low-level signal and a second time period with a second high-level signal, and a rising edge of the second high-level signal in the second square-wave timing signal is located before the falling edge of the frame synchronization idle time Vporch; and
+the power supply module is configured to provide and transmit a third square-wave timing signal to the reference transistor unit, wherein each clock cycle of a second control signal in the third square-wave timing signal comprises a first time period with a second low-level signal and a second time period with a second high-level signal, and a rising edge of the second high-level signal in the third square-wave timing signal is located before the falling edge of the frame synchronization idle time Vporch.
+4. The brightness control apparatus according to
+claim 1
+, wherein the integrated circuit chip comprises: a signal collection module connected with the detection transistor unit and the reference transistor unit, and a signal processing module connected with the signal collection signal, wherein
+the signal collection module is configured to collect the first electrical signal and the second electrical signal, and send the first electrical signal and the second electrical signal to the signal processing module; and
+the signal processing module is configured to obtain a corresponding electrical signal difference based on the first electrical signal and the second electrical signal, and generate the brightness detection value of the light to be detected based on the electrical signal difference.
+5. The brightness control apparatus according to
+claim 4
+, wherein the signal processing module is configured to convert the electrical signal difference into the brightness detection value of the light to be detected according to a following relational formula:
+L
+=
+a
+Ã
+V
+Ã
+V
++
+b
+Ã
+V
++
+c
+wherein L represents the brightness detection value of the light to be detected, V represents the electrical signal difference corresponding to the light intensity of the light to be detected, a is a first coefficient measured in advance, b is a second coefficient measured in advance, and c is a third coefficient measured in advance.
+6. The brightness control apparatus according to
+claim 4
+, wherein the signal collection module is connected with a second terminal of the detection transistor unit and a second terminal of the reference transistor unit, and is configured to collect the first electrical signal from the second terminal of the detection transistor unit, and collect the second electrical signal from the second terminal of the reference transistor unit.
+7. The brightness control apparatus according to
+claim 6
+, wherein
+the integrated circuit chip comprises a fourth pin and a fifth pin; the signal collection module is connected with the second terminal of the detection transistor unit through the fourth pin and a fourth lead-out line;
+the signal collection module is connected with the second terminal of the reference transistor unit through the fifth pin and a fifth lead-out line; and
+the signal collection module is configured to collect the first electrical signal through the fourth pin, and collect the second electrical signal through the fifth pin.
+8. The brightness control apparatus according to
+claim 1
+, wherein the integrated circuit chip comprises a signal processing module, a signal generation module, and a light emitting driving module, wherein
+the signal processing module is configured to generate the brightness detection value of the light to be detected based on the electrical signal corresponding to the light intensity of the light to be detected, and send the brightness detection value of the light to be detected to the signal generation module;
+the signal generation module is configured to generate a corresponding first driving signal based on the brightness detection value of the light to be detected, and send the first driving signal to the light emitting driving module; and
+the light emitting driving module is configured to control the display brightness of the display panel based on the first driving signal.
+9. The brightness control apparatus according to
+claim 8
+, wherein the signal generation module is configured to acquire the first driving signal corresponding to the brightness detection value of the light to be detected according to a pre-stored mapping relationship between a brightness value and a driving signal; and/or
+the integrated circuit chip further comprises a detection module and a control module, wherein the detection module is configured to detect whether there is a signal change occurring to a signal output terminal of an application processor; and the control module is configured to control a connection state between the light emitting driving module and each of the signal generation module and the application processor according to whether there is a signal change occurring to the signal output terminal of the application processor.
+10. The brightness control apparatus according to
+claim 9
+, wherein
+the control module is configured to, when the detection module detects that there is a signal change occurring to the signal output terminal of the application processor, turn on a connection between the light emitting driving module and the application processor and disconnect a connection between the light emitting driving module and the signal generation module, and the light emitting driving module is configured to, when the detection module detects that there is a signal change occurring to the signal output terminal of the application processor, receive a second driving signal generated based on a user operation and sent by the application processor and control the display brightness of the display panel based on the second driving signal; or
+the control module is configured to, when the detection module detects that there is no signal change occurring to the signal output terminal of the application process, turn on a connection between the light emitting driving module and the signal generation module and disconnect a connection between the light emitting driving module and the application processor, and the light emitting driving module is configured to, when the detection module detects that there is no signal change occurring to the signal output terminal of the application processor, receive the first driving signal sent by the signal generation module and control the display brightness of the display panel based on the first driving signal.
+11. The brightness control apparatus according to
+claim 1
+, wherein the integrated circuit chip comprises a signal processing module and a light emitting driving module, wherein
+the signal processing module is configured to generate the brightness detection value of the light to be detected based on the electrical signal corresponding to the light intensity of the light to be detected, and send the brightness detection value of the light to be detected to an application processor; and
+the light emitting driving module is configured to receive a third driving signal generated based on the brightness detection value of the light to be detected and sent by the application processor, and control the display brightness of the display panel based on the third driving signal.
+12. The brightness control apparatus according to
+claim 11
+, wherein the integrated circuit chip is a Touch and Display Driver Integration chip; the Touch and Display Driver Integration chip comprises a data communication interface, configured to transmit a touch data packet; and
+the signal processing module is configured to add the brightness detection value of the light to be detected into the touch data packet to obtain a processed touch data packet, and send the processed touch data packet to an application processor through the data communication interface to send the brightness detection value of the light to be detected to the application processor.
+13. A display apparatus, comprising a display panel and the brightness control apparatus according to
+claim 1
+, wherein
+the display panel comprises: a display region, and a bonding region and a border region that are located on two opposite sides of the display region in a first direction; and
+an optical detection circuit in the brightness control apparatus is arranged in the border region, and an integrated circuit chip in the brightness control apparatus is in a bonding connection with the bonding region.
+14. The display apparatus according to
+claim 13
+, wherein
+the bonding region comprises a first central region and a timing signal wiring region located on at least one side of the first central region in a second direction, the timing signal wiring region comprises a first lead region, a first boundary close to the first central region in the second direction, and a second boundary opposite to the first boundary, the first lead region is located on at least one of a side of the first boundary close to the second boundary in the timing signal wiring region and a side of the second boundary close to the first boundary in the timing signal wiring region, and the first lead region comprises at least one of a first lead-out line, a second lead-out line, and a third lead-out line, wherein the second direction intersects the first direction;
+the integrated circuit chip comprises a first pin, a second pin, and a third pin;
+the integrated circuit chip is connected with a first terminal of the detection transistor unit through the first pin and the first lead-out line, and is connected with a first terminal of the reference transistor unit through the first pin and the first lead-out line;
+the integrated circuit chip is connected with a control terminal of the detection transistor unit through the second pin and the second lead-out line;
+the integrated circuit chip is connected with a control terminal of the reference transistor unit through the third pin and the third lead-out line; and
+the integrated circuit chip is configured to provide working voltages to the detection transistor unit and the reference transistor unit through the first pin, the second pin, the third pin, the first lead-out line, the second lead-out line, and the third lead-out line.
+15. The display apparatus according to
+claim 14
+, wherein
+along the second direction, the bonding region further comprises a touch signal wiring region located between the first central region and the timing signal wiring region in the second direction, wherein the touch signal wiring region comprises a second lead region, a first boundary close to the first central region in the second direction, and a second boundary opposite to the first boundary;
+the second lead region is located on a side of the second boundary close to the first boundary in the touch signal wiring region;
+the second lead region comprises at least one of a fourth lead-out line and a fifth lead-out line;
+the integrated circuit chip comprises a fourth pin and a fifth pin;
+the integrated circuit chip is connected with a second terminal of the detection transistor unit through the fourth pin and the fourth lead-out line;
+the integrated circuit chip is connected with a second terminal of the reference transistor unit through the fifth pin and the fifth lead-out line; and
+the integrated circuit chip is configured to collect a first electrical signal through the fourth pin and the fourth lead-out line, and collect a second electrical signal through the fifth pin and the fifth lead-out line.
+16. The display apparatus according to
+claim 15
+, wherein there are two timing signal wiring regions and two touch signal wiring regions; and/or
+the display panel further comprises a cutting region arranged on a peripheral side of the bonding region, wherein the cutting region comprises at least one cutting line, and a shape of the at least one cutting line is the same as a contour of the bonding region; the first pin is connected with the first terminal of the detection transistor unit and the first terminal of the reference transistor unit through the first lead-out line in the first lead region on a side of the timing signal wiring region away from the cutting line; the second pin is connected with the control terminal of the detection transistor unit through the second lead-out line in the first lead region on the side of the timing signal wiring region away from the cutting line; and the third pin is connected with the control terminal of the reference transistor unit through the third lead-out line in the first lead region on the side of the timing signal wiring region away from the cutting line.
+17. The display apparatus according to
+claim 13
+, further comprising a light emitting device, wherein the light emitting device is located on a display side of the display panel, or, the light emitting device is located on a side opposite to the display side of the display panel, or, the light emitting device is located on a peripheral side of the display panel.
+18. A brightness control method, applied to the brightness control apparatus according to
+claim 1
+, wherein the brightness control method comprises:
+detecting a light intensity of light to be detected corresponding to an environment where a display panel is located, and generating an electrical signal corresponding to the light intensity of the light to be detected; and
+generating a brightness detection value of the light to be detected based on the electrical signal corresponding to the light intensity of the light to be detected, and adjusting display brightness of the display panel according to the brightness detection value of the light to be detected.

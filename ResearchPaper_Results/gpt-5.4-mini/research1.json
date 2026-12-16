@@ -1,0 +1,762 @@
+{
+  "patent_id": "research1",
+  "model": "gpt-5.4-mini",
+  "evaluator_model": "gpt-5.4",
+  "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "Roller Ring (RR)",
+      "active surface",
+      "wearable device",
+      "robot hand",
+      "human hand",
+      "Yale Model O hand",
+      "conformable affixing sleeve module (CASM)",
+      "timing belt",
+      "needle bearings",
+      "micro DC motor",
+      "roller spur",
+      "top plate",
+      "bottom plate",
+      "guide tracks",
+      "spacer",
+      "shoulder screw",
+      "motor drive gear",
+      "PLA",
+      "TPU",
+      "unit sphere object",
+      "arbitrary object shapes",
+      "active surface contact",
+      "contact point",
+      "friction force",
+      "normal force",
+      "angular velocity",
+      "linear velocity",
+      "torque",
+      "translation motion",
+      "rotation motion",
+      "non-holonomic motion",
+      "differential motion model",
+      "multi-sphere motion model",
+      "manipulation graph",
+      "power grasp",
+      "precision grasp"
+    ],
+    "relationships": [
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "is a",
+        "target": "wearable device"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "uses",
+        "target": "active surface"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "attaches to",
+        "target": "robot hand"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "attaches to",
+        "target": "human hand"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "mounted via",
+        "target": "conformable affixing sleeve module (CASM)"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "timing belt"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "needle bearings"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "micro DC motor"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "roller spur"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "top plate"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "bottom plate"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "guide tracks"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "spacer"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "shoulder screw"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "includes",
+        "target": "motor drive gear"
+      },
+      {
+        "source": "micro DC motor",
+        "relation": "drives",
+        "target": "motor drive gear"
+      },
+      {
+        "source": "motor drive gear",
+        "relation": "drives",
+        "target": "timing belt"
+      },
+      {
+        "source": "timing belt",
+        "relation": "routes through",
+        "target": "needle bearings"
+      },
+      {
+        "source": "timing belt",
+        "relation": "engages",
+        "target": "roller spur"
+      },
+      {
+        "source": "timing belt",
+        "relation": "forms",
+        "target": "active surface"
+      },
+      {
+        "source": "active surface",
+        "relation": "contacts",
+        "target": "object"
+      },
+      {
+        "source": "active surface contact",
+        "relation": "generates",
+        "target": "torque"
+      },
+      {
+        "source": "active surface contact",
+        "relation": "has forces determined by",
+        "target": "friction force"
+      },
+      {
+        "source": "friction force",
+        "relation": "depends on",
+        "target": "normal force"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "provides",
+        "target": "differential motion model"
+      },
+      {
+        "source": "differential motion model",
+        "relation": "combines",
+        "target": "angular velocity"
+      },
+      {
+        "source": "differential motion model",
+        "relation": "is used for",
+        "target": "rotation motion"
+      },
+      {
+        "source": "differential motion model",
+        "relation": "is used for",
+        "target": "translation motion"
+      },
+      {
+        "source": "unit sphere object",
+        "relation": "is modeled with",
+        "target": "active surface contact"
+      },
+      {
+        "source": "multi-sphere motion model",
+        "relation": "extends",
+        "target": "unit sphere object"
+      },
+      {
+        "source": "multi-sphere motion model",
+        "relation": "applies to",
+        "target": "arbitrary object shapes"
+      },
+      {
+        "source": "rotation motion",
+        "relation": "combined with",
+        "target": "translation motion"
+      },
+      {
+        "source": "translation motion",
+        "relation": "enables",
+        "target": "manipulation graph"
+      },
+      {
+        "source": "manipulation graph",
+        "relation": "sequences",
+        "target": "rotation motion"
+      },
+      {
+        "source": "manipulation graph",
+        "relation": "sequences",
+        "target": "translation motion"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "is customizable for",
+        "target": "robot hand"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "is customizable for",
+        "target": "human hand"
+      },
+      {
+        "source": "Roller Ring (RR)",
+        "relation": "requires",
+        "target": "compliant underlying gripper"
+      },
+      {
+        "source": "power grasp",
+        "relation": "supports",
+        "target": "stable in-hand manipulation"
+      },
+      {
+        "source": "precision grasp",
+        "relation": "supports",
+        "target": "in-hand manipulation"
+      }
+    ],
+    "inventive_features": [
+      "Wearable modular attachment that augments in-hand manipulation through active surfaces without changing the underlying hand's existing capability",
+      "Active surface-based manipulation generalized across different robot and human hands",
+      "General differential motion model showing object motion as a weighted combination of multiple active-surface motions",
+      "Capability to achieve complete in-hand manipulation with as few as two active-surface contacts through non-holonomic object motions",
+      "Extension of the rotation model to arbitrary object shapes using a multi-sphere weighting by contact distance to the rotation axis",
+      "Translation model that complements rotation to provide a complete manipulation solution",
+      "Angled active surface arrangement on the hand-mounted device to support manipulation with non-colinear motions",
+      "Customizable conformable affixing sleeve module enabling attachment to different hand geometries"
+    ],
+    "optional_features": [
+      "Single degree-of-freedom active surface implementation using a timing belt and roller spur",
+      "Needle bearings used to guide the timing belt and constrain lateral motion",
+      "12V N20 micro DC motor as the actuator",
+      "3D-printed components using PLA for plates/gears and TPU for belt/CASM",
+      "CASM implemented as an inverted quatrefoil with compliance to deform around the attachment point",
+      "Empirically selected 30-degree angle between active surface and CASM for proof of concept",
+      "Use of 3 RRs in experiments to reduce detours versus 2 RRs",
+      "Velocity-control teleoperation used to drive the prototype",
+      "Prototype tested on a Yale Model O hand and a human hand",
+      "Reported limitations including geometric constraints, friction from scratching/slipping, and reliance on compliance of the base gripper"
+    ]
+  },
+  "baseline_claim": "A method of augmenting in-hand manipulation of an object held by a grasping system, comprising: affixing a plurality of wearable modular active-surface devices to respective portions of the grasping system such that each wearable modular active-surface device provides a movable contact surface for contacting the object; and controlling the plurality of wearable modular active-surface devices to move the movable contact surfaces relative to the object in non-colinear motions to generate differential contact motion at the respective contact surfaces while maintaining the grasp on the object, thereby effecting in-hand manipulation of the object without lifting a digit of the grasping system.",
+  "structured_claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation without changing an existing capability of the hand.",
+  "optimized_claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation without changing an existing capability of the hand.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation without changing an existing capability of the hand.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.83,
+        "detectability": 0.7,
+        "fidelity": 0.74,
+        "abstraction_risk": 0.28,
+        "complexity": 0.22,
+        "unsupported_features": [
+          "'plurality of wearable roller ring devices' is broader than the disclosure's core example but still supported in concept; however the claim does not recite the disclosed structural constraints that enable the differential model, such as angled active surfaces or the one-DoF belt/roller implementation",
+          "'causing motion of the active surfaces ... relative to the hand while maintaining contact' is supported generally, but the disclosure emphasizes slipping/scratching or non-holonomic differential motion rather than any motion in contact",
+          "'generating differential contact motions at a plurality of contact points' is supported, but the claim omits the disclosed dependence on contact force, friction, and distance-to-axis weighting in the multi-sphere model",
+          "'selected so that motion of the object is determined by a weighted combination of motions of the active surfaces' captures the core idea, but the disclosure presents this as a derived equilibrium model with torque balance; the claim omits that the weights derive from contact force and/or radius terms",
+          "'without changing an existing capability of the hand' is stated in the disclosure, but it is more of an intended effect than a concrete method step"
+        ],
+        "missing_features": [
+          "Angled active-surface arrangement to make the motions non-colinear",
+          "Conformable affixing sleeve module details enabling attachment to different hand geometries",
+          "The differential/weighted motion model tied to contact force and friction coefficient",
+          "The multi-sphere extension for arbitrary object shapes using distance-to-rotation-axis weighting",
+          "The translation model as a separate completeness component",
+          "Non-holonomic/detour behavior that is central to the disclosed manipulation framework",
+          "The disclosure\u2019s emphasis that the device works with robot and human hands and can be mounted without retuning or redesign"
+        ],
+        "feedback": [
+          "If you want closer fidelity to the disclosure, recite that the roller rings have angled active surfaces mounted non-colinearly on the hand-mounted devices.",
+          "Replace the broad result language 'motion ... is determined by a weighted combination' with concrete model language tied to contact forces, friction, and/or distances to the rotation axis.",
+          "Consider adding the separate translation model or stating that rotation and translation are both supported by the differential motion framework.",
+          "If detectability matters, define observable mounting and actuation features more concretely, such as the active surface/belt arrangement and the CASM attachment.",
+          "Reduce abstraction by removing the purely functional 'without changing an existing capability' phrase or tying it to a structural limitation of the attachment and mounting scheme.",
+          "If desired, narrow the claim to the disclosed proof-of-concept architecture: wearable ring device, active surface, CASM, and non-colinear arrangement on multiple fingers or hand locations."
+        ]
+      },
+      "utility": 0.7483333333333334,
+      "accepted": true,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 1,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object such that the active surfaces produce slipping or scratching contact motions at a plurality of contact points on the object; and thereby generating differential contact motions at the plurality of contact points to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are determined by a weighted combination of motions of the active surfaces based on contact force and friction at the contact points, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation.",
+      "scores": {
+        "breadth": 0.55,
+        "novelty": 0.9,
+        "detectability": 0.7,
+        "fidelity": 0.62,
+        "abstraction_risk": 0.5,
+        "complexity": 0.42,
+        "unsupported_features": [
+          "\"plurality of roller ring devices\" and the specific use of a conformable affixing sleeve module as a mandatory mounting mechanism are implementation details not required by the core inventive concept, though disclosed",
+          "\"slipping or scratching contact motions\" is phrased as a required mode of operation rather than a derived consequence/operating condition; the disclosure uses this language more descriptively and in connection with frictional differential motion",
+          "\"weighted combination of motions ... based on contact force and friction\" partially abstracts the disclosed k_i / r_i dependent models and omits the explicit distinction between rotation and translation models"
+        ],
+        "missing_features": [
+          "Explicit indication that the device is wearable on both robot hands and human hands",
+          "The claim does not recite that the RR is modular and can augment existing hands without changing their underlying capabilities",
+          "The disclosed angled active-surface arrangement is absent, including the angle/non-colinear geometry used to enable the differential motion",
+          "The claim omits the specific generalized motion-model framing: rotation model, multi-sphere extension for arbitrary object shapes, and separate translation model",
+          "The claim omits the 'as few as two active surfaces' core teaching and the non-holonomic/detour aspect that is central to the disclosure",
+          "The claim does not recite the active-surface implementation details (timing belt/roller spur/needle bearings/motor), which are optional but support the disclosed embodiment",
+          "The claim does not require the compliance relationship with the underlying gripper that the disclosure emphasizes as important for successful operation"
+        ],
+        "feedback": [
+          "If you want closer fidelity to the disclosure, add the wearable modular augmentation aspect, especially that the RR can be affixed to existing robot and human hands without redesigning the base hand.",
+          "Consider reciting the angled active-surface geometry or the requirement that the active surfaces are non-colinear, since that is a key enabling feature in the spec.",
+          "If the goal is broader coverage, you may keep the current abstraction, but replace the single weighted-combination clause with separate rotation and translation limitations tied to the disclosed motion model.",
+          "To improve detectability and clarity, specify observable structural features such as the CASM mounting, the active surface being a timing-belt surface, or the plurality of contacts generated by multiple RR devices.",
+          "For better claim structure, break the long middle clause into distinct steps: mounting, actuating relative motion, maintaining contact, and generating rotation/translation through differential motion.",
+          "If you want stronger novelty preservation, include the non-holonomic manipulation capability and the ability to achieve complete manipulation with as few as two contacts, while avoiding overcommitting to exact equations."
+        ]
+      },
+      "utility": 0.6416666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 2,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the plurality of contact points, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation without changing an existing capability of the hand.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.91,
+        "detectability": 0.54,
+        "fidelity": 0.68,
+        "abstraction_risk": 0.34,
+        "complexity": 0.42,
+        "unsupported_features": [
+          "plurality of wearable roller ring devices mounted to the hand with each device including an active surface and CASM mounting",
+          "maintaining contact between active surfaces and object while moving them",
+          "non-colinear active-surface motions arranged to provide in-hand manipulation",
+          "weighted combination of motions based on contact force and friction at multiple contact points",
+          "rotation motion or translation motion produced within the grasp",
+          "without changing an existing capability of the hand"
+        ],
+        "missing_features": [
+          "explicitly wearable by both robot and human hands",
+          "timing belt / roller spur / needle bearing active-surface implementation",
+          "single-DoF active surface on each RR",
+          "angled active surface relative to the hand-mounted sleeve",
+          "ability to work with as few as two contacts / devices",
+          "multi-sphere extension for arbitrary object shapes",
+          "non-holonomic detour / differential-motion characterization",
+          "compliance dependence of the underlying gripper / hand",
+          "customizable CASM for different hand geometries"
+        ],
+        "feedback": [
+          "Tighten antecedent basis: introduce the plurality of roller ring devices before referring to 'the active surfaces' and 'the plurality of contact points'.",
+          "Consider recasting 'thereby generating' into clearer causal structure, e.g., 'causing ... to generate'.",
+          "If you want stronger disclosure fidelity, add the angled mounting relationship and the fact that the RR is a modular wearable attachment usable on robot and human hands.",
+          "The weighted-combination clause is good for novelty preservation, but it is somewhat abstract; consider tying it more closely to the disclosed equations or to 'based on contact force and relative velocity/friction'.",
+          "If detectability is important, include observable structural or operational limits such as maintaining grasp contact, non-colinearity, or the CASM attachment geometry.",
+          "Reduce breadth loss by removing any implication that all plurality sizes or all hand types are required; the disclosure supports at least two devices and different hand types, but not universal performance guarantees."
+        ]
+      },
+      "utility": 0.6916666666666668,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object, the active surfaces being arranged with non-colinear motion directions; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces, the weighted combination being based on contact force and friction at the contact points and, for rotation motion, a distance of each contact point from a rotation axis.",
+      "scores": {
+        "breadth": 0.62,
+        "novelty": 0.88,
+        "detectability": 0.58,
+        "fidelity": 0.54,
+        "abstraction_risk": 0.57,
+        "complexity": 0.41,
+        "unsupported_features": [
+          "plurality of wearable roller ring devices",
+          "active surfaces being arranged with non-colinear motion directions",
+          "weighted combination being based on contact force and friction at the contact points",
+          "for rotation motion, a distance of each contact point from a rotation axis"
+        ],
+        "missing_features": [
+          "modular / wearable attachment that does not change the underlying hand's existing capability",
+          "explicit conformable affixing sleeve module (CASM) attachment structure as a key customization feature",
+          "coverage of both robot hands and human hands",
+          "explicit non-holonomic manipulation / detour concept",
+          "explicit ability to handle arbitrary object shapes via the multi-sphere model",
+          "explicit translation model as a distinct complement to rotation",
+          "maintaining contact without lifting a finger / without breaking contact",
+          "single active-surface implementation details are omitted, though the disclosure emphasizes them as enabling the differential effect with multiple devices"
+        ],
+        "feedback": [
+          "Consider tying the claim more closely to the disclosed core by explicitly reciting the modular wearable attachment aspect and the CASM-based customization, rather than only saying the devices are mounted to the hand.",
+          "If you want stronger novelty preservation, add the non-holonomic nature of the manipulation and the idea that as few as two active-surface contacts can provide a complete manipulation skill set.",
+          "For better detectability, define measurable structural or operational limits for 'non-colinear motion directions' and how the weighted combination is realized, or recite the controller/kinematic relationship more concretely.",
+          "The phrase 'weighted combination based on contact force and friction' is conceptually supported, but it is somewhat result-oriented; consider anchoring it to the disclosed equilibrium torque balance or specific motion equations.",
+          "The claim may be broadened beyond the disclosure by covering any plurality of roller rings and any object grasped by a hand; if desired, narrow to active-surface devices having the angled active surface and wearable modular form shown in the disclosure.",
+          "Improve antecedent basis and structure by introducing the object-contacting points and the active surfaces more cleanly, and by separating rotation and translation as alternative dependent branches or distinct steps.",
+          "The current claim is reasonably concise, but it compresses several distinct inventive concepts into one clause; consider splitting into apparatus-like structural features and method steps to reduce abstraction risk and improve clarity."
+        ]
+      },
+      "utility": 0.6066666666666668,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 4,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the contact points, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation without changing an existing capability of the hand.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.9,
+        "detectability": 0.72,
+        "fidelity": 0.68,
+        "abstraction_risk": 0.58,
+        "complexity": 0.44,
+        "unsupported_features": [
+          "\"motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction\" is stated in broad functional terms without the claim reciting the actual motion-model structure from the disclosure",
+          "\"non-colinear active-surface motions\" is supported conceptually, but the claim does not specify the angled arrangement/orthogonality conditions discussed in the disclosure",
+          "\"without changing an existing capability of the hand\" is supported as an intended effect, but not as a verifiable structural limitation"
+        ],
+        "missing_features": [
+          "The disclosure emphasizes the modular wearable Roller Ring as a generalized attachment for both robot and human hands; the claim recites only \"a hand\" generically and does not expressly cover both use cases",
+          "The disclosure includes the customizable CASM as the attachment interface with compliance/deformation behavior; the claim recites CASM but omits the customizable fit/geometry constraints that enable attachment to different hands",
+          "The disclosure\u2019s core inventive motion model includes the differential/non-holonomic aspect across multiple active-surface contacts and the extension to arbitrary object shapes via a multi-sphere weighting by distance to rotation axis; the claim omits the distance-to-axis weighting and the arbitrary-shape extension",
+          "The disclosure presents both rotation and translation models as part of a complete manipulation solution; the claim includes both as alternatives but does not capture the sequencing/manipulation-graph concept used to achieve arbitrary pose changes",
+          "The disclosure\u2019s implementation details such as the active-surface belt/ring structure, timing belt, roller spur, and single-DoF architecture are not recited, which narrows correspondence to the disclosed embodiment"
+        ],
+        "feedback": [
+          "Clarify the claim structure by separating the mounting step, the active-surface actuation step, and the resulting manipulation step into clearer limitations with stronger antecedent basis",
+          "If broader protection is desired, replace the functional weighted-combination language with a more specific recitation of the differential motion model, including how multiple contact motions contribute to object motion",
+          "Consider reciting that the plurality of devices are mounted on different fingers or positions with non-colinear axes/angles, if that geometry is central to the inventive concept",
+          "Add a limitation reflecting the customizable conformable affixing sleeve module\u2019s ability to adapt to different hand geometries, if attachment versatility is important",
+          "If detectability is important, consider adding observable structural or operational features such as the active surface being a moving belt/ring and the maintained-contact manipulation being performed without lifting the finger",
+          "To better preserve the disclosure\u2019s core, consider adding the arbitrary-object-shape extension and/or the ability to achieve complete in-hand manipulation using as few as two contacts or multiple contacts for reduced detours"
+        ]
+      },
+      "utility": 0.6766666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 5,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the active surfaces are arranged with non-colinear motions, and wherein the differential contact motions are selected such that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the contact points.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.88,
+        "detectability": 0.67,
+        "fidelity": 0.82,
+        "abstraction_risk": 0.34,
+        "complexity": 0.42,
+        "unsupported_features": [
+          "plurality of wearable roller ring devices",
+          "each roller ring device including an active surface configured to contact the object",
+          "causing motion of the active surfaces relative to the hand",
+          "generation of differential contact motions at a plurality of contact points",
+          "motion determined by a weighted combination of motions of the active surfaces based on contact force and friction"
+        ],
+        "missing_features": [
+          "explicit recitation that the Roller Ring is modular and wearable by both robot and human hands",
+          "the core differential motion model for rotation using as few as two non-colinear active surface contacts",
+          "extension of the rotation model to arbitrary object shapes via multi-sphere weighting by distance to the rotation axis",
+          "the translation model needed for a complete manipulation solution",
+          "the non-holonomic/detour limitation and/or sequencing of rotation and translation via a manipulation graph",
+          "the angled active surface arrangement as a design principle supporting non-colinear motion",
+          "the requirement or advantage of a compliant underlying gripper for stable operation"
+        ],
+        "feedback": [
+          "Consider tightening the claim around the disclosed core: a modular wearable attachment that augments existing hands without changing their capabilities, with active surfaces arranged non-colinearly.",
+          "If the goal is to preserve the invention\u2019s main inventive thrust, add language capturing the differential weighted-motion model and its non-holonomic nature, especially that two or more active surfaces can cooperate to manipulate the object.",
+          "Add explicit support for the arbitrary-object extension and translation aspect if you want coverage of the full disclosed system, not just generic active-surface manipulation.",
+          "For better detectability and antecedent basis, define the active surfaces/contact points more concretely and specify how the weighted combination is determined or observed.",
+          "The phrase 'thereby generating' and the final functional weighting clause are somewhat result-oriented; consider recasting as structural/operational limitations tied to the device arrangement and actuation relationship.",
+          "If broad coverage is desired, you may remove some implementation-specific limitations such as the conformable affixing sleeve module unless attachment adaptability is important to the claim scope."
+        ]
+      },
+      "utility": 0.725,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 6,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the plurality of contact points, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.86,
+        "detectability": 0.63,
+        "fidelity": 0.71,
+        "abstraction_risk": 0.58,
+        "complexity": 0.46,
+        "unsupported_features": [
+          "plurality of wearable roller ring devices mounted to the hand",
+          "motion of the active surfaces relative to the hand while maintaining contact between the active surfaces and the object",
+          "differential contact motions at a plurality of contact points on the object",
+          "motion of the object determined by a weighted combination of motions of the active surfaces based on contact force and friction at the plurality of contact points",
+          "plurality of roller ring devices arranged with non-colinear active-surface motions",
+          "conformable affixing sleeve module as the mounting interface for each device"
+        ],
+        "missing_features": [
+          "explicit modularity/general applicability across both robot hands and human hands",
+          "ability to achieve complete in-hand manipulation from as few as two contacts via non-holonomic motions",
+          "extension of the rotation model to arbitrary object shapes via multi-sphere weighting by distance to rotation axis",
+          "translation model details or the requirement that rotation and translation together provide a complete manipulation solution",
+          "angled active surface arrangement relative to the hand/finger axis",
+          "underlying claim that the device does not change the existing capability of the base hand",
+          "compliance dependence / requirement for a compliant underlying gripper"
+        ],
+        "feedback": [
+          "Consider replacing the broad functional phrase 'thereby generating differential contact motions' with clearer structural/operational language tied to how the active surface moves the object.",
+          "If you want better fidelity to the disclosure, add the angled active-surface orientation and the modular attachment across different hand types (robot and human).",
+          "If you want stronger support for the core inventive concept, recite that as few as two non-colinear active surfaces can provide complete in-hand manipulation, or at least acknowledge the non-holonomic differential-motion model.",
+          "The current claim is reasonably concise, but the weighted-combination clause is somewhat abstract; consider defining the relationship more concretely as a result of multiple active surfaces acting with different velocities/forces.",
+          "The claim should clarify whether 'mounting a plurality of wearable roller ring devices' means two or more devices, and whether each device is independently mounted with its own CASM.",
+          "For detectability, include observable features such as the active surface being a timing-belt surface or the angled orientation, if those are intended to be claimed.",
+          "Terminology is generally understandable, but 'plurality of contact points on the object' and 'motion of the object within the grasp' could be tightened to better match the disclosure's rotation/translation model and antecedent structure."
+        ]
+      },
+      "utility": 0.65,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 7,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; positioning the plurality of wearable roller ring devices such that the active surfaces thereof are non-colinear; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object and while the active surfaces slip or scratch relative to the object; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the contact points, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation without changing an existing capability of the hand.",
+      "scores": {
+        "breadth": 0.68,
+        "novelty": 0.88,
+        "detectability": 0.58,
+        "fidelity": 0.57,
+        "abstraction_risk": 0.49,
+        "complexity": 0.53,
+        "unsupported_features": [
+          "'non-colinear active-surface motions' as a generalized requirement; the disclosure emphasizes non-colinear placement/arrangement and examples of orthogonal surfaces, but not this exact motion-language as a claim predicate",
+          "'weighted combination of motions of the active surfaces based on contact force and friction' is a derived model feature that is supported in the disclosure, but the claim omits the specific equilibrium/non-holonomic conditions and variables that make it technically concrete",
+          "'generate differential contact motions at a plurality of contact points' is broad and somewhat result-oriented compared with the disclosure's more specific torque-balance and slipping/scratching contact mechanics"
+        ],
+        "missing_features": [
+          "Explicit limitation that the devices are modular and wearable on both robot and human hands",
+          "Specific recitation that the active surface is a timing-belt-based surface driven by a motor/roller spur/needle-bearing structure",
+          "The conformable affixing sleeve module (CASM) being customizable/inverted quatrefoil for adaptation to different hand geometries",
+          "The core differential motion model as a weighted sum of angular velocities (and its extension to N contacts)",
+          "The multi-sphere extension for arbitrary object shapes using distance-to-axis weighting",
+          "The translation model and/or manipulation graph sequencing rotation and translation to reach arbitrary poses",
+          "The disclosure's emphasis on as few as two devices/contacts to achieve complete manipulation, if that scope is intended"
+        ],
+        "feedback": [
+          "Tighten the claim around the disclosed core inventive architecture: modular wearable RR devices with CASM attachment and non-colinear placement on the hand.",
+          "If you want stronger fidelity, recite the specific active-surface implementation or at least the belt-driven active surface rather than only 'an active surface.'",
+          "Consider replacing the broad 'thereby generating differential contact motions' language with a more concrete motion relationship, e.g. torque-balanced slip/scratch causing object motion as a weighted combination of surface motions.",
+          "If broader coverage is desired, keep the method form but add dependent claims for the timing-belt/roller-spur implementation, the 30-degree angled arrangement, and the two-contact/orthogonal-motion case.",
+          "Clarify antecedent basis and structure: 'the plurality of roller ring devices' is introduced before 'each roller ring device' but can be improved by defining a single 'roller ring device' first and then pluralizing.",
+          "For detectability, add observable setup/operation features such as mounted to finger segments, maintaining contact while surfaces slip, and hand/object manipulation outcome rather than only internal weighting logic."
+        ]
+      },
+      "utility": 0.6149999999999999,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 8,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object such that the active surfaces move in non-colinear directions; and thereby generating differential contact motions at a plurality of contact points on the object to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the plurality of contact points, and wherein the plurality of roller ring devices are arranged to provide in-hand manipulation without retuning or redesign of the hand.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.91,
+        "detectability": 0.58,
+        "fidelity": 0.66,
+        "abstraction_risk": 0.43,
+        "complexity": 0.52,
+        "unsupported_features": [
+          "'without retuning or redesign of the hand' is not claimed as a core structural limitation in the disclosure, though it is discussed as an experimental advantage",
+          "'motion of the active surfaces ... relative to the hand' is broader than the disclosure, which focuses on active-surface motion relative to the object/contact and differential object motion",
+          "'weighted combination of motions ... based on contact force and friction' is a high-level functional summary that is only partially and indirectly supported by the derived motion models"
+        ],
+        "missing_features": [
+          "The claim omits the disclosure\u2019s emphasis that the RR is a modular wearable attachment usable on both robot and human hands",
+          "The claim omits the angled active-surface arrangement that is central to enabling non-colinear motions",
+          "The claim omits that the device can provide complete manipulation with as few as two active-surface contacts and that additional devices improve dexterity",
+          "The claim omits the multi-sphere extension for arbitrary object shapes",
+          "The claim omits the translation-specific motion model and the sequencing of rotation and translation via a manipulation graph",
+          "The claim omits the compliance-dependent CASM geometry details that support attachment across hand types",
+          "The claim omits the disclosure that the RR can be attached without changing the underlying hand capability"
+        ],
+        "feedback": [
+          "Tighten antecedent basis and structure by introducing 'the plurality of wearable roller ring devices' and then consistently referring to 'the roller ring devices' or 'the active surfaces'.",
+          "Replace result-oriented language ('thereby generating', 'selected so that') with more concrete operational steps tied to how the surfaces are actuated.",
+          "Add the angled mounting feature if you want to better preserve the core inventive concept of non-colinear active-surface motions.",
+          "Consider reciting that the device is modular and attachable to robot and human hands to better track the disclosure.",
+          "If breadth is desired, remove or soften 'without retuning or redesign of the hand' unless you can support it as an inherent operational feature rather than an experimental observation.",
+          "If detectability is important, consider reciting observable physical features such as the angled active surfaces, CASM attachment, and simultaneous actuation of multiple devices rather than only the functional outcome."
+        ]
+      },
+      "utility": 0.6566666666666666,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 9,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including a one-degree-of-freedom active surface formed by a timing belt and mounted to the hand by a conformable affixing sleeve module; orienting the plurality of roller ring devices on the hand such that active-surface motions of the roller ring devices are non-colinear; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object and while the active surfaces slip or scratch against the object at a plurality of contact points; and thereby generating differential contact motions at the plurality of contact points to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected based on contact force and friction at the plurality of contact points such that motion of the object is determined by a weighted combination of motions of the active surfaces, the weighted combination having weights that depend on at least one of the contact force, the friction, or a distance from a respective contact point to a rotation axis.",
+      "scores": {
+        "breadth": 0.8,
+        "novelty": 0.92,
+        "detectability": 0.72,
+        "fidelity": 0.84,
+        "abstraction_risk": 0.38,
+        "complexity": 0.42,
+        "unsupported_features": [
+          "'selected based on contact force and friction' is more specific than the disclosure's derivation, which mainly treats the weights as arising from contact force magnitude and relative velocity; friction is implicit rather than explicitly a selection criterion",
+          "'distance from a respective contact point to a rotation axis' is disclosed for the multi-sphere extension, but the claim blends it into a generic weighting rule for all motions including translation",
+          "'while the active surfaces slip or scratch against the object' is supported as a characteristic of the disclosed manipulation mode, but the disclosure presents it as a consequence/operating condition rather than an express required limitation for every embodiment"
+        ],
+        "missing_features": [
+          "The disclosure emphasizes that the device is wearable and modular, capable of being attached to both robot hands and human hands without changing the underlying hand's existing capability",
+          "The claim omits the completeness aspect: as few as two non-colinear active-surface contacts can provide a complete in-hand manipulation skill set",
+          "The claim does not expressly cover the extension to arbitrary object shapes via the multi-sphere model",
+          "The claim omits the use of a manipulation graph / sequencing of rotation and translation motions to reach arbitrary pose changes",
+          "The claim does not recite the underlying practical constraint that the hand/grasp is typically compliant or that the system relies on maintaining stable grasp contact"
+        ],
+        "feedback": [
+          "Consider tightening the weighting language to better match the disclosure: weights are derived from contact force magnitude and relative surface velocity; reserve the radius-to-axis factor specifically for the arbitrary-object extension.",
+          "If broader coverage is desired, explicitly add that the roller ring devices are wearable and modular attachments adaptable to robot and human hands.",
+          "To better preserve the core inventive contribution, recite that two non-colinear active surfaces can be sufficient for complete manipulation, or at least mention the non-holonomic/differential nature of the motion model.",
+          "If detectability is important, consider adding observable structural limitations such as the angled active surface arrangement and the conformable affixing sleeve module.",
+          "Reduce abstraction risk by avoiding 'thereby generating' language unless paired with concrete operational steps that make the motion mechanism clear."
+        ]
+      },
+      "utility": 0.7466666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    },
+    {
+      "iteration": 10,
+      "claim": "1. A method of augmenting in-hand manipulation of an object grasped by a hand, the method comprising: mounting a plurality of wearable roller ring devices to the hand, each roller ring device including an active surface configured to contact the object and being mounted to the hand by a conformable affixing sleeve module; causing motion of the active surfaces of the plurality of roller ring devices relative to the hand while maintaining contact between the active surfaces and the object such that the active surfaces slip or scratch relative to the object at a plurality of contact points; and thereby generating differential contact motions at the plurality of contact points to produce at least one of a rotation motion or a translation motion of the object within the grasp, wherein the differential contact motions are selected so that motion of the object is determined by a weighted combination of motions of the active surfaces based on contact force and friction at the plurality of contact points, and wherein the plurality of roller ring devices are arranged with non-colinear active-surface motions to provide in-hand manipulation.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.88,
+        "detectability": 0.63,
+        "fidelity": 0.68,
+        "abstraction_risk": 0.58,
+        "complexity": 0.42,
+        "unsupported_features": [
+          "\"plurality of wearable roller ring devices\" is broader than the disclosure's main emphasis on modular RR attachments, but the claim does not specify the angled active-surface geometry that the paper treats as important for full manipulability",
+          "\"while maintaining contact\" and \"slip or scratch\" are supported conceptually, but the claim omits the disclosure's need for stable grasp/compliant underlying gripper to actually sustain those contacts",
+          "\"weighted combination of motions of the active surfaces based on contact force and friction\" is supported in concept, but the claim does not reflect the disclosure's separate treatment of rotation and translation models or the multi-sphere weighting by distance to axis for arbitrary shapes",
+          "\"plurality of contact points\" and \"non-colinear active-surface motions\" are supported generally, but the claim does not specify the paper's orthogonality/non-holonomic detour concept used to reach complete manipulation",
+          "\"conformable affixing sleeve module\" is supported, but the claim omits the specific customizable/inverted-quatrefoil implementation disclosed as the attachment mechanism",
+          "\"motion of the object is determined by a weighted combination\" is more of an outcome statement than a structural/operational limitation, and the exact physical relationship is not fully grounded in claim language"
+        ],
+        "missing_features": [
+          "The angled active surface arrangement relative to the finger/hand axis, which the disclosure presents as important to obtaining full spatial manipulation",
+          "The distinction that as few as two active-surface contacts can provide a complete manipulation skill set through non-holonomic motions",
+          "The multi-sphere extension for arbitrary object shapes, including weighting by distance from the rotation axis",
+          "The explicit translation model separate from rotation, and the idea that rotation and translation are sequenced in a manipulation graph",
+          "The requirement or practical dependence on a compliant underlying gripper/hand to maintain stable contact",
+          "The disclosure's specific implementation details of the RR assembly (timing belt, roller spur, needle bearings, micro DC motor) if hardware specificity is desired",
+          "The experimental context showing applicability to both robot and human hands"
+        ],
+        "feedback": [
+          "Consider recasting the claim as two coordinated parts: mounting/structural setup of the RR devices and the manipulation operation, to improve antecedent basis and logical flow.",
+          "If you want closer fidelity to the disclosure, add the angled active-surface geometry and the notion that two non-colinear contacts can generate the differential motion model, with more contacts improving dexterity.",
+          "To improve detectability, replace broad result language like \"thereby generating differential contact motions\" with observable operational steps such as actively driving the roller rings at differing velocities while maintaining surface contact.",
+          "If rotation and translation are both intended, state them explicitly as alternative or sequential outputs, and consider including the translation-specific constraint or a separate dependent claim.",
+          "If breadth is preferred, keep the claim at the functional level but avoid overclaiming the full generality of the paper's theory unless you include the corresponding supporting limitations (compliance, non-colinearity, and/or multiple contacts).",
+          "Clean up terminology consistency: use either \"roller ring device\" or \"RR\" throughout after introduction, and make clear whether \"plurality\" means two or more devices/contacts."
+        ]
+      },
+      "utility": 0.6616666666666667,
+      "accepted": false,
+      "accepted_utility": 0.7483333333333334
+    }
+  ],
+  "final_evaluations": [
+    {
+      "patent_id": "research1",
+      "model": "gpt-5.4-mini",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+      "method": "Baseline",
+      "breadth": 0.84,
+      "novelty": 0.88,
+      "detectability": 0.76,
+      "fidelity": 0.86,
+      "abstraction_risk": 0.36,
+      "complexity": 0.2,
+      "utility": 0.7966666666666667,
+      "unsupported_count": 0,
+      "missing_count": 6,
+      "word_count": 100,
+      "feedback": "[\"Consider adding that the active-surface devices are arranged so their surface motion directions are non-colinear, preferably via angled mounting relative to corresponding digits or hand portions, to better track the disclosed mechanism rather than only the control outcome.\", \"Consider reciting that at least two devices are sufficient to produce non-holonomic differential manipulation, if support for that breadth is desired and important.\", \"If protection of the modular attachment concept is important, add a limitation covering a customizable conformable affixing structure configured to mount the devices on different robot or human hands.\", \"To preserve a key disclosed advantage, add that the devices augment manipulation without materially changing the preexisting grasping capability of the grasping system.\", \"If desired, clarify that the manipulation includes at least one of in-hand rotation and in-hand translation of the grasped object.\", \"For stronger detectability, replace or supplement 'thereby effecting in-hand manipulation' with observable functional language such as reorienting and/or translating the grasped object relative to the grasping system while contacts are maintained.\", \"Antecedent basis and structure are generally good, but 'without lifting a digit' may be slightly narrower than the disclosure's broader concept of manipulating without breaking contacts; consider whether 'without breaking grasp contact' better matches the disclosure.\", \"If broader coverage is intended, consider whether 'respective portions of the grasping system' should remain; if clearer claim scope is desired, specify fingers, thumb, palm, or other hand portions as disclosed embodiments.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Wearable modular active-surface devices are disclosed as Roller Rings attachable to robot and human hands, but the claim omits the disclosed angled active-surface arrangement whose spatial motions are not colinear.\", \"The disclosure emphasizes that as few as two devices can provide a complete manipulation skill set through non-holonomic differential motion; the claim recites only a generic plurality and does not preserve the disclosed minimum-complete arrangement.\", \"The disclosure's core transferability/customizability feature via a conformable affixing sleeve module (CASM) adaptable to different hands is not reflected.\", \"The disclosure stresses preservation of the original hand's existing capabilities and attachability to any robot or human hand; this is omitted.\", \"The differential motion model is central, including non-holonomic object motion and weighted combination of contact-induced motions; the claim captures differential contact motion only at a high level.\", \"Translation and rotation as the complete in-hand manipulation skill set are not expressly preserved.\"]"
+    },
+    {
+      "patent_id": "research1",
+      "model": "gpt-5.4-mini",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+      "method": "Structured",
+      "breadth": 0.72,
+      "novelty": 0.88,
+      "detectability": 0.74,
+      "fidelity": 0.8,
+      "abstraction_risk": 0.42,
+      "complexity": 0.38,
+      "utility": 0.7233333333333333,
+      "unsupported_count": 4,
+      "missing_count": 7,
+      "word_count": 165,
+      "feedback": "[\"Tighten the 'weighted combination' limitation to match the disclosure, e.g. state that object motion is determined by a weighted sum based on relative contact-motion and contact-force effects, and for some objects additionally contact geometry.\", \"If translation is retained, narrow it to supported embodiments: e.g. translation generated while constraining net object angular velocity, or translation generated by sequencing rotations and translations under the disclosed model.\", \"Consider reciting that each active surface is angled relative to the finger or mounting axis, and that at least two roller rings have non-colinear, preferably orthogonal, active-surface motion directions.\", \"Consider adding that the devices enable manipulation without lifting fingers / without breaking contact, which is a core disclosed advantage and more concrete than 'without changing an existing capability of the hand.'\", \"If CASM is kept, consider adding its role as a customizable conformable sleeve for mounting to robot or human hands; otherwise broaden mounting language to 'a conformable attachment module' if the goal is claim breadth.\", \"Clarify antecedent/logic by tying 'weighted combination' to the generated object motion more explicitly, and separate structural arrangement from functional result in distinct clauses.\", \"If stronger fidelity to the disclosure is desired, add that the method can be performed with as few as two roller ring devices to achieve complete non-holonomic in-hand manipulation.\", \"Avoid overclaiming arbitrary translation capability unless corresponding constraints from the motion model are included.\"]",
+      "unsupported_features": "[\"'weighted combination of motions of the active surfaces' is broader than the disclosure's specific weighted combination model, which depends on contact-force/relative-velocity factors k_i and, for arbitrary shapes, radius factors r_i\", \"'translation motion' is claimed generically, but the disclosure teaches translation subject to additional constraints and notes arbitrary translation is challenging, especially with few contacts\", \"'without changing an existing capability of the hand' is a broad functional statement drawn from the paper's high-level objective, but not a concretely delimited method step or verifiable structural limitation\", \"'conformable affixing sleeve module' as a mandatory feature may be narrower than the overall disclosure, which emphasizes modular wearability/customizable attachment but does not clearly establish CASM as the only mounting approach for the invention\"]",
+      "missing_features": "[\"angled active surfaces relative to finger/hand axis\", \"non-colinear spatial motions achieved by angled and preferably orthogonal arrangement of at least two roller rings\", \"minimum capability point that as few as two roller rings can provide complete non-holonomic in-hand manipulation skill sets\", \"non-holonomic nature of the manipulation and associated detour-based motion planning\", \"single-DoF active surface implementation using a belt-driven roller surface\", \"for arbitrary object shapes, weighting by distance/radius from contact to rotation axis\", \"translation constraint requiring net angular velocity cancellation\"]"
+    },
+    {
+      "patent_id": "research1",
+      "model": "gpt-5.4-mini",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+      "method": "Agentic",
+      "breadth": 0.72,
+      "novelty": 0.88,
+      "detectability": 0.74,
+      "fidelity": 0.8,
+      "abstraction_risk": 0.42,
+      "complexity": 0.38,
+      "utility": 0.7233333333333333,
+      "unsupported_count": 4,
+      "missing_count": 7,
+      "word_count": 165,
+      "feedback": "[\"Tighten the 'weighted combination' limitation to match the disclosure, e.g. state that object motion is determined by a weighted sum based on relative contact-motion and contact-force effects, and for some objects additionally contact geometry.\", \"If translation is retained, narrow it to supported embodiments: e.g. translation generated while constraining net object angular velocity, or translation generated by sequencing rotations and translations under the disclosed model.\", \"Consider reciting that each active surface is angled relative to the finger or mounting axis, and that at least two roller rings have non-colinear, preferably orthogonal, active-surface motion directions.\", \"Consider adding that the devices enable manipulation without lifting fingers / without breaking contact, which is a core disclosed advantage and more concrete than 'without changing an existing capability of the hand.'\", \"If CASM is kept, consider adding its role as a customizable conformable sleeve for mounting to robot or human hands; otherwise broaden mounting language to 'a conformable attachment module' if the goal is claim breadth.\", \"Clarify antecedent/logic by tying 'weighted combination' to the generated object motion more explicitly, and separate structural arrangement from functional result in distinct clauses.\", \"If stronger fidelity to the disclosure is desired, add that the method can be performed with as few as two roller ring devices to achieve complete non-holonomic in-hand manipulation.\", \"Avoid overclaiming arbitrary translation capability unless corresponding constraints from the motion model are included.\"]",
+      "unsupported_features": "[\"'weighted combination of motions of the active surfaces' is broader than the disclosure's specific weighted combination model, which depends on contact-force/relative-velocity factors k_i and, for arbitrary shapes, radius factors r_i\", \"'translation motion' is claimed generically, but the disclosure teaches translation subject to additional constraints and notes arbitrary translation is challenging, especially with few contacts\", \"'without changing an existing capability of the hand' is a broad functional statement drawn from the paper's high-level objective, but not a concretely delimited method step or verifiable structural limitation\", \"'conformable affixing sleeve module' as a mandatory feature may be narrower than the overall disclosure, which emphasizes modular wearability/customizable attachment but does not clearly establish CASM as the only mounting approach for the invention\"]",
+      "missing_features": "[\"angled active surfaces relative to finger/hand axis\", \"non-colinear spatial motions achieved by angled and preferably orthogonal arrangement of at least two roller rings\", \"minimum capability point that as few as two roller rings can provide complete non-holonomic in-hand manipulation skill sets\", \"non-holonomic nature of the manipulation and associated detour-based motion planning\", \"single-DoF active surface implementation using a belt-driven roller surface\", \"for arbitrary object shapes, weighting by distance/radius from contact to rotation axis\", \"translation constraint requiring net angular velocity cancellation\"]"
+    }
+  ]
+}

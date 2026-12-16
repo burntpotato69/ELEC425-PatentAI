@@ -1,0 +1,65 @@
+Claims (
+14
+)
+The invention claimed is:
+1
+. A method for operating a brake system of a vehicle, wherein the vehicle comprises an electric machine for a configured to implement regenerative braking of the vehicle and a drive unit configured to operate in an overrun mode to carry out an overrun braking of the vehicle, the method comprising the steps of:
+in response to detecting that a deceleration of the vehicle is initiated and a driving situation is suitable for regeneration, placing the drive unit into the overrun mode so as to initiate the overrun braking; and
+subsequently activating the regenerative braking so as to achieve a setpoint total regeneration torque, wherein the regenerative braking is activated only after a limit value for a difference between an actual overrun regeneration torque by the overrun braking and a setpoint overrun regeneration torque is undershot.
+2
+. The method according to
+claim 1
+, wherein the overrun braking is carried out by an internal combustion engine or by the electric machine.
+3
+. The method according to
+claim 1
+, wherein the vehicle is driven by an internal combustion engine and by the electric machine.
+4
+. The method according to
+claim 1
+, wherein the vehicle is driven by the electric machine and the overrun braking is carried out by the electric machine.
+5
+. The method according to
+claim 1
+, wherein a load change or an active initiation of braking or a two-footed driving or an engine coasting is the driving situation suitable for regeneration.
+6
+. A brake system for a vehicle configured to carry out the method according to
+claim 1
+, comprising:
+an electric machine which is configured to carry out regenerative braking of the vehicle;
+a drive unit configured to carry out overrun braking of the vehicle in the overrun mode of the drive unit;
+a first control unit or a sensor unit which is configured to detect initiation of deceleration of the vehicle and a driving situation suitable for regeneration; and
+a second control unit which is configured to initiate regenerative braking of the vehicle.
+7
+. A method for operating a brake system of a vehicle, wherein the vehicle comprises an electric machine configured to implement regenerative braking of the vehicle and a drive unit configured to operate in an overrun mode to carry out an overrun braking of the vehicle, the method comprising the steps of:
+in response to detecting that a deceleration of the vehicle is initiated and a driving situation is suitable for regeneration, placing the drive unit into the overrun mode so as to initiate the overrun braking; and
+subsequently activating the regenerative braking so as to achieve a setpoint total regeneration torque, wherein the regenerative braking is activated only after an actual drive torque of the drive unit reaches 0-100% of a setpoint overrun regeneration torque.
+8
+. The method according to
+claim 7
+, wherein the regenerative braking is activated as soon as the actual drive torque reaches 60-80% of the setpoint overrun regeneration torque.
+9
+. The method according to
+claim 7
+, wherein the overrun braking is carried out by an internal combustion engine or by the electric machine.
+10
+. The method according to
+claim 7
+, wherein the vehicle is driven by an internal combustion engine and by the electric machine.
+11
+. The method according to
+claim 7
+, wherein the vehicle is driven by the electric machine and the overrun braking is carried out by the electric machine.
+12
+. The method according to
+claim 7
+, wherein a load change or an active initiation of braking or a two-footed driving or an engine coasting is the driving situation suitable for regeneration.
+13
+. An electric vehicle, comprising:
+an electric machine, wherein the electric vehicle is drivable by the electric machine;
+wherein the electric machine is configured such that overrun braking of the electric vehicle takes place in an overrun mode, regenerative braking of the electric vehicle takes place in a regeneration mode, and the regenerative braking is activated subsequent to an initiation of the overrun braking only after a limit value for a difference between an actual overrun regeneration torque by the overrun braking and a setpoint overrun regeneration torque is undershot.
+14
+. A hybrid vehicle, comprising:
+an electric machine; and
+an internal combustion engine,
+wherein the hybrid vehicle is drivable by the electric machine and the internal combustion engine, wherein regenerative braking can be carried out by the electric machine in a regeneration mode, wherein overrun braking can be carried out by the internal combustion engine and/or by the electric machine in an overrun mode, and wherein the regenerative braking is activated subsequent to an initiation of the overrun braking only after a limit value for a difference between an actual overrun regeneration torque by the overrun braking and a setpoint overrun regeneration torque is undershot.

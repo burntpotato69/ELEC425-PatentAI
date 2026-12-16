@@ -1,0 +1,636 @@
+{
+  "patent_id": "US12608837B2",
+  "model": "gpt-5.4-mini",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "extended reality (XR) technology",
+      "head-mounted display (HMD)",
+      "portable device",
+      "tracker",
+      "processor",
+      "storage medium",
+      "transceiver",
+      "image capture device",
+      "sensor",
+      "accelerometer",
+      "map",
+      "map data",
+      "stable key frame",
+      "key frame",
+      "reference key frame",
+      "current key frame",
+      "neighboring key frame",
+      "stable key frame availability information",
+      "time duration since last connection",
+      "power off record",
+      "map identification",
+      "pose tracking",
+      "relocalization",
+      "pose drift",
+      "simultaneous localization and mapping (SLAM) algorithm",
+      "depth first search (DFS) algorithm",
+      "bundle adjustment (BA)",
+      "features",
+      "matching features"
+    ],
+    "relationships": [
+      {
+        "source": "portable device",
+        "relation": "communicatively connected to",
+        "target": "head-mounted display (HMD)"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "includes",
+        "target": "processor"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "includes",
+        "target": "storage medium"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "includes",
+        "target": "transceiver"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "includes",
+        "target": "image capture device"
+      },
+      {
+        "source": "portable device",
+        "relation": "includes",
+        "target": "processor"
+      },
+      {
+        "source": "portable device",
+        "relation": "includes",
+        "target": "storage medium"
+      },
+      {
+        "source": "portable device",
+        "relation": "includes",
+        "target": "transceiver"
+      },
+      {
+        "source": "portable device",
+        "relation": "includes",
+        "target": "sensor"
+      },
+      {
+        "source": "sensor",
+        "relation": "includes",
+        "target": "accelerometer"
+      },
+      {
+        "source": "sensor",
+        "relation": "includes",
+        "target": "image capture device"
+      },
+      {
+        "source": "image capture device",
+        "relation": "captures",
+        "target": "images"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "captures",
+        "target": "plurality of key frames"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "generates",
+        "target": "map data"
+      },
+      {
+        "source": "map data",
+        "relation": "used for establishing",
+        "target": "map"
+      },
+      {
+        "source": "map",
+        "relation": "updated over time by",
+        "target": "map data"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "generates",
+        "target": "stable key frame"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "outputs",
+        "target": "stable key frame"
+      },
+      {
+        "source": "stable key frame",
+        "relation": "received by",
+        "target": "portable device"
+      },
+      {
+        "source": "portable device",
+        "relation": "receives",
+        "target": "map data"
+      },
+      {
+        "source": "portable device",
+        "relation": "determines availability of",
+        "target": "stable key frame"
+      },
+      {
+        "source": "stable key frame availability information",
+        "relation": "obtained from",
+        "target": "head-mounted display (HMD)"
+      },
+      {
+        "source": "time duration since last connection",
+        "relation": "included in",
+        "target": "stable key frame availability information"
+      },
+      {
+        "source": "power off record",
+        "relation": "included in",
+        "target": "stable key frame availability information"
+      },
+      {
+        "source": "map identification",
+        "relation": "included in",
+        "target": "stable key frame availability information"
+      },
+      {
+        "source": "portable device",
+        "relation": "updates",
+        "target": "map"
+      },
+      {
+        "source": "portable device",
+        "relation": "updates map according to",
+        "target": "stable key frame"
+      },
+      {
+        "source": "portable device",
+        "relation": "updates map according to",
+        "target": "map data"
+      },
+      {
+        "source": "portable device",
+        "relation": "performs",
+        "target": "relocalization"
+      },
+      {
+        "source": "relocalization",
+        "relation": "performed according to",
+        "target": "stable key frame"
+      },
+      {
+        "source": "relocalization",
+        "relation": "performed according to",
+        "target": "map data"
+      },
+      {
+        "source": "relocalization",
+        "relation": "uses",
+        "target": "current key frame"
+      },
+      {
+        "source": "current key frame",
+        "relation": "corresponds to",
+        "target": "stable key frame"
+      },
+      {
+        "source": "relocalization",
+        "relation": "success determined by",
+        "target": "pose drift"
+      },
+      {
+        "source": "pose drift",
+        "relation": "compared with",
+        "target": "threshold"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "determines stability of",
+        "target": "key frame"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "captures",
+        "target": "features"
+      },
+      {
+        "source": "features",
+        "relation": "matched against",
+        "target": "matching features"
+      },
+      {
+        "source": "matching features",
+        "relation": "used to determine similarity between",
+        "target": "key frames"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "uses",
+        "target": "DFS algorithm"
+      },
+      {
+        "source": "DFS algorithm",
+        "relation": "selects",
+        "target": "neighboring key frame"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "uses",
+        "target": "BA"
+      },
+      {
+        "source": "BA",
+        "relation": "used to obtain",
+        "target": "pose drift"
+      },
+      {
+        "source": "head-mounted display (HMD)",
+        "relation": "may establish/update map based on",
+        "target": "SLAM algorithm"
+      },
+      {
+        "source": "portable device",
+        "relation": "may reuse",
+        "target": "map"
+      },
+      {
+        "source": "portable device",
+        "relation": "may reduce",
+        "target": "pose drift"
+      },
+      {
+        "source": "portable device",
+        "relation": "may reduce",
+        "target": "map loading time"
+      }
+    ],
+    "inventive_features": [
+      "HMD generates and outputs stable key frames derived from captured key frames for use in pose tracking",
+      "Portable device receives both stable key frames and map data, then conditionally updates its map based on whether the stable key frame is available",
+      "Stable key frame availability is determined using information from the HMD, including connection recency, power-off record, and/or map identification match",
+      "If the stable key frame is unavailable, the portable device updates the map without using the stable key frame",
+      "If available, the portable device performs relocalization using the stable key frame and map data before map update",
+      "Relocalization success can be determined by pose drift between the stable key frame and a corresponding current key frame",
+      "HMD identifies stable key frames based on stability and/or lifespan of key frames",
+      "Tree-structured key frames with DFS-based selection of neighboring key frames are used for stable key frame generation"
+    ],
+    "optional_features": [
+      "Portable device may be a remote controller or wireless controller of the HMD",
+      "Portable device may include at least one of an accelerometer and an image capture device",
+      "HMD includes processor, storage medium, transceiver, and image capture device",
+      "Portable device includes processor, storage medium, transceiver, and sensor",
+      "Image capture device may be a camera with CMOS or CCD sensor",
+      "Map can be updated using a SLAM algorithm",
+      "Stable key frame stability may be determined by comparing matching features between key frames",
+      "Stable key frame stability may be determined by number of similar key frames exceeding a threshold",
+      "Stable key frame stability may be determined by BA times and pose drift less than a threshold",
+      "Stable key frame may be determined stable if its lifespan exceeds a threshold",
+      "Key frames may include historical stable key frames",
+      "Neighboring key frames may be associated with weights indicating similarity",
+      "Portable device stores received data and updated map in storage medium"
+    ]
+  },
+  "baseline_claim": "1. A method of pose tracking, adapted to a portable device communicatively connected to a head-mounted display, the method comprising: receiving, by the portable device, a stable key frame from the head-mounted display; receiving, by the portable device, map data from the head-mounted display; determining, by the portable device, whether the stable key frame is available according to information obtained from the head-mounted display; and in response to the stable key frame being available, updating, by the portable device, a map for the pose tracking according to the stable key frame and the map data.",
+  "structured_claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information; and in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and, based on the relocalization, updating a map for the pose tracking according to the stable key frame and the map data.",
+  "optimized_claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and, based on the relocalization being successful, updating a map for the pose tracking according to the stable key frame and the map data; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information; and in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and, based on the relocalization, updating a map for the pose tracking according to the stable key frame and the map data.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.95,
+        "detectability": 0.82,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim omits the disclosed fallback branch where the portable device updates the map without using the stable key frame when the stable key frame is unavailable.",
+          "The claim omits the disclosed examples of how availability is determined, such as time since last connection, HMD power-off record, or map identification matching.",
+          "The claim omits the disclosed relocalization-success criterion based on pose drift between the stable key frame and a corresponding current key frame compared against a threshold.",
+          "The claim omits the disclosed option that map updating may be performed based on a SLAM algorithm.",
+          "The claim omits the disclosure that the portable device stores the received/updated map in a storage medium, though this is optional rather than core.",
+          "The claim does not expressly recite that the stable key frame is generated by the HMD from a plurality of key frames, though this may be outside the immediate method claim scope."
+        ],
+        "feedback": [
+          "Good overall alignment with the core inventive flow: receive stable key frame and map data, assess availability from HMD-provided information, then relocalize and update the map conditionally.",
+          "To better preserve the disclosure, consider adding an explicit alternative branch for when the stable key frame is unavailable, e.g., updating the map without using the stable key frame.",
+          "If stronger support is desired, add at least one concrete availability test from the specification (connection recency, power-off record, or map ID match).",
+          "Consider reciting the relocalization-success check using pose drift and a threshold if that is intended as a limiting feature.",
+          "The claim is already well-formed; minor tightening could improve antecedent/relationship clarity by making it explicit that the map is updated after successful relocalization."
+        ]
+      },
+      "utility": 0.875,
+      "accepted": true,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 1,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and, based on the relocalization being successful, updating a map for the pose tracking according to the stable key frame and the map data; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.92,
+        "novelty": 0.95,
+        "detectability": 0.86,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.18,
+        "complexity": 0.14,
+        "unsupported_features": [],
+        "missing_features": [
+          "No explicit examples of how availability is determined, such as time duration since last connection, power-off record, or map identification match.",
+          "No explicit statement that the relocalization success is determined by pose drift between the stable key frame and a corresponding current key frame.",
+          "No explicit recitation that the map update may be based on a SLAM algorithm."
+        ],
+        "feedback": [
+          "The claim is well aligned with the disclosed core portable-device pose-tracking workflow and preserves the main conditional use of a stable key frame.",
+          "Consider adding one or more disclosed availability criteria if broader support is desired, especially the connection-recency, power-off, or map-ID checks.",
+          "If stronger linkage to the disclosure is needed, add the pose-drift threshold test used to confirm successful relocalization.",
+          "Minor cleanup: the claim is structurally sound, but you may consider clarifying antecedent basis for 'the stable key frame' and 'the map' by introducing them more explicitly in the receiving clause.",
+          "If you want fuller disclosure coverage, add that the map may be updated based on a SLAM algorithm, though this is optional in the disclosure."
+        ]
+      },
+      "utility": 0.8816666666666667,
+      "accepted": true,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 2,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information, wherein the information includes at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power-off record of the head-mounted display, or a map identification corresponding to the stable key frame, and wherein determining whether the stable key frame is available comprises determining whether the time duration is less than a threshold, determining whether the head-mounted display was powered off during the time duration according to the power-off record, or determining whether the map identification matches a map identification of a map used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and, based on the relocalization being successful, updating a map for the pose tracking according to the stable key frame and the map data, wherein the relocalization being successful is determined by obtaining a pose drift between the stable key frame and a current key frame included in the map data and determining whether the pose drift is less than a threshold; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame, wherein updating the map is based on a simultaneous localization and mapping (SLAM) algorithm.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.93,
+        "detectability": 0.72,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.12,
+        "complexity": 0.41,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim omits the disclosure that map data is kept/received continuously while the stable key frame decision is made.",
+          "The claim omits the disclosed step of loading or clearing a stored stable key frame depending on availability.",
+          "The claim omits the optional but disclosed distinction that the portable device may update the map for pose tracking according to map data without the stable key frame when unavailable (it is present conceptually, but not the full conditional workflow).",
+          "The claim omits the HMD-side process of generating stable key frames from a plurality of spatially correlated key frames, including DFS-based neighboring key-frame selection.",
+          "The claim omits other disclosed stability tests such as feature matching between key frames, number of similar key frames, BA-times/reprojection-error type evaluation, and lifespan-based stability determination.",
+          "The claim omits that the portable device may store the received stable key frame and updated map in storage medium.",
+          "The claim omits that the portable device may include a sensor such as an accelerometer or image capture device, if broader system context is intended."
+        ],
+        "feedback": [
+          "Good overall coverage of the core portable-device method: reception of stable key frame/map data, availability check, relocalization, pose-drift-based success test, and fallback update without the stable key frame are all captured.",
+          "Consider splitting the long availability clause into clearer sub-clauses or dependent claims to improve readability and antecedent flow.",
+          "If you want fuller disclosure support, add an explicit step that map data continues to be received/kept while availability is assessed and that the stored stable key frame may be cleared when unavailable.",
+          "The phrase 'map identification corresponding to the stable key frame' is slightly imprecise versus the disclosure, which ties identification to the map or space rather than the key frame itself; consider revising to 'a map identification associated with a map corresponding to the stable key frame' or similar.",
+          "The claim is well grounded and not overly abstract; however, if breadth is important, consider moving some of the alternative availability criteria and SLAM limitation to dependent claims instead of the independent claim.",
+          "The claim\u2019s formulation is generally strong, but 'based on the relocalization being successful' can be tightened to 'in response to the relocalization being successful' for cleaner claim structure."
+        ]
+      },
+      "utility": 0.7866666666666666,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 3,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame, wherein the information includes at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display, or a map identification; determining whether the stable key frame is available according to the information; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data, determining whether the relocalization is successful based on a pose drift between the stable key frame and a current key frame included in the map data that corresponds to the stable key frame, and, based on the relocalization being successful, updating a map for the pose tracking according to the stable key frame and the map data; wherein the map is updated based on a simultaneous localization and mapping algorithm; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.68,
+        "novelty": 0.93,
+        "detectability": 0.78,
+        "fidelity": 0.86,
+        "abstraction_risk": 0.12,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "The disclosure also supports embodiments where the stable key frame availability is determined using only one of the listed information types, but the claim already captures that with 'at least one of'.",
+          "The disclosure mentions storing received stable key frames and updated maps in the portable device storage medium, but this is optional and not required to preserve core invention."
+        ],
+        "feedback": [
+          "The claim is well aligned with the core disclosed portable-device pose tracking flow and preserves the main inventive sequence: receive stable key frame/map data, assess availability from HMD-supplied information, relocalize if available, then update the map.",
+          "Consider simplifying 'determining whether the relocalization is successful based on a pose drift between the stable key frame and a current key frame included in the map data that corresponds to the stable key frame' to improve readability and antecedent clarity; it is technically supported but somewhat dense.",
+          "If broader protection is desired, you could make the availability criteria explicitly disjunctive in separate dependent claims rather than keeping all three in the same independent claim.",
+          "The claim does not need the SLAM limitation in the independent claim unless you want that implementation detail; it narrows scope somewhat but remains supported.",
+          "Minor style issue: 'based on the relocalization being successful' is acceptable, but 'in response to the relocalization being successful' would more closely mirror the disclosure and improve claim flow."
+        ]
+      },
+      "utility": 0.7983333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 4,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, stable key frame availability information; determining whether the stable key frame is available according to the stable key frame availability information, wherein the stable key frame availability information includes at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display during the time duration, or a map identification, and wherein determining whether the stable key frame is available comprises determining that the stable key frame is available when the time duration is less than a threshold, when the head-mounted display was not powered off during the time duration according to the power off record, or when the map identification matches a map identification of a map currently used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and determining whether the relocalization is successful based on a pose drift between the stable key frame and a current key frame included in the map data that corresponds to the stable key frame, and, based on the pose drift being less than a threshold, updating the map for the pose tracking according to the stable key frame and the map data; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.95,
+        "detectability": 0.75,
+        "fidelity": 0.62,
+        "abstraction_risk": 0.12,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "Any explicit step for saving the updated map in storage after updating",
+          "Any explicit fallback step of clearing the stable key frame and loading the received map when the stable key frame is unavailable",
+          "Any explicit use of a SLAM algorithm for updating the map",
+          "Any explicit statement that the stable key frame and current key frame are spatially correlated, beyond correspondence",
+          "Any explicit mention that the portable device receives/keeps receiving map data continuously during the process"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the disclosed portable-device pose tracking embodiment and preserves the core conditional update/relocalization flow.",
+          "Consider adding a clearer antecedent basis for 'the map' and, if desired, 'the current key frame' being received or identified in the map data.",
+          "The phrase 'stable key frame availability information' is supported, but the alternatives inside it are somewhat dense; consider separating them into dependent claims for readability.",
+          "If broader coverage is desired, remove or loosen the 'current map used by the portable device' and 'corresponds to the stable key frame' limitations, which narrow the claim more than necessary.",
+          "To improve fidelity and detectability, consider reciting that the pose drift is compared to a threshold to determine success, and that map update follows successful relocalization.",
+          "If you want stronger support coverage, add the embodiment where the map is updated without the stable key frame by first loading the received map and/or clearing the stored stable key frame when unavailable.",
+          "The claim is a single long sentence with multiple conditionals; splitting into numbered steps or multiple clauses would improve structure and ease of examination."
+        ]
+      },
+      "utility": 0.7733333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 5,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information, wherein the information includes at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power-off record of the head-mounted display, or a map identification, and wherein determining whether the stable key frame is available comprises determining whether the time duration is less than a threshold, determining whether the head-mounted display was powered off during the time duration according to the power-off record, or determining whether the map identification matches a map identification of a map currently used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and determining whether the relocalization is successful based on a pose drift between the stable key frame and a corresponding current key frame included in the map data, and, based on the relocalization being successful, updating a map for the pose tracking according to the stable key frame and the map data, wherein updating the map is based on a simultaneous localization and mapping (SLAM) algorithm; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.95,
+        "detectability": 0.88,
+        "fidelity": 0.83,
+        "abstraction_risk": 0.12,
+        "complexity": 0.28,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit storage of the updated map in the portable device's storage medium",
+          "Clear antecedent basis for 'the map' when referring to the currently used map versus the map being updated",
+          "Optional disclosure that the current key frame is spatially correlated to the stable key frame"
+        ],
+        "feedback": [
+          "The claim tracks the disclosed core invention well: receiving a stable key frame plus map data, checking availability via HMD-provided information, relocalizing if available, and falling back to map update without the stable key frame.",
+          "Consider simplifying the availability clause by using separate dependent claims for the three availability tests (time duration, power-off record, map identification) instead of a single long OR chain; this would improve clarity and reduce complexity.",
+          "Add a clearer antecedent for 'a map currently used by the portable device' or define it as the same map stored/loaded by the portable device to avoid ambiguity.",
+          "If you want fuller disclosure alignment, add that the portable device may store the received and updated map in its storage medium after updating.",
+          "The relocalization success criterion is well supported and reasonably detectable; no major abstraction issues are present.",
+          "The claim is slightly dense due to nested conditions, but overall the structure and terminology are reasonably faithful to the disclosure."
+        ]
+      },
+      "utility": 0.8466666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 6,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame, the information including at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display, or a map identification; determining whether the stable key frame is available according to the information by determining whether the time duration is less than a threshold, whether the head-mounted display was powered off during the time duration according to the power off record, or whether the map identification matches a map identification of a map used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and determining whether the relocalization is successful by obtaining a pose drift between the stable key frame and a corresponding current key frame included in the map data and determining that the relocalization is successful when the pose drift is less than a threshold, and based on the relocalization being successful, updating the map for the pose tracking according to the stable key frame and the map data, wherein the map is updated based on a simultaneous localization and mapping algorithm; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.93,
+        "detectability": 0.9,
+        "fidelity": 0.84,
+        "abstraction_risk": 0.12,
+        "complexity": 0.47,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit antecedent for 'the map' before 'a map used by the portable device' is acceptable, but the claim does not clearly state whether the map is the same map later updated after relocalization.",
+          "The disclosure ties relocalization success to a current key frame spatially correlated with the stable key frame; the claim states 'corresponding current key frame' but does not expressly require spatial correlation or how correspondence is established.",
+          "The disclosure also supports receiving map data continuously / from the HMD while updating; the claim omits this ongoing synchronization aspect, though it retains the core update workflow.",
+          "The disclosure mentions that stable key frame availability information is obtained from the HMD and may be used with alternative logic (connection recency, power-off, map ID); the claim correctly includes these, but does not capture that any one of them may independently suffice in the disclosed embodiments."
+        ],
+        "feedback": [
+          "Consider clarifying antecedent basis for 'the map' by introducing 'a map' or 'the map used by the portable device' earlier and reusing that exact term consistently.",
+          "If desired, add that the current key frame is spatially correlated to, or corresponds to, the stable key frame to better match the disclosure.",
+          "To better preserve the disclosed workflow, you could specify that map data is received while the portable device keeps tracking and synchronizes with the HMD.",
+          "The claim is already fairly complete; if simplification is preferred, consider moving the long conditional availability clause into a dependent claim to improve readability without losing core coverage."
+        ]
+      },
+      "utility": 0.81,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 7,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, stable key frame availability information indicative of availability of the stable key frame, wherein the stable key frame availability information includes at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display, or a map identification; determining whether the stable key frame is available according to the stable key frame availability information; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and determining whether the relocalization is successful by obtaining a pose drift between the stable key frame and a current key frame included in the map data that corresponds to the stable key frame and comparing the pose drift with a threshold; and based on the relocalization being successful, updating a map for the pose tracking according to the stable key frame and the map data, wherein the map is updated based on a simultaneous localization and mapping algorithm; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.92,
+        "novelty": 0.96,
+        "detectability": 0.78,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "Express antecedent basis for 'the map' as first introduced or clearly tie it to an earlier recited map",
+          "Clarify whether 'stable key frame availability information' is received together with or separate from the stable key frame and map data in the same transmission or multiple transmissions",
+          "If desired for closer disclosure coverage, mention that the portable device stores the received stable key frame/map data in memory before updating",
+          "Optional disclosed fallback path where relocalization failure leads to clearing the stable key frame and loading the received map is omitted",
+          "Optional disclosed threshold basis for determining availability via connection recency, power-off record, and map identification are combined as alternatives rather than separate dependent limitations"
+        ],
+        "feedback": [
+          "Good overall alignment with the disclosure: the claim captures the core portable-device pose-tracking workflow, stable key frame availability filtering, relocalization, pose-drift check, and conditional map update.",
+          "To improve formulation fidelity, define 'the map' more explicitly at first use, or recast as 'a map' and later 'the map' with clear antecedent basis.",
+          "For stronger detectability, consider adding that the pose drift is measured between the stable key frame and a corresponding current key frame from the map data, as already recited.",
+          "If you want broader but still supported coverage, keep the availability-information alternatives in a clean 'at least one of' structure; if you want narrower but clearer coverage, split them into dependent claims.",
+          "The claim is already fairly compact; no major complexity issues."
+        ]
+      },
+      "utility": 0.8733333333333334,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 8,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information, wherein the information comprises at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display, or a first map identification, and wherein determining whether the stable key frame is available comprises at least one of determining whether the time duration is less than a threshold, determining whether the head-mounted display was powered off during the time duration according to the power off record, or determining whether the first map identification matches a second map identification of a map currently used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and determining whether the relocalization is successful by obtaining a pose drift between the stable key frame and a current key frame included in the map data and determining whether the pose drift is less than a threshold, and based on the relocalization being successful, updating the map for the pose tracking according to the stable key frame and the map data; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame, wherein the map is updated based on a simultaneous localization and mapping (SLAM) algorithm.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.94,
+        "detectability": 0.78,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.08,
+        "complexity": 0.34,
+        "unsupported_features": [
+          ""
+        ],
+        "missing_features": [
+          "Explicit antecedent for where the map data/available stable key frame are stored or whether they are loaded before use",
+          "Clearer separation between the 'determining availability' step and the 'performing relocalization' step using claim punctuation/step order",
+          "Optional disclosure that stable key frame availability can also be determined by a map identification match without over-nesting alternatives"
+        ],
+        "feedback": [
+          "The claim captures the core inventive workflow well: HMD-supplied stable key frame plus map data, availability gating, relocalization, and conditional map update.",
+          "Consider tightening the availability clause by using a cleaner Markush structure or separate dependent claims for the three availability bases (time duration, power-off record, map ID).",
+          "Replace the long nested 'wherein' chain with shorter ordered steps to improve readability and claim construction clarity.",
+          "If broader coverage is desired, avoid tying the claim to all relocalization-success checks at once; make the pose-drift test optional in a dependent claim.",
+          "Consider explicitly reciting that the stable key frame is used only when available, and otherwise map updating proceeds without it, to better mirror the disclosed fallback behavior.",
+          "Grammar polish: 'map currently used by the portable device' is clearer than 'map currently used by the portable device' in the first-map-identification branch, and ensure consistent use of 'a current key frame corresponding to the stable key frame' if desired."
+        ]
+      },
+      "utility": 0.8466666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 9,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information, wherein the information includes at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display, or a map identification that is compared with a map identification of a map used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data and determining whether the relocalization is successful by obtaining a pose drift between the stable key frame and a current key frame included in the map data that corresponds to the stable key frame and determining whether the pose drift is less than a threshold, and, based on the relocalization being successful, updating the map for the pose tracking according to the stable key frame and the map data, wherein the map is updated based on a simultaneous localization and mapping algorithm; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.96,
+        "detectability": 0.82,
+        "fidelity": 0.79,
+        "abstraction_risk": 0.14,
+        "complexity": 0.27,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit requirement that the portable device stores/loads the stable key frame before deciding availability",
+          "Explicit step that the stable key frame is cleared when unavailable before loading the received map",
+          "Express mention that the current key frame is spatially correlated / corresponded to the stable key frame rather than only 'included in the map data'",
+          "Antecedent basis for 'the map' is present, but 'the information' and 'the stable key frame' could be tightened to reflect the disclosure's 'information obtained from the HMD' phrasing more precisely"
+        ],
+        "feedback": [
+          "Good overall capture of the disclosed core method: receiving stable key frame and map data, checking availability via HMD-provided information, relocalizing, and conditionally updating the map.",
+          "Breadth is strong because the claim avoids many optional implementation details while preserving the main inventive flow.",
+          "Novelty preservation is very high: the HMD-supplied availability check plus conditional reuse of the stable key frame is the core disclosed concept and is retained.",
+          "Detectability is decent because the claim uses observable conditions like time duration, power-off record, map ID match, and pose drift threshold.",
+          "To improve formulation fidelity, consider breaking the long middle clause into clearer sequential steps with semicolons and a cleaner antecedent structure for relocalization success.",
+          "Consider adding that the portable device 'loads' or 'stores' the stable key frame if you want closer alignment to the embodiments, though it is not essential to the core claim.",
+          "If you want stronger support and clarity, replace 'current key frame included in the map data' with 'a current key frame corresponding to the stable key frame' and keep that relationship explicit.",
+          "The claim is fairly compact and not overly abstract; the main risk is only from compressing several conditional operations into one long sentence."
+        ]
+      },
+      "utility": 0.8399999999999999,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    },
+    {
+      "iteration": 10,
+      "claim": "A method of pose tracking, performed by a portable device communicatively connected to a head-mounted display, the method comprising: receiving, from the head-mounted display, a stable key frame and map data; receiving, from the head-mounted display, information indicative of availability of the stable key frame; determining whether the stable key frame is available according to the information, wherein the information comprises at least one of a time duration since a last connection between the portable device and the head-mounted display was established, a power off record of the head-mounted display, and a map identification, and wherein determining whether the stable key frame is available comprises determining whether the time duration is less than a threshold, determining whether the head-mounted display was powered off during the time duration according to the power off record, or determining whether the map identification matches a map identification of a map used by the portable device; in response to determining that the stable key frame is available, performing relocalization according to the stable key frame and the map data, determining whether the relocalization is successful by obtaining a pose drift between the stable key frame and a corresponding current key frame included in the map data and determining whether the pose drift is less than a threshold, and, based on the relocalization being successful, updating the map for the pose tracking according to the stable key frame and the map data; and in response to determining that the stable key frame is not available, updating the map without using the stable key frame, wherein the map is updated based on a simultaneous localization and mapping algorithm.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.9,
+        "detectability": 0.78,
+        "fidelity": 0.82,
+        "abstraction_risk": 0.18,
+        "complexity": 0.36,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit step for storing or loading the stable key frame/map data in local storage",
+          "Explicit antecedent for 'the map' as a previously established map on the portable device",
+          "The disclosure also mentions an embodiment where relocalization success may be determined by BA-based pose drift on the HMD, but the claim uses only the current-key-frame pose drift test",
+          "The disclosure includes an embodiment where the portable device keeps tracking during map data synchronization, which is not recited"
+        ],
+        "feedback": [
+          "The claim tracks the disclosed portable-device method closely and preserves the core conditional update logic.",
+          "Consider clarifying the antecedent basis for 'the map' by introducing it earlier as the map used by the portable device.",
+          "If broader coverage is desired, add the disclosed alternative availability tests as separate dependent claims rather than folding them all into one long limitation.",
+          "The 'or' structure for availability is acceptable, but it may be cleaner to recite the availability criteria in separate dependent claims or Markush-style alternatives.",
+          "If you want closer fidelity to the disclosure, consider adding the explicit step of loading/storing the stable key frame and/or map data in local storage before relocalization/update.",
+          "The claim is fairly long and somewhat nested; splitting availability determination, relocalization success, and map update into separate clauses or dependent claims would improve readability."
+        ]
+      },
+      "utility": 0.7799999999999999,
+      "accepted": false,
+      "accepted_utility": 0.8816666666666667
+    }
+  ]
+}

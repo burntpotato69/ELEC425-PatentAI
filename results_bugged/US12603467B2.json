@@ -1,0 +1,396 @@
+{
+  "patent_id": "US12603467B2",
+  "model": "gpt-5.4-mini",
+  "knowledge_graph": {
+    "entities": [
+      "method for heating a substrate and/or electronic component",
+      "soldering device",
+      "soldering hand tool",
+      "soldering iron",
+      "substrate",
+      "electronic component",
+      "soldering point",
+      "energy dissipation",
+      "device position",
+      "device acceleration",
+      "soldering state",
+      "handling state",
+      "idle state",
+      "heat conduction",
+      "heat radiation",
+      "heat convection",
+      "state sensor",
+      "position sensor",
+      "acceleration sensor",
+      "monitoring device",
+      "user interface",
+      "control and regulation device",
+      "processor and memory unit",
+      "database",
+      "soldering profile",
+      "movement profile",
+      "user",
+      "soldering system",
+      "soldering station",
+      "base housing",
+      "line",
+      "soldering tip",
+      "heating head",
+      "contact points",
+      "pins"
+    ],
+    "relationships": [
+      {
+        "source": "method for heating a substrate and/or electronic component",
+        "relation": "uses",
+        "target": "soldering device"
+      },
+      {
+        "source": "soldering device",
+        "relation": "heats",
+        "target": "substrate"
+      },
+      {
+        "source": "soldering device",
+        "relation": "heats",
+        "target": "electronic component"
+      },
+      {
+        "source": "soldering device",
+        "relation": "heats",
+        "target": "soldering point"
+      },
+      {
+        "source": "soldering state",
+        "relation": "includes",
+        "target": "first energy dissipation"
+      },
+      {
+        "source": "soldering state",
+        "relation": "includes",
+        "target": "first device position"
+      },
+      {
+        "source": "soldering state",
+        "relation": "includes",
+        "target": "first device acceleration"
+      },
+      {
+        "source": "handling state",
+        "relation": "includes",
+        "target": "second energy dissipation"
+      },
+      {
+        "source": "handling state",
+        "relation": "includes",
+        "target": "second device position"
+      },
+      {
+        "source": "handling state",
+        "relation": "includes",
+        "target": "second device acceleration"
+      },
+      {
+        "source": "idle state",
+        "relation": "includes",
+        "target": "third energy dissipation"
+      },
+      {
+        "source": "idle state",
+        "relation": "includes",
+        "target": "third device position"
+      },
+      {
+        "source": "idle state",
+        "relation": "includes",
+        "target": "third device acceleration"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "determines state of",
+        "target": "soldering point"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "determines state of",
+        "target": "substrate"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "determines state of",
+        "target": "electronic component"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "depends on",
+        "target": "time series of energy dissipation"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "depends on",
+        "target": "time series of device position"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "depends on",
+        "target": "time series of device acceleration"
+      },
+      {
+        "source": "state sensor",
+        "relation": "generates",
+        "target": "state signal"
+      },
+      {
+        "source": "position sensor",
+        "relation": "generates",
+        "target": "position signal"
+      },
+      {
+        "source": "acceleration sensor",
+        "relation": "generates",
+        "target": "acceleration signal"
+      },
+      {
+        "source": "state signal",
+        "relation": "represents",
+        "target": "energy dissipation"
+      },
+      {
+        "source": "position signal",
+        "relation": "represents",
+        "target": "device position"
+      },
+      {
+        "source": "acceleration signal",
+        "relation": "represents",
+        "target": "device acceleration"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "receives",
+        "target": "state signal"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "receives",
+        "target": "position signal"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "receives",
+        "target": "acceleration signal"
+      },
+      {
+        "source": "user interface",
+        "relation": "displays",
+        "target": "energy dissipation"
+      },
+      {
+        "source": "user interface",
+        "relation": "displays",
+        "target": "soldering state"
+      },
+      {
+        "source": "user interface",
+        "relation": "displays",
+        "target": "handling state"
+      },
+      {
+        "source": "user interface",
+        "relation": "displays",
+        "target": "state of soldering point"
+      },
+      {
+        "source": "control and regulation device",
+        "relation": "controls/regulates",
+        "target": "energy dissipation"
+      },
+      {
+        "source": "processor and memory unit",
+        "relation": "stores/manages",
+        "target": "database"
+      },
+      {
+        "source": "database",
+        "relation": "stores",
+        "target": "soldering profile"
+      },
+      {
+        "source": "database",
+        "relation": "stores",
+        "target": "movement profile"
+      },
+      {
+        "source": "monitoring device",
+        "relation": "assigns soldering operations to",
+        "target": "soldering profile"
+      },
+      {
+        "source": "soldering profile",
+        "relation": "associated with",
+        "target": "user"
+      },
+      {
+        "source": "soldering system",
+        "relation": "comprises",
+        "target": "soldering device"
+      },
+      {
+        "source": "soldering system",
+        "relation": "comprises",
+        "target": "monitoring device"
+      },
+      {
+        "source": "soldering system",
+        "relation": "comprises",
+        "target": "user interface"
+      },
+      {
+        "source": "soldering system",
+        "relation": "comprises",
+        "target": "control and regulation device"
+      },
+      {
+        "source": "soldering system",
+        "relation": "comprises",
+        "target": "processor and memory unit"
+      },
+      {
+        "source": "soldering device",
+        "relation": "includes",
+        "target": "soldering tip"
+      },
+      {
+        "source": "soldering tip",
+        "relation": "includes",
+        "target": "heating head"
+      },
+      {
+        "source": "substrate",
+        "relation": "has",
+        "target": "contact points"
+      },
+      {
+        "source": "electronic component",
+        "relation": "has",
+        "target": "pins"
+      },
+      {
+        "source": "contact points",
+        "relation": "correspond to",
+        "target": "pins"
+      },
+      {
+        "source": "soldering device",
+        "relation": "is arranged on",
+        "target": "soldering station"
+      },
+      {
+        "source": "soldering device",
+        "relation": "connected via",
+        "target": "line"
+      },
+      {
+        "source": "state sensor",
+        "relation": "may be arranged in",
+        "target": "base housing"
+      },
+      {
+        "source": "position sensor",
+        "relation": "may be arranged in",
+        "target": "soldering device"
+      },
+      {
+        "source": "acceleration sensor",
+        "relation": "may be arranged in",
+        "target": "soldering device"
+      }
+    ],
+    "inventive_features": [
+      "Determining the state of the soldering point, substrate, and/or component based on time series of energy dissipation together with time series of device position and/or device acceleration of the soldering device",
+      "Using distinct soldering, handling, and optional idle states of the soldering device as indicators for evaluating soldering-point condition in real time",
+      "Inferring introduced energy into the soldering point from combined energy-dissipation and soldering-state time series",
+      "Displaying soldering-point/substrate/component condition in real time on a user interface",
+      "Optionally classifying soldering state and soldering-point condition using statistical classification algorithms, including trained models and artificial intelligence",
+      "Assigning detected soldering operations to user-specific soldering profiles and movement profiles stored in a database",
+      "Controlling or regulating soldering-device energy dissipation based on detected energy dissipation and/or position and/or acceleration"
+    ],
+    "optional_features": [
+      "Energy dissipation may be derived from device voltage, device current, device power, output level, and/or temperature of the soldering point/substrate/component",
+      "Energy dissipation comparison may use ratios greater than 3:1, preferably greater than 5:1 or 10:1 between soldering and handling states",
+      "Device position may be defined by X, Y, Z coordinates and/or angles alpha, beta, gamma",
+      "Device acceleration may be defined by X, Y, Z acceleration and/or angular acceleration a, b, c",
+      "Acceleration sensor may be a gyro sensor or geomagnetic sensor, and may also function as a position and/or speed sensor",
+      "Idle state may occur when the soldering device is in a soldering station or on a support surface",
+      "User interface may be an LED display with green/yellow/red colors and may include acoustic signaling",
+      "Detected time series may be stored for documentation purposes",
+      "Monitoring device may be arranged in or on the soldering device or in a higher-level soldering system such as a soldering station",
+      "Soldering tip may be replaceable and may have a beveled end face or notch for optimizing contact angle",
+      "A 6-axis acceleration sensor may detect the optimal angle between soldering device and soldering point",
+      "Control/regulation may reduce voltage, current, or power when energy dissipation is too high"
+    ]
+  },
+  "baseline_claim": "1. A method for heating a substrate and/or an electronic component arranged on the substrate by means of a soldering device, the method comprising: determining a state of a soldering point on the substrate and/or on the electronic component based on a time series of an energy dissipation of the soldering device and a time series of at least one of a device position of the soldering device or a device acceleration of the soldering device; detecting a soldering state of the soldering device, in which the soldering device heats the soldering point by heat conduction and/or heat radiation and/or heat convection, based on a first energy dissipation and a first device position and/or a first device acceleration associated with the soldering state; detecting a handling state of the soldering device, in which the soldering device is moved toward and/or away from the soldering point, based on a second energy dissipation and a second device position and/or a second device acceleration associated with the handling state; and determining an amount of energy introduced into the soldering point based on the time series of the energy dissipation and the soldering state.",
+  "structured_claim": "A method for heating a substrate and/or an electronic component arranged on the substrate by means of a soldering device, comprising: determining a state of a soldering point on the substrate and/or on the electronic component depending on a time series of an energy dissipation of the soldering device and a time series of a device position and/or a time series of a device acceleration of the soldering device, wherein the soldering device has, in a soldering state, a first energy dissipation and a first device position and/or a first device acceleration and heats the soldering point by heat conduction and/or heat radiation and/or heat convection, and wherein the soldering device has, in a handling state, a second energy dissipation and a second device position and/or a second device acceleration and is moved toward and/or away from the soldering point; determining an amount of energy introduced into the soldering point depending on the time series of the energy dissipation; and displaying the state of the soldering point in real time.",
+  "optimized_claim": "A method for heating a substrate and/or an electronic component arranged on the substrate by means of a soldering device, comprising: determining a state of a soldering point on the substrate and/or on the electronic component depending on a time series of an energy dissipation of the soldering device and a time series of a device position and/or a time series of a device acceleration of the soldering device, wherein the soldering device has, in a soldering state, a first energy dissipation and a first device position and/or a first device acceleration and heats the soldering point by heat conduction and/or heat radiation and/or heat convection, and wherein the soldering device has, in a handling state, a second energy dissipation and a second device position and/or a second device acceleration and is moved toward and/or away from the soldering point; determining an amount of energy introduced into the soldering point depending on the time series of the energy dissipation; and displaying the state of the soldering point in real time.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "A method for heating a substrate and/or an electronic component arranged on the substrate by means of a soldering device, comprising: determining a state of a soldering point on the substrate and/or on the electronic component depending on a time series of an energy dissipation of the soldering device and a time series of a device position and/or a time series of a device acceleration of the soldering device, wherein the soldering device has, in a soldering state, a first energy dissipation and a first device position and/or a first device acceleration and heats the soldering point by heat conduction and/or heat radiation and/or heat convection, and wherein the soldering device has, in a handling state, a second energy dissipation and a second device position and/or a second device acceleration and is moved toward and/or away from the soldering point; determining an amount of energy introduced into the soldering point depending on the time series of the energy dissipation; and displaying the state of the soldering point in real time.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.93,
+        "detectability": 0.9,
+        "fidelity": 0.72,
+        "abstraction_risk": 0.14,
+        "complexity": 0.32,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit idle-state limitation or alternative state handling, if intended to capture the broader disclosed tri-state model",
+          "Explicit mention that the time series of energy dissipation is combined with the soldering-state time series to determine introduced energy, rather than only 'depending on the time series of energy dissipation'",
+          "Optional but disclosed support features such as user interface coloration/acoustic signaling, sensor implementation, and/or use of position/acceleration time series for state classification are omitted"
+        ],
+        "feedback": [
+          "The claim captures the core concept well: infer soldering-point condition from energy dissipation plus motion/position data, then display the result in real time.",
+          "For closer fidelity, recast the introduced-energy step to expressly use the soldering-state time series as in the disclosure, e.g., 'determining an amount of energy introduced ... based on the time series of energy dissipation and the time series indicating when the device is in the soldering state.'",
+          "Consider adding the optional idle state only if you want broader disclosed coverage; otherwise it is acceptable to omit it for a cleaner independent claim.",
+          "If detectability is important, consider specifying how energy dissipation is obtained (e.g., from device voltage/current/power or temperature) and, if desired, that the state is displayed via a user interface.",
+          "Minor formulation cleanup: keep terminology consistent ('device position' vs. 'position', 'device acceleration' vs. 'acceleration') and ensure antecedent references are uniform throughout the claim."
+        ]
+      },
+      "utility": 0.8116666666666666,
+      "accepted": true
+    },
+    {
+      "iteration": 3,
+      "claim": "A method for heating a substrate and/or an electronic component arranged on the substrate by means of a soldering device, comprising: determining a state of a soldering point on the substrate and/or on the electronic component depending on a time series of an energy dissipation of the soldering device and a time series of a device position and/or a time series of a device acceleration of the soldering device, wherein the soldering device has, in a soldering state, a first energy dissipation and a first device position and/or a first device acceleration and heats the soldering point by heat conduction and/or heat radiation and/or heat convection, and wherein the soldering device has, in a handling state, a second energy dissipation and a second device position and/or a second device acceleration and is moved toward and/or away from the soldering point; determining an amount of energy introduced into the soldering point based on the time series of the energy dissipation and a time series indicating when the soldering device is in the soldering state; and displaying the state of the soldering point in real time.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.92,
+        "detectability": 0.83,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.22,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "Optional idle state of the soldering device as a third state",
+          "Use of a monitoring device configured to determine the state from the time series",
+          "User interface details such as LED/display color feedback or acoustic signaling",
+          "Explicit connection of the state signal/position signal/acceleration signal to sensors, if claiming an apparatus embodiment",
+          "Optional stored soldering/movement profiles and classification-based evaluation",
+          "Optional control/regulation of energy dissipation based on the sensed parameters"
+        ],
+        "feedback": [
+          "The claim captures the core inventive concept well: combining energy dissipation with positional/acceleration time series to infer soldering-point state, plus energy-introduction and real-time display.",
+          "To better preserve the disclosed embodiment, consider adding the optional idle state only if needed; otherwise the current claim is appropriately broader and cleaner.",
+          "If you want stronger support and detectability, you could specify that the state is determined via a monitoring device using sensed state/position/acceleration signals.",
+          "The term 'time series indicating when the soldering device is in the soldering state' is understandable but could be tightened to 'a time series of a soldering-state indicator' or similar for cleaner antecedent basis.",
+          "Consider clarifying whether 'state of the soldering point' includes quality/defect status, since that is a disclosed core use case.",
+          "If you want to align more closely with the disclosure, you could add the real-time user interface output as an alert or color display, but that is not necessary for the core method claim."
+        ]
+      },
+      "utility": 0.8383333333333334,
+      "accepted": false
+    }
+  ]
+}

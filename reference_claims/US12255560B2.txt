@@ -1,0 +1,40 @@
+Claims (
+10
+)
+What is claimed is:
+1. A motor control device, comprising:
+a memory, adapted to store at least one control parameter, wherein the at least one control parameter comprises starting-angle information and locked exciting-current information; and
+a controller, coupled to the memory to access the at least one control parameter, wherein during an initialization period, the controller drives a motor to change a rotor position through a drive circuit for adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, the controller stores the starting-angle information corresponding to the starting angle and the locked exciting-current information corresponding to the locked exciting current in the memory, the starting angle and the locked exciting current corresponding to the starting angle are determined before a normal rotation period starts, and the normal rotation period is performed if the rotor position of the motor is at the starting angle before the normal rotation period starts; and
+after the initialization period ends, during the normal rotation period, the controller maintains the rotor position of the motor at the starting angle with the locked exciting current through the drive circuit until the controller activates the motor through the drive circuit.
+2. The motor control device according to
+claim 1
+, wherein the motor is an N-phase motor, N is an integer, the controller performs a 2N-step drive on the motor through the drive circuit to adjust minimum exciting currents in respective steps of the 2N-step drive, the controller selects one of the minimum exciting currents of the 2N-step drive to act as the locked exciting current, and the controller adopts a composite vector angle corresponding to the locked exciting current as the starting angle.
+3. The motor control device according to
+claim 2
+, wherein: an adjustment condition comprises that a displacement of the rotor position is greater than a displacement threshold or a drive current of the motor is less than or equal to a lower limit of current; in any step of the 2N-step drive, the controller reduces the drive current from a upper limit of current until the adjustment condition is satisfied; and the controller takes the drive current when the adjustment condition is satisfied as the minimum exciting currents of the any step of the 2N-step drive.
+4. The motor control device according to
+claim 1
+, wherein during the initialization period, the controller drives the motor with a drive current through the drive circuit to maintain a speed of the motor at a target rotating speed, and the controller calculates an optimal phase of the drive current at the target rotating speed with an algorithm, and the controller stores the optimal phase corresponding to the target rotating speed in the memory.
+5. The motor control device according to
+claim 4
+, wherein during the normal rotation period, when a rotating speed mode of the motor is set as the target rotating speed, the controller obtains from the memory the optimal phase corresponding to the target rotating speed, and the controller drives and controls the motor with the optimum phase through the drive circuit.
+6. The motor control device according to
+claim 1
+, wherein a complete rotation of the motor comprises a plurality of reference positions,
+during the initialization period, for any one of the reference positions, the controller performs a current excitation on the motor through the drive circuit to generate at least one feedback current, the controller calculates the rotor position according to a maximum value of the at least one feedback current, the controller calculates a driving direction corresponding to the rotor position, and the controller stores the driving direction corresponding to the any one of the reference positions in the memory.
+7. The motor control device according to
+claim 6
+, wherein during the normal rotation period, the controller obtains from the memory the driving direction corresponding to the rotor position according to the rotor position of the motor, and the controller drives and controls the motor in the driving direction through the drive circuit.
+8. A motor control method, comprising:
+driving a motor to change a rotor position for adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle during an initialization period;
+storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory during the initialization period, wherein the starting angle and the locked exciting current corresponding to the starting angle are determined before a normal rotation period starts, and the normal rotation period is performed if the rotor position of the motor is at the starting angle before the normal rotation period starts; and
+maintaining the rotor position of the motor at the starting angle with the locked exciting current until the motor is activated during the normal rotation period after the initialization period ends.
+9. The motor control method according to
+claim 8
+, wherein the motor comprises a brushless DC motor.
+10. The motor control method according to
+claim 8
+, wherein the motor is an N-phase motor, N is an integer, and adjusting and obtaining the starting angle and the locked exciting current comprises:
+performing a 2N-step drive on the motor to adjust and obtain minimum exciting currents in respective steps of the 2N-step drive;
+selecting one of the minimum exciting currents of the 2N-step drive to act as the locked exciting current; and
+adopting a composite vector angle corresponding to the locked exciting current as the starting angle.

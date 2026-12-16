@@ -1,0 +1,444 @@
+{
+  "patent_id": "US12255560B2",
+  "model": "gpt-6.1-terra",
+  "evaluator_model": "gpt-5.4",
+  "disclosure_sha256": "ea1483649653b16b1fb27ff710f136f7451e9573c3caa3f09c61d9da6d8feb22",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "Motor control device",
+      "Controller",
+      "Memory",
+      "Drive circuit",
+      "Motor",
+      "Rotor",
+      "Starting angle",
+      "Locked exciting current",
+      "Control parameters",
+      "N-phase drive steps",
+      "Minimum exciting currents",
+      "Rotor displacement threshold",
+      "Optimal phase",
+      "Target rotating speed",
+      "Rotor reference positions",
+      "Optimal driving directions",
+      "Feedback current",
+      "Human-machine interface"
+    ],
+    "relationships": [
+      {
+        "source": "Motor control device",
+        "relation": "includes",
+        "target": "Controller"
+      },
+      {
+        "source": "Motor control device",
+        "relation": "includes",
+        "target": "Memory"
+      },
+      {
+        "source": "Controller",
+        "relation": "accesses control parameters stored in",
+        "target": "Memory"
+      },
+      {
+        "source": "Controller",
+        "relation": "controls the motor through",
+        "target": "Drive circuit"
+      },
+      {
+        "source": "Motor",
+        "relation": "includes",
+        "target": "Rotor"
+      },
+      {
+        "source": "Controller",
+        "relation": "adjusts and obtains during initialization",
+        "target": "Starting angle and corresponding locked exciting current"
+      },
+      {
+        "source": "Memory",
+        "relation": "stores information corresponding to",
+        "target": "Starting angle and locked exciting current"
+      },
+      {
+        "source": "Controller",
+        "relation": "maintains the rotor at the starting angle before activation using",
+        "target": "Locked exciting current"
+      },
+      {
+        "source": "Controller",
+        "relation": "can determine for respective drive steps",
+        "target": "Minimum exciting currents"
+      },
+      {
+        "source": "Controller",
+        "relation": "can select as the locked exciting current",
+        "target": "One of the minimum exciting currents"
+      },
+      {
+        "source": "Starting angle",
+        "relation": "can correspond to the composite vector angle of",
+        "target": "Selected minimum exciting current"
+      },
+      {
+        "source": "Controller",
+        "relation": "can store for a target rotating speed",
+        "target": "Optimal phase"
+      },
+      {
+        "source": "Controller",
+        "relation": "can calculate and store for rotor reference positions",
+        "target": "Optimal driving directions"
+      },
+      {
+        "source": "Controller",
+        "relation": "can use to calculate rotor position during direction learning",
+        "target": "Feedback current"
+      },
+      {
+        "source": "Human-machine interface",
+        "relation": "transmits user operation instructions to",
+        "target": "Controller"
+      }
+    ],
+    "inventive_features": [
+      "During initialization, drive the motor to change rotor position and obtain a starting angle and a corresponding locked exciting current; store information for both in memory.",
+      "After initialization, maintain the rotor at the starting angle with the locked exciting current until motor activation.",
+      "After each motor run, maintain the rotor at the known starting angle so that a subsequent activation can use the known position to calculate driving voltage, current and direction."
+    ],
+    "optional_features": [
+      "For an N-phase motor, perform a 2N-step drive and determine a minimum exciting current for each step. Select one as the locked exciting current and use its composite vector angle as the starting angle.",
+      "For each drive step, reduce current from an upper limit until rotor displacement exceeds a threshold or current reaches a lower limit; record the current at that point.",
+      "For a three-phase motor, perform six drive steps and select the smallest of the six recorded minimum exciting currents.",
+      "Learn and store an optimal drive-current phase for each of one or more target rotating speeds, then use the stored phase during normal operation.",
+      "Learn and store driving directions for rotor reference positions using feedback currents, field-oriented control and a least-squares algorithm.",
+      "Provide a human-machine interface with a control to initiate self-learning; otherwise, use default activation and operation modes.",
+      "Repeat self-learning after power is restored, when the installation environment or load may have changed.",
+      "Implement the controller using hardware, firmware, software or a combination thereof; the motor may be a brushless DC motor or another type."
+    ]
+  },
+  "baseline_claim": "1. A method of controlling a motor, comprising:\n\nduring an initialization period, driving the motor to change a rotor position of the motor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle;\n\nstoring, in a memory, starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current; and\n\nafter the initialization period ends, maintaining the rotor position at the starting angle with the locked exciting current until the motor is activated.",
+  "structured_claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, maintaining the rotor at the starting angle through the drive circuit using the locked exciting current until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, maintaining the rotor at the starting angle through the drive circuit using the locked exciting current until a subsequent activation of the motor.",
+  "optimized_claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and the locked exciting current in a memory;\n\nafter the initialization period, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, maintaining the rotor at the starting angle through the drive circuit using the locked exciting current until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, maintaining the rotor at the starting angle through the drive circuit using the locked exciting current until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.95,
+        "novelty": 0.96,
+        "detectability": 0.7,
+        "fidelity": 0.96,
+        "abstraction_risk": 0.2,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the disclosed initialization, storage, pre-activation holding, and post-run holding features without requiring optional six-step learning.",
+          "Consider a dependent claim specifying how the starting angle and locked exciting current are determined, such as the disclosed drive-step current adjustment.",
+          "Consider a dependent claim reciting use of the known starting angle to calculate startup drive parameters.",
+          "Verification may require access to controller behavior or memory, particularly to establish how the stored values were obtained."
+        ]
+      },
+      "utility": 0.87,
+      "accepted": true,
+      "accepted_utility": 0.87
+    },
+    {
+      "iteration": 1,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor and adjusting a drive current supplied to the motor, thereby obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, accessing the starting-angle information and the locked exciting-current information from the memory and maintaining the rotor at the starting angle by supplying the locked exciting current to the motor through the drive circuit until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and maintaining the rotor at the starting angle by supplying the locked exciting current to the motor through the drive circuit until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.92,
+        "detectability": 0.76,
+        "fidelity": 0.96,
+        "abstraction_risk": 0.18,
+        "complexity": 0.16,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit calculation of driving voltage, current, and direction using the known rotor position at a subsequent start. The disclosure describes this as an enabled capability rather than a requirement of every embodiment."
+        ],
+        "feedback": [
+          "Consider placing the post-run maintenance step in a dependent claim if broader coverage of pre-activation maintenance is desired.",
+          "Use dependent claims for the disclosed 2N-step current adjustment and selection procedure.",
+          "Consider a dependent claim reciting use of the known starting position to calculate subsequent activation parameters."
+        ]
+      },
+      "utility": 0.86,
+      "accepted": false,
+      "accepted_utility": 0.87
+    },
+    {
+      "iteration": 2,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, retrieving the starting-angle information and the locked exciting-current information from the memory and, using the retrieved information, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.91,
+        "novelty": 0.98,
+        "detectability": 0.78,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.12,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the disclosed initialization, storage, pre-activation holding, and post-run holding features.",
+          "Memory retrieval and internal parameter use may require firmware inspection or instrumented testing to verify.",
+          "Consider dependent claims for the 2N-step current selection procedure or for calculating startup drive parameters from the known rotor position."
+        ]
+      },
+      "utility": 0.8916666666666666,
+      "accepted": true,
+      "accepted_utility": 0.8916666666666666
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, supplying the locked exciting current to the motor through the drive circuit to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and supplying the locked exciting current to the motor through the drive circuit to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.97,
+        "detectability": 0.8,
+        "fidelity": 0.94,
+        "abstraction_risk": 0.15,
+        "complexity": 0.2,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify that the excitation applied through the drive circuit corresponds to the starting angle, particularly when returning the rotor to that angle after a run.",
+          "If repeated operation is important, specify that the rotor is maintained at the starting angle after each run.",
+          "Consider dependent claims for the disclosed 2N-step current adjustment and selection process, rather than limiting the independent claim.",
+          "Initialization and stored parameters may require access to controller data or firmware to verify; current and rotor position may also be tested externally."
+        ]
+      },
+      "utility": 0.8733333333333334,
+      "accepted": false,
+      "accepted_utility": 0.8916666666666666
+    },
+    {
+      "iteration": 4,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor and adjusting an exciting current to obtain a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and the locked exciting current in a memory;\n\nafter the initialization period, applying the locked exciting current to the motor through the drive circuit to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and applying the locked exciting current to the motor through the drive circuit to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.95,
+        "detectability": 0.72,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.15,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the initialization, storage, pre-activation holding, and post-run holding features without limiting the method to a particular learning algorithm or motor type.",
+          "Verification may require access to controller data or measurements of current and rotor position during initialization and between runs.",
+          "If narrower protection is desired, add dependent claims covering the 2N-step current adjustment and selection procedure.",
+          "A dependent claim could expressly recite using the known starting angle to calculate activation parameters; the disclosure presents that calculation as an available benefit, not a required limitation."
+        ]
+      },
+      "utility": 0.8616666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8916666666666666
+    },
+    {
+      "iteration": 5,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.97,
+        "detectability": 0.65,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.2,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Consider moving the post-run stopping and holding limitation to a dependent claim to broaden the independent claim while retaining protection for repeated operation.",
+          "Consider dependent claims specifying the disclosed drive-step current adjustment and selection procedure, which would make the initialization technique more concrete and verifiable.",
+          "The stored information and initialization operations may be difficult to verify externally; testing or access to controller data may be needed."
+        ]
+      },
+      "utility": 0.835,
+      "accepted": false,
+      "accepted_utility": 0.8916666666666666
+    },
+    {
+      "iteration": 6,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing starting-angle information corresponding to the starting angle and locked exciting-current information corresponding to the locked exciting current in a memory;\n\nafter the initialization period, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.94,
+        "novelty": 0.97,
+        "detectability": 0.72,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.18,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify that activation starts rotor rotation, distinguishing it from the preceding energization used to hold the rotor.",
+          "Consider dependent claims covering the disclosed 2N-step adjustment, current-reduction criteria, and selection of the smallest recorded current.",
+          "Verification may require access to controller behavior or stored parameters; the initialization and storage steps may not be externally observable."
+        ]
+      },
+      "utility": 0.875,
+      "accepted": false,
+      "accepted_utility": 0.8916666666666666
+    },
+    {
+      "iteration": 7,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and the locked exciting current in a memory;\n\nafter the initialization period, energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until activating the motor;\n\nactivating the motor through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor.",
+      "scores": {
+        "breadth": 0.91,
+        "novelty": 0.98,
+        "detectability": 0.78,
+        "fidelity": 0.96,
+        "abstraction_risk": 0.08,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Distinguish activation for rotation from energization to hold the rotor, if clarification is needed.",
+          "Consider dependent claims for the 2N-step current selection and optional self-learning features rather than adding them to the independent claim.",
+          "Verification of initialization and stored parameters may require access to controller operation or memory."
+        ]
+      },
+      "utility": 0.9049999999999999,
+      "accepted": true,
+      "accepted_utility": 0.9049999999999999
+    },
+    {
+      "iteration": 8,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and the locked exciting current in a memory;\n\nafter the initialization period, using the stored information to energize the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until activating the motor for rotation;\n\nactivating the motor for rotation through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor for rotation.",
+      "scores": {
+        "breadth": 0.92,
+        "novelty": 0.95,
+        "detectability": 0.78,
+        "fidelity": 0.94,
+        "abstraction_risk": 0.2,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly use the known starting angle to calculate driving voltage, current or direction for a subsequent activation. The disclosure describes this as an available benefit, not a requirement of every embodiment."
+        ],
+        "feedback": [
+          "Retain the broad initialization and rotor-holding limitations; the disclosed 2N-step learning procedure can be added in a dependent claim.",
+          "Consider a dependent claim reciting use of the known starting angle to calculate one or more activation parameters.",
+          "Clarify, if intended, that the rotor is brought back to the starting angle after a run before being maintained there.",
+          "Initialization and stored parameter use may require controller or memory inspection to verify."
+        ]
+      },
+      "utility": 0.8733333333333334,
+      "accepted": false,
+      "accepted_utility": 0.9049999999999999
+    },
+    {
+      "iteration": 9,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and the locked exciting current in a memory;\n\nafter the initialization period, using the stored information to energize the motor through the drive circuit with the locked exciting current, thereby holding the rotor at the starting angle until activating the motor for rotation;\n\nactivating the motor for rotation through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and energizing the motor through the drive circuit with the locked exciting current to hold the rotor at the starting angle until a subsequent activation of the motor for rotation.",
+      "scores": {
+        "breadth": 0.92,
+        "novelty": 0.9,
+        "detectability": 0.7,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.15,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim requires holding the rotor after a run, but does not expressly require doing so after each run, as described in the disclosure."
+        ],
+        "feedback": [
+          "Consider specifying maintenance at the starting angle after each run if repeated operation is important to the intended protection.",
+          "Keep the specific calibration procedures in dependent claims to preserve breadth; examples include the 2N-step drive and current-reduction procedure.",
+          "Verification may require observing initialization and stored parameters in addition to measuring rotor position and current."
+        ]
+      },
+      "utility": 0.8616666666666665,
+      "accepted": false,
+      "accepted_utility": 0.9049999999999999
+    },
+    {
+      "iteration": 10,
+      "claim": "1. A method of controlling a motor having a rotor, the method comprising:\n\nduring an initialization period, driving the motor through a drive circuit to change a position of the rotor, thereby adjusting and obtaining a starting angle and a locked exciting current corresponding to the starting angle, and storing information corresponding to the starting angle and the locked exciting current in a memory;\n\nafter the initialization period, using the stored information to energize the motor through the drive circuit with the locked exciting current, thereby maintaining the rotor at the starting angle until activating the motor for rotation;\n\nactivating the motor for rotation through the drive circuit; and\n\nafter a run of the motor, stopping rotation of the motor and energizing the motor through the drive circuit with the locked exciting current to maintain the rotor at the starting angle until a subsequent activation of the motor for rotation.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.98,
+        "detectability": 0.82,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.1,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves initialization, storage, pre-activation holding, and holding after a motor run without requiring a particular motor type or learning algorithm.",
+          "Verification may require access to controller operation, stored parameters, or motor-current and rotor-position measurements.",
+          "Consider dependent claims covering the disclosed 2N-step current-selection procedure and optional learned driving parameters.",
+          "If protection for calculating activation voltage, current, or direction from the known rotor position is desired, recite that operation in a dependent claim."
+        ]
+      },
+      "utility": 0.8966666666666666,
+      "accepted": false,
+      "accepted_utility": 0.9049999999999999
+    }
+  ],
+  "final_evaluations": [
+    {
+      "patent_id": "US12255560B2",
+      "model": "gpt-6.1-terra",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "ea1483649653b16b1fb27ff710f136f7451e9573c3caa3f09c61d9da6d8feb22",
+      "method": "Baseline",
+      "breadth": 0.87,
+      "novelty": 0.82,
+      "detectability": 0.83,
+      "fidelity": 0.93,
+      "abstraction_risk": 0.2,
+      "complexity": 0.15,
+      "utility": 0.85,
+      "unsupported_count": 0,
+      "missing_count": 6,
+      "word_count": 85,
+      "feedback": "[\"The claim is well aligned with the core disclosure and captures the main concept: learn a starting angle and locked exciting current, store them, and hold the rotor there until next activation.\", \"To improve support linkage, consider reciting that a controller drives the motor through a drive circuit and stores the information in memory; these actors are central throughout the disclosure.\", \"If broader protection is desired, the claim is already appropriately high-level and should not import 3-phase, 6-step, threshold, or self-learning UI details unless needed.\", \"If stronger correspondence to the disclosed operational flow is desired, add that the post-initialization maintenance occurs during a normal rotation period or after completion of initialization.\", \"Consider clarifying whether 'maintaining the rotor position at the starting angle' occurs while the motor is stopped/held prior to the next start, to avoid ambiguity.\", \"If enforceability/observability is a concern, consider adding observable operational markers such as storing the parameters and applying the locked exciting current to hold the rotor at the learned angle.\", \"Antecedent basis and terminology are strong; 'the starting angle' and 'the locked exciting current' are introduced before later use and remain consistent.\", \"The claim omits optional disclosed refinements for how the values are learned; that is acceptable for breadth, but dependent claims should cover stepwise current reduction, displacement threshold testing, and selection of a minimum exciting current as fallback positions.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Controller/drive circuit participation in performing the initialization and maintaining the rotor position\", \"Normal rotation period framing after initialization\", \"Check or condition that stored control parameters are ready / initialization is needed\", \"Activation occurs through the drive circuit/controller context\", \"Selection process for the starting angle and locked exciting current, such as deriving them from tested excitation conditions across drive steps\", \"Embodiments relating to choosing the locked exciting current from minimum exciting currents and using its corresponding composite vector angle as the starting angle\"]"
+    },
+    {
+      "patent_id": "US12255560B2",
+      "model": "gpt-6.1-terra",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "ea1483649653b16b1fb27ff710f136f7451e9573c3caa3f09c61d9da6d8feb22",
+      "method": "Structured",
+      "breadth": 0.83,
+      "novelty": 0.76,
+      "detectability": 0.86,
+      "fidelity": 0.88,
+      "abstraction_risk": 0.22,
+      "complexity": 0.24,
+      "utility": 0.8116666666666665,
+      "unsupported_count": 0,
+      "missing_count": 5,
+      "word_count": 131,
+      "feedback": "[\"The claim is generally well supported by the disclosure and captures the main concept of learning a starting angle and locked exciting current, then holding the rotor there between runs.\", \"Breadth is good because the claim avoids unnecessary limitation to a 3-phase motor, 6-step drive, specific thresholds, or a specific algorithm. That said, it may be slightly broader than the strongest disclosed implementation because it does not state how the starting angle and locked exciting current are actually obtained.\", \"If stronger linkage to the disclosed inventive mechanism is desired, add a dependent claim reciting that the initialization includes performing a multi-step excitation sequence, determining minimum exciting currents for respective steps, selecting one of them as the locked exciting current, and setting the corresponding composite vector angle as the starting angle.\", \"Consider adding a dependent claim for the disclosed search process: setting current to an upper limit, reducing current stepwise, monitoring rotor displacement, and determining the minimum exciting current when displacement exceeds a threshold or current reaches a lower limit.\", \"Formulation is mostly clear. 'After a run of the motor' is understandable, but could be made more precise as 'after stopping the motor following operation' or 'after deactivation of the motor' to reduce ambiguity about when the post-run holding begins.\", \"The claim could also benefit from explicit antecedent-style consistency by saying 'the memory' if the memory is intended as part of the method context, although method claims sometimes introduce storage functionally without separately claiming the memory as an apparatus element.\", \"If the goal is to emphasize the disclosed advantage over conventional arbitrary phase pull-in startup, consider adding a dependent claim stating that the maintained starting angle is a known rotor position used for subsequent activation.\", \"Detectability is high because the main steps\\u2014initialization, storing parameters, maintaining a rotor with a holding current, activation, and post-run holding\\u2014are operationally observable or testable in a motor control system.\", \"Abstraction risk is low, but not zero, because 'adjusting and obtaining' the starting angle and locked exciting current is functional language without the disclosed selection procedure. A narrower dependent claim can reduce this risk while preserving this independent claim's breadth.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Checking whether stored control parameters are ready and/or whether the rotor is already at the starting angle before deciding whether initialization is needed\", \"The disclosed way of obtaining the locked exciting current and starting angle, e.g. multi-step excitation (such as 2N-step / 6-step), determining minimum exciting currents, and selecting one as the locked exciting current\", \"The disclosed adjustment condition based on rotor displacement threshold and/or lower current limit while searching for the minimum exciting current\", \"The disclosed concept that the starting angle is a known retained rotor position used to enable accurate subsequent startup calculations\", \"Optional but emphasized self-learning aspects such as storing additional control parameters like optimal phase and/or optimal driving direction\"]"
+    },
+    {
+      "patent_id": "US12255560B2",
+      "model": "gpt-6.1-terra",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "ea1483649653b16b1fb27ff710f136f7451e9573c3caa3f09c61d9da6d8feb22",
+      "method": "Agentic",
+      "breadth": 0.83,
+      "novelty": 0.84,
+      "detectability": 0.9,
+      "fidelity": 0.86,
+      "abstraction_risk": 0.24,
+      "complexity": 0.28,
+      "utility": 0.8183333333333332,
+      "unsupported_count": 0,
+      "missing_count": 5,
+      "word_count": 139,
+      "feedback": "[\"The claim is well aligned with the central disclosed concept: learn a starting angle and locked exciting current, store them, and hold the rotor at that known angle between runs for improved restart behavior.\", \"Breadth is good because the claim stays at the core concept and does not import unnecessary details such as 3-phase, 6-step drive, displacement threshold, FOC, or user interface features.\", \"Novelty preservation is strong, but could be improved by adding that the starting angle and locked exciting current are obtained by an initialization/self-learning process rather than merely 'adjusting and obtaining' them.\", \"If stronger protection of the disclosed technical mechanism is desired, add a dependent claim reciting that the controller performs a 2N-step drive, determines minimum exciting currents for respective steps, selects one as the locked exciting current, and uses its corresponding composite vector angle as the starting angle.\", \"Add a dependent claim for the disclosed threshold-based learning rule: reducing current from an upper limit until rotor displacement exceeds a displacement threshold or current reaches a lower current limit.\", \"Formulation is generally clear and orderly. The antecedent basis for 'the starting angle' and 'the locked exciting current' is proper, and the chronological flow is logical.\", \"Consider replacing 'after a run of the motor' with 'after stopping the motor following operation' or similar wording if you want slightly tighter temporal clarity, though current wording is understandable.\", \"If claim scope should more closely track the disclosure, consider reciting that the stored information includes starting-angle information and locked-exciting-current information as control parameters in the memory.\", \"Detectability is high because initialization, storage, activation, stopping, and holding with a defined current are operational steps that can typically be tested or inferred from controller behavior and electrical measurements.\", \"Abstraction risk is relatively low, but 'adjusting and obtaining' is somewhat functional. It is acceptable at this level, though the underlying learning mechanism could be recited in dependent claims for support and robustness.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Checking whether stored control parameters are ready and/or whether the rotor is already at the starting angle before deciding whether initialization is needed\", \"Selecting the locked exciting current from minimum exciting currents obtained across multiple drive steps (e.g., 2N-step or 6-step procedure)\", \"Using the corresponding composite vector angle of the selected locked exciting current as the starting angle\", \"Determining minimum exciting current by reducing current until rotor displacement exceeds a threshold or current reaches a lower limit\", \"Optional disclosed self-learning features such as optimal phase/strength learning and optimal driving-direction learning\"]"
+    }
+  ]
+}

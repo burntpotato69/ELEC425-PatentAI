@@ -1,0 +1,584 @@
+{
+  "patent_id": "US12236901B2",
+  "model": "gpt-5.4-mini",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "brightness control apparatus",
+      "optical detection circuit",
+      "integrated circuit chip",
+      "display panel",
+      "display region",
+      "bonding region",
+      "border region",
+      "detection transistor unit",
+      "reference transistor unit",
+      "first transistor",
+      "second transistor",
+      "first electrical signal I1",
+      "second electrical signal I2",
+      "input signal S",
+      "first control signal G1",
+      "second control signal G2",
+      "power supply module",
+      "signal collection module",
+      "signal processing module",
+      "signal generation module",
+      "light emitting driving module",
+      "detection module",
+      "control module",
+      "application processor",
+      "touch data packet",
+      "display apparatus",
+      "brightness control method"
+    ],
+    "relationships": [
+      {
+        "source": "brightness control apparatus",
+        "relation": "includes",
+        "target": "optical detection circuit"
+      },
+      {
+        "source": "brightness control apparatus",
+        "relation": "includes",
+        "target": "integrated circuit chip"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "detects",
+        "target": "light intensity of light to be detected"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "generates",
+        "target": "electrical signal corresponding to the light intensity"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "generates",
+        "target": "brightness detection value"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "adjusts",
+        "target": "display brightness of display panel"
+      },
+      {
+        "source": "detection transistor unit",
+        "relation": "is configured to be illuminated by",
+        "target": "light to be detected"
+      },
+      {
+        "source": "reference transistor unit",
+        "relation": "is configured to be not illuminated by",
+        "target": "light to be detected"
+      },
+      {
+        "source": "detection transistor unit",
+        "relation": "generates",
+        "target": "first electrical signal I1"
+      },
+      {
+        "source": "reference transistor unit",
+        "relation": "generates",
+        "target": "second electrical signal I2"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "includes",
+        "target": "power supply module"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "includes",
+        "target": "signal collection module"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "includes",
+        "target": "signal processing module"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "collects",
+        "target": "first electrical signal I1"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "collects",
+        "target": "second electrical signal I2"
+      },
+      {
+        "source": "signal processing module",
+        "relation": "generates based on",
+        "target": "electrical signal difference"
+      },
+      {
+        "source": "signal processing module",
+        "relation": "may send brightness detection value to",
+        "target": "signal generation module"
+      },
+      {
+        "source": "signal generation module",
+        "relation": "generates",
+        "target": "first driving signal"
+      },
+      {
+        "source": "light emitting driving module",
+        "relation": "controls",
+        "target": "display brightness of display panel"
+      },
+      {
+        "source": "display apparatus",
+        "relation": "includes",
+        "target": "display panel"
+      },
+      {
+        "source": "display apparatus",
+        "relation": "includes",
+        "target": "brightness control apparatus"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "is arranged in",
+        "target": "border region"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "is in bonding connection with",
+        "target": "bonding region"
+      },
+      {
+        "source": "brightness control method",
+        "relation": "detects and generates",
+        "target": "electrical signal corresponding to light intensity"
+      },
+      {
+        "source": "brightness control method",
+        "relation": "generates",
+        "target": "brightness detection value"
+      },
+      {
+        "source": "brightness control method",
+        "relation": "adjusts",
+        "target": "display brightness of display panel"
+      }
+    ],
+    "inventive_features": [
+      "Using at least one transistor in an optical detection circuit to detect ambient or other light-to-be-detected and generate an electrical signal for brightness control",
+      "Combining a detection transistor unit and a reference transistor unit so the integrated circuit chip can use their signal difference to derive brightness detection value",
+      "Arranging the optical detection circuit in the display panel border region and the integrated circuit chip in the bonding region",
+      "Providing brightness adjustment within the integrated circuit chip based on the detected brightness value",
+      "Optionally multiplexing brightness data into a touch data packet for transmission to an application processor via an existing data communication interface"
+    ],
+    "optional_features": [
+      "The optical detection circuit may include a detection transistor unit and a reference transistor unit with N transistors each, where N >= 2",
+      "Transistors may be TFTs, including oxide TFT or LTPS TFT",
+      "Detection and reference transistor units may have matching parameters except illumination",
+      "Input signal and control signals may be provided as square-wave timing signals aligned with frame synchronization idle time Vporch",
+      "Signal collection module may use resistance units, filter circuit, and ADC",
+      "Signal processing may use a quadratic formula L = aV^2 + bV + c",
+      "Signal generation module may map brightness value to driving signal, including PWM duty",
+      "Integrated circuit chip may be a TDDI, DDI, TIC, or Gate IC",
+      "Brightness adjustment may be performed either directly by the chip or via an application processor",
+      "Control module and detection module may switch between automatic and manual brightness adjustment",
+      "Display panel may be an LCD panel",
+      "Display apparatus may include a front light source, direct-down backlight source, or side-entry backlight source",
+      "Bonding region may include timing signal wiring region CGOUT and touch signal wiring region TX/RX",
+      "Pins P1-P5 and lead-out lines may be arranged to avoid wiring interference and satisfy ESD constraints",
+      "Brightness detection value may be 2-byte data inserted into a touch data packet, e.g., 45th and 46th bytes"
+    ]
+  },
+  "baseline_claim": "1. A brightness control method applied to a display panel and a brightness control apparatus including an optical detection circuit and an integrated circuit chip connected to the optical detection circuit, the method comprising: detecting, by the optical detection circuit, a light intensity of light to be detected corresponding to an environment where the display panel is located, the optical detection circuit including at least one transistor, and generating an electrical signal corresponding to the light intensity of the light to be detected; generating, by the integrated circuit chip, a brightness detection value of the light to be detected based on the electrical signal corresponding to the light intensity of the light to be detected; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value of the light to be detected.",
+  "structured_claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising at least one transistor arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the optical detection circuit, an electrical signal corresponding to the light intensity of the light to be detected; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on the electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+  "optimized_claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising at least one transistor arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the optical detection circuit, a first electrical signal corresponding to the light intensity of the light to be detected; detecting, by a reference transistor unit of the optical detection circuit and using at least one transistor that is not illuminated by the light to be detected, a reference electrical signal; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising at least one transistor arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the optical detection circuit, an electrical signal corresponding to the light intensity of the light to be detected; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on the electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.9,
+        "detectability": 0.75,
+        "fidelity": 0.82,
+        "abstraction_risk": 0.15,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not recite the optional but core disclosure that the integrated circuit chip uses a signal difference between a detection transistor unit and a reference transistor unit to derive the brightness detection value.",
+          "The claim omits the reference transistor unit entirely, including the not-illuminated reference path used to improve accuracy and cancel process/temperature variation.",
+          "The claim omits the disclosure that the optical detection circuit may be implemented as multiple TFTs (e.g., N transistors) with matched parameters except illumination.",
+          "The claim omits the disclosed signal collection/signal processing structure used to collect the signals and compute the brightness detection value.",
+          "The claim omits the optional multiplexing/transmission of brightness data to an application processor via a touch data packet, if intended to be covered."
+        ],
+        "feedback": [
+          "Add a reference transistor unit or otherwise recite a comparative/reference signal path if you want to preserve the disclosed core accuracy-improvement concept.",
+          "If the claim is meant to track the main embodiment more closely, recite that the integrated circuit chip generates the brightness detection value from a difference between a detection signal and a reference signal.",
+          "Consider specifying that the at least one transistor is a TFT or that the optical detection circuit includes a detection transistor unit and a reference transistor unit, each with one or more transistors, to better match the disclosure.",
+          "The current claim is reasonably clear and concise, but if broader coverage is desired, you may keep the current functional language while adding the reference-signal feature in a dependent claim.",
+          "If the chip-side computation matters, add a signal collection/processing limitation; otherwise the claim is somewhat high-level relative to the disclosed implementation."
+        ]
+      },
+      "utility": 0.8466666666666667,
+      "accepted": true,
+      "accepted_utility": 0.8466666666666667
+    },
+    {
+      "iteration": 1,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising at least one transistor arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the optical detection circuit, a first electrical signal corresponding to the light intensity of the light to be detected; detecting, by a reference transistor unit of the optical detection circuit and using at least one transistor that is not illuminated by the light to be detected, a reference electrical signal; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.93,
+        "detectability": 0.78,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly recite that the optical detection circuit is an integrated display-panel structure leveraging illumination-sensitive transistor operation in a detection unit versus a shielded reference unit to improve accuracy and reduce cost",
+          "The claim omits optional but disclosure-supported implementation details for the integrated circuit chip, such as signal collection and signal processing modules, timing alignment with frame synchronization idle time, and/or signal generation for driving the display",
+          "The claim does not capture the disclosure's data-packet multiplexing embodiment for sending brightness detection value to an application processor via an existing touch data interface",
+          "The claim does not specify that the detection and reference transistors may be TFTs or that their parameters are matched except for illumination, which is a core accuracy-preserving detail in the description"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the core disclosure and keeps the main inventive concept: a transistor-based optical detection circuit in the border region plus a reference unit, with processing in an IC chip in the bonding region.",
+          "For stronger formulation fidelity, consider clarifying antecedent basis for 'the optical detection circuit' and 'a reference transistor unit of the optical detection circuit' by introducing the unit structure more explicitly in the preamble or first limitation.",
+          "If broader protection is desired, you can keep the current functional language, but if novelty preservation and support are priorities, add that the detection and reference units are configured to output first and second signals under the same operating bias except for illumination exposure.",
+          "If detectability is important, consider adding a concrete structural/operational feature such as the IC chip collecting the signals through dedicated terminals/pins or using the signal difference to compute the brightness detection value.",
+          "Avoid overloading the method claim with implementation details like specific pin counts or packet byte positions unless those aspects are intended as claim limitations; they are supported but optional and would narrow scope unnecessarily."
+        ]
+      },
+      "utility": 0.8583333333333334,
+      "accepted": true,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 2,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising a detection transistor unit and a reference transistor unit, each of the detection transistor unit and the reference transistor unit comprising at least one transistor, and the optical detection circuit being arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the detection transistor unit, a first electrical signal corresponding to the light intensity of the light to be detected, the at least one transistor of the reference transistor unit being shielded from the light to be detected and generating a reference electrical signal; and generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal, the detection transistor unit and the reference transistor unit being configured to be matched except for illumination exposure, and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.88,
+        "detectability": 0.71,
+        "fidelity": 0.83,
+        "abstraction_risk": 0.18,
+        "complexity": 0.32,
+        "unsupported_features": [
+          "The claim adds that the optical detection circuit is arranged in a border region of the display panel and the integrated circuit chip is arranged in a bonding region of the display panel; this is supported by the disclosure, but the disclosure frames these as display-apparatus features rather than essential method steps.",
+          "The claim recites that the detection transistor unit and reference transistor unit are 'configured to be matched except for illumination exposure'; this is supported conceptually, but the disclosure describes matching parameters more broadly and does not use this exact formulation.",
+          "The claim states the reference transistor unit is shielded from the light to be detected; the disclosure supports shielding, but often describes it as 'not illuminated' via shading layer/BM rather than explicitly as a separate claim requirement.",
+          "The claim combines structural location limitations with method language; this is a drafting choice not expressly presented as a standalone method embodiment."
+        ],
+        "missing_features": [
+          "The disclosure includes optional timing control using square-wave timing signals aligned with frame synchronization idle time Vporch, which is omitted.",
+          "The disclosure includes a signal collection module with resistance units, filter circuit, and ADC, which is omitted.",
+          "The disclosure includes a signal processing relationship/formula for converting electrical signal difference to brightness detection value, which is omitted.",
+          "The disclosure includes optional signal generation and driving signal mapping (including PWM) and alternate control via an application processor, which are omitted.",
+          "The disclosure includes multiplexing the brightness detection value into a touch data packet for transmission over an existing data communication interface, which is omitted.",
+          "The disclosure describes N transistors in each unit, with N >= 2, which is omitted.",
+          "The disclosure describes use of TFTs and parameter matching beyond illumination, which is only partially captured.",
+          "The disclosure provides broader alternatives for integrated circuit chip type and control architecture, which are omitted."
+        ],
+        "feedback": [
+          "Consider separating the method steps from structural arrangement language more cleanly, or recasting this as an apparatus claim if the location limitations are intended to be essential.",
+          "If you want stronger novelty preservation, add one or two core implementation features such as the reference/detection transistor comparison, signal collection module, or the Vporch-synchronized sampling.",
+          "For better formulation fidelity, specify antecedent basis for 'the detection transistor unit' and 'the reference transistor unit' in a cleaner stepwise order, e.g., first introduce the optical detection circuit, then the two units, then the signals, then the IC processing.",
+          "To improve detectability, consider adding measurable operational details such as collecting the two signals during a defined sampling window or using a defined signal-difference calculation.",
+          "To reduce abstraction risk, replace broad phrases like 'based on a signal difference' with a more concrete operational relationship if supported.",
+          "If the location limitations are kept in a method claim, consider clarifying that the method is performed by a display apparatus comprising those regions, because pure method execution does not naturally 'arrange' components."
+        ]
+      },
+      "utility": 0.7766666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising a detection transistor unit and a reference transistor unit, the optical detection circuit being arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the detection transistor unit, a first electrical signal corresponding to the light intensity of the light to be detected; detecting, by the reference transistor unit and using at least one transistor that is not illuminated by the light to be detected, a reference electrical signal, wherein the at least one transistor of the detection transistor unit and the at least one transistor of the reference transistor unit are field-effect transistors or thin film transistors and have matching parameters except for illumination exposure; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value, wherein the integrated circuit chip collects the first electrical signal and the reference electrical signal and generates the brightness detection value based on the collected signal difference.",
+      "scores": {
+        "breadth": 0.84,
+        "novelty": 0.92,
+        "detectability": 0.88,
+        "fidelity": 0.79,
+        "abstraction_risk": 0.18,
+        "complexity": 0.44,
+        "unsupported_features": [
+          "The claim states the integrated circuit chip is arranged in a bonding region of the display panel; the disclosure supports this arrangement, but the method claim wording makes the chip itself a method participant, which is structurally awkward rather than unsupported.",
+          "The claim recites the chip 'collects' the first electrical signal and the reference electrical signal, which is supported, but it is more of an apparatus function than a method step and may be considered mixed form.",
+          "The claim narrows the transistors to FETs or TFTs; disclosure supports TFTs and other FETs, but this is an explicit species limitation not necessary to the core method."
+        ],
+        "missing_features": [
+          "The claim omits the disclosed distinction that the detection transistor unit is illuminated while the reference transistor unit is not illuminated, though this is mostly captured indirectly.",
+          "The claim omits the optional use of multiple transistors in each unit (N >= 2), which is a robustness feature from the disclosure.",
+          "The claim omits the disclosed practical implementation details for signal acquisition and processing, such as square-wave timing aligned to Vporch, resistance/filter/ADC collection circuitry, and the quadratic conversion formula, but these are optional rather than core.",
+          "The claim omits optional integration with touch-data transmission, application processor handoff, and manual/automatic mode switching, which are not core inventive features for this method claim."
+        ],
+        "feedback": [
+          "Clarify claim structure by keeping the method steps in active method form and moving chip/location language into a system claim if needed.",
+          "Replace 'the integrated circuit chip collects' with a cleaner method formulation such as 'collecting, by the integrated circuit chip, the first electrical signal and the reference electrical signal.'",
+          "If you want stronger fidelity to the core embodiment, explicitly state that the reference transistor unit is shielded from the light to be detected and that the detection transistor unit is illuminated by it.",
+          "Consider deleting the FET/TFT species limitation unless needed, because it narrows breadth without materially strengthening the core method.",
+          "Tighten the final clause to avoid repetition: the step of generating the brightness detection value already implies use of the signal difference, so the last phrase can be made more concise."
+        ]
+      },
+      "utility": 0.8016666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 4,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising a detection transistor unit and a reference transistor unit, each comprising at least one transistor and the at least one transistor of the detection transistor unit and the at least one transistor of the reference transistor unit having matching parameters except for illumination, a light intensity of light to be detected corresponding to an environment where the display panel is located, and generating, by the optical detection circuit, a first electrical signal corresponding to the light intensity of the light to be detected, wherein the at least one transistor of the detection transistor unit is arranged to receive the light to be detected and the at least one transistor of the reference transistor unit is arranged to be shielded from the light to be detected; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and a second electrical signal generated by the reference transistor unit; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.62,
+        "novelty": 0.84,
+        "detectability": 0.78,
+        "fidelity": 0.73,
+        "abstraction_risk": 0.28,
+        "complexity": 0.31,
+        "unsupported_features": [
+          "The claim states the optical detection circuit comprises a detection transistor unit and a reference transistor unit with matching parameters except illumination; the disclosure supports this, but the exact phrase 'matching parameters except for illumination' is broader than the disclosed examples and could be interpreted as an unsupported optimization across all parameters.",
+          "The claim requires the integrated circuit chip to be 'arranged in a bonding region of the display panel'; the disclosure supports this in the display-apparatus embodiment, but the method claim context does not expressly recite the full display-apparatus structural relationship as part of the method steps.",
+          "The claim recites a 'signal difference between the first electrical signal and a second electrical signal generated by the reference transistor unit'; the disclosure supports comparison/difference processing, but 'signal difference' is somewhat abstract compared with the more specific collection and processing modules described.",
+          "The claim omits the disclosed optional details for signal collection timing, pin arrangement, touch-data-packet multiplexing, and module partitioning; these are not unsupported, but their absence means the claim does not fully capture the disclosed implementation variants."
+        ],
+        "missing_features": [
+          "The disclosure emphasizes that the integrated circuit chip may collect both the first electrical signal I1 and second electrical signal I2 and then compute an electrical signal difference; the claim only expressly recites generating a brightness detection value from a signal difference, but not the collection step.",
+          "The disclosure repeatedly describes the optical detection circuit as being located in the border region of the display panel; the claim does not recite the border-region placement.",
+          "The disclosure describes the reference transistor unit as generating a second electrical signal under no-light/shielded conditions; the claim states this only indirectly.",
+          "The disclosure includes that the optical detection circuit can use multiple transistors (N>=2) for each unit to reduce error, which is omitted.",
+          "The disclosure includes the integrated circuit chip adjusting brightness via a signal generation module/light-emitting driving module or via an application processor in some embodiments; the claim simplifies this to direct adjustment by the integrated circuit chip.",
+          "The method claim omits the disclosed possibility of using timing aligned with frame synchronization idle time Vporch, which is a notable operational detail."
+        ],
+        "feedback": [
+          "Add the border-region limitation if you want stronger alignment with the disclosed display-panel integration architecture.",
+          "Consider explicitly reciting that the integrated circuit chip receives both the first and second electrical signals and determines the brightness detection value from their difference, to better track the described processing flow.",
+          "If broader coverage is desired, keep 'matching parameters except illumination' but consider softening it to 'substantially the same parameters except for illumination' to avoid overcommitting to exact matching.",
+          "If detectability is important, consider adding an observable structural or signaling feature such as the reference unit being shielded and the detection unit being exposed, or collection during a defined frame interval.",
+          "If you want higher formulation fidelity, reorder the steps to match the disclosure: detect/generate signals, collect both signals, compute difference, derive brightness value, then adjust brightness.",
+          "If the goal is to preserve the preferred embodiments, include optional N-transistor units or the frame-synchronized sampling window; if not, omit them to keep the claim lean."
+        ]
+      },
+      "utility": 0.7300000000000001,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 5,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising a detection transistor unit and a reference transistor unit, the detection transistor unit comprising at least one first transistor arranged in a border region of the display panel and exposed to light to be detected corresponding to an environment where the display panel is located, and the reference transistor unit comprising at least one second transistor arranged in the border region and shielded from the light to be detected, wherein the at least one first transistor and the at least one second transistor are thin film transistors having matched parameters except for illumination exposure, a light intensity of the light to be detected, and generating, by the detection transistor unit, a first electrical signal corresponding to the light intensity of the light to be detected; detecting, by the reference transistor unit, a reference electrical signal under a same operating bias as the detection transistor unit except for the illumination exposure; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.42,
+        "novelty": 0.88,
+        "detectability": 0.74,
+        "fidelity": 0.58,
+        "abstraction_risk": 0.27,
+        "complexity": 0.63,
+        "unsupported_features": [
+          "The claim requires the optical detection circuit to include a detection transistor unit and a reference transistor unit with matched TFT parameters except illumination exposure; the disclosure supports this, but not necessarily as mandatory for every embodiment in the same level of specificity.",
+          "The claim requires the integrated circuit chip to be arranged in a bonding region of the display panel; this is supported for the display apparatus disclosure, but the method disclosure is broader and does not expressly require physical placement as a method step.",
+          "The claim states the chip is electrically connected with the optical detection circuit; this is supported structurally, but not framed as an explicit method step in the disclosure.",
+          "The claim limits the first and second transistors to thin film transistors; supported, but narrower than the broader disclosure of transistors/FETs.",
+          "The claim implies the chip directly adjusts display brightness; the disclosure also teaches embodiments where adjustment is mediated by an application processor or a light-emitting driving module."
+        ],
+        "missing_features": [
+          "Optional but core-to-disclosure signal timing features aligned with frame synchronization idle time Vporch.",
+          "Use of multiple first/second transistors (N>=2) to improve accuracy and reduce process/impedance error.",
+          "Signal collection module details such as resistance units, filter circuit, and ADC.",
+          "Alternative calculation path using electrical signal difference and quadratic mapping L = aV^2 + bV + c.",
+          "Signal generation module that maps brightness value to a driving signal, including PWM-based control.",
+          "Data-packet multiplexing of brightness detection value into a touch data packet for transmission to an application processor.",
+          "Manual/automatic brightness switching via detection module and control module.",
+          "Specific display-panel placement details: border region/bonding region arrangement and wiring-region details are omitted or collapsed.",
+          "Claim omits that the reference transistor unit is configured to receive the same operating voltage/input signal as the detection transistor unit, except for light exposure."
+        ],
+        "feedback": [
+          "Rewrite the method in clearer step form: first detect/compare signals, then derive the brightness value, then adjust brightness.",
+          "Consider moving the structural placement of the detection transistor unit and reference transistor unit into an apparatus claim, since it reads like apparatus structure rather than a method step.",
+          "Add antecedent basis for 'the detection transistor unit' and 'the reference transistor unit' more cleanly before using them in later clauses.",
+          "If preserving core disclosure, include the same-bias/same-operating-voltage relationship and the 'signal difference' processing chain more explicitly.",
+          "If broader scope is desired, remove the TFT-only limitation and the bonding-region placement from the method claim, because those features narrow breadth and are not essential to all disclosed embodiments.",
+          "If narrower but stronger support is desired, add the Vporch timing synchronization and/or the multi-transistor configuration as dependent claims rather than in the independent claim.",
+          "Simplify the long opening participial structure to reduce ambiguity and improve claim readability."
+        ]
+      },
+      "utility": 0.62,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 6,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit arranged in a border region of the display panel and comprising a detection transistor unit and a reference transistor unit, a light intensity of light to be detected corresponding to an environment where the display panel is located, the detection transistor unit comprising at least one transistor illuminated by the light to be detected and the reference transistor unit comprising at least one transistor not illuminated by the light to be detected, wherein the at least one transistor of the detection transistor unit and the at least one transistor of the reference transistor unit are transistors having matched parameters except for illumination exposure, and generating, by the optical detection circuit, a first electrical signal corresponding to the light intensity of the light to be detected; detecting, by the reference transistor unit of the optical detection circuit, a reference electrical signal; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.91,
+        "detectability": 0.74,
+        "fidelity": 0.79,
+        "abstraction_risk": 0.12,
+        "complexity": 0.38,
+        "unsupported_features": [
+          "The claim requires the optical detection circuit to be arranged in the border region and the integrated circuit chip in the bonding region, which is supported for the display apparatus embodiment but is not part of the broadest method disclosure unless tied as an implementation context.",
+          "The claim says the optical detection circuit comprises a detection transistor unit and a reference transistor unit with matched parameters except illumination exposure; the disclosure supports this, but the exact phrasing 'illumination exposure' is a paraphrase rather than the disclosed 'illumination parameters.'"
+        ],
+        "missing_features": [
+          "The claim omits the disclosed possibility that the brightness detection value is generated from an electrical signal difference in a more specific computation, such as using coefficients in a quadratic formula.",
+          "The claim omits the disclosed signal collection module / AFE details for collecting the first and second electrical signals, though these are optional implementation details.",
+          "The claim omits the disclosed timing alignment with frame synchronization idle time Vporch, which is a notable embodiment for detectability and implementation.",
+          "The claim omits the optional transmission of the brightness detection value in a touch data packet to an application processor, which is one of the disclosed inventive extensions.",
+          "The claim omits the possibility of direct adjustment by a signal generation module/light-emitting driving module or via an application processor, narrowing the disclosed control architecture."
+        ],
+        "feedback": [
+          "Clarify antecedent basis by using one term consistently for the second signal, e.g. 'second electrical signal' rather than 'reference electrical signal' unless both are explicitly defined as the same signal.",
+          "Consider replacing 'illumination exposure' with the disclosed and clearer term 'illumination parameters' or 'illumination state' to better match the specification.",
+          "If broader coverage is desired, remove or generalize the spatial placement limitations 'border region' and 'bonding region' unless they are essential to the intended invention.",
+          "If stronger novelty preservation is desired, add the signal collection and timing features from the disclosure, especially the Vporch-synchronized sampling and differential signal processing.",
+          "To improve detectability, specify how the integrated circuit chip derives the brightness detection value from the signal difference, e.g. through measured current difference or an explicit mapping/calculation.",
+          "The claim is reasonably concise; no major simplification is needed, but you may tighten the method steps by separating 'detecting' and 'generating' into clearer functional stages."
+        ]
+      },
+      "utility": 0.7766666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 7,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, the optical detection circuit comprising a detection transistor unit including at least one first transistor and a reference transistor unit including at least one second transistor, wherein the at least one first transistor and the at least one second transistor are transistors having matched parameters except for illumination exposure, the at least one first transistor being illuminated by the light to be detected and the at least one second transistor being shielded from the light to be detected, and generating, by the optical detection circuit, a first electrical signal corresponding to the light intensity of the light to be detected and a reference electrical signal corresponding to a light intensity in a non-illuminated state; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.91,
+        "detectability": 0.68,
+        "fidelity": 0.79,
+        "abstraction_risk": 0.18,
+        "complexity": 0.32,
+        "unsupported_features": [
+          "The claim recites the optical detection circuit as being arranged in a border region and the integrated circuit chip as being arranged in a bonding region; this is supported by the disclosure but is more of a structural/apparatus limitation than a method step, so its incorporation into a method claim is somewhat unsupported in claim form.",
+          "The phrase 'generating ... a reference electrical signal corresponding to a light intensity in a non-illuminated state' is supported in substance, but the disclosure more precisely describes the reference transistor unit as generating a second electrical signal corresponding to a reference light intensity when shielded from light-to-be-detected.",
+          "'Signal difference' is supported generally, but the disclosure describes obtaining an electrical signal difference by comparing the first and second electrical signals; the claim does not specify whether it is subtraction, comparison, or another derived value."
+        ],
+        "missing_features": [
+          "The disclosure includes optional timing-control features using square-wave signals aligned with frame synchronization idle time Vporch, which are not claimed.",
+          "The disclosure includes signal collection circuitry such as a resistance unit, filter circuit, and ADC, which are omitted.",
+          "The disclosure includes a signal processing formula L = aV^2 + bV + c for converting the electrical signal difference into the brightness detection value, which is omitted.",
+          "The disclosure includes optional transmission of brightness data in a touch data packet via an existing communication interface, which is omitted.",
+          "The disclosure includes embodiments where brightness adjustment is performed through a signal generation module/light-emitting driving module or via an application processor; the claim only recites direct adjustment by the integrated circuit chip.",
+          "The disclosure also supports the detail that the first and second transistors may be TFTs and that N may be 2 or more; the claim captures only 'at least one' transistors without the more specific plurality arrangement."
+        ],
+        "feedback": [
+          "If the intent is closer to the disclosed core embodiment, consider adding that the integrated circuit chip determines the brightness detection value from a comparison or difference between the detection transistor unit output and the reference transistor unit output.",
+          "If this is meant to be a method claim, consider removing or rephrasing the structural placement limitations ('arranged in a border region' / 'arranged in a bonding region') unless you want to explicitly tie the method to the display-panel implementation.",
+          "Consider specifying that the detection transistor unit is illuminated while the reference transistor unit is shielded, and that their parameters are matched except for illumination, to better track the disclosed contrast/reference technique.",
+          "If broader protection is desired, keep the current abstraction level; if stronger fidelity is desired, add the disclosed optional signal-collection and signal-processing steps (e.g., ADC and mapping/formula).",
+          "Consider clarifying antecedent basis for 'the optical detection circuit' and whether the 'signal difference' is calculated within the chip or merely received from the circuit output, to improve claim structure and detectability."
+        ]
+      },
+      "utility": 0.7833333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 8,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising a detection transistor unit and a reference transistor unit and arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located, wherein the detection transistor unit comprises at least one illumination-sensitive transistor illuminated by the light to be detected, and the reference transistor unit comprises at least one matched transistor that is not illuminated by the light to be detected; generating, by the optical detection circuit, a first electrical signal corresponding to the light intensity of the light to be detected; generating, by the reference transistor unit, a reference electrical signal; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.86,
+        "detectability": 0.64,
+        "fidelity": 0.82,
+        "abstraction_risk": 0.18,
+        "complexity": 0.16,
+        "unsupported_features": [
+          "The claim states the integrated circuit chip is arranged in a bonding region of the display panel, but the method claim language does not fully support a method step for arranging physical components; this is more apparatus-like than method-like.",
+          "The claim recites that the optical detection circuit is 'arranged in a border region' and the integrated circuit chip is 'arranged in a bonding region,' which are structural/location limitations rather than method acts.",
+          "The claim distinguishes a 'first electrical signal' from a 'reference electrical signal,' but the disclosure more specifically describes collecting both from detection and reference transistor units and deriving a brightness value from their difference; the exact signal-generation attribution is somewhat simplified.",
+          "The claim omits many disclosed implementation details such as control signals, timing with Vporch, signal collection module, and mapping/formula-based processing, which are optional but part of the described embodiments."
+        ],
+        "missing_features": [
+          "A reference electrical signal explicitly generated by the reference transistor unit as part of the optical detection circuit signal collection path.",
+          "The disclosed comparison/processing pathway via a signal collection module and signal processing module, including using an electrical signal difference to compute the brightness detection value.",
+          "The disclosure\u2019s optional but core-enabling matched-parameter concept between detection and reference transistors except for illumination.",
+          "The disclosure\u2019s method context for applying to display brightness control using timing/sampling or direct brightness adjustment pathways, if broader support is desired.",
+          "Explicit antecedent basis for the 'matched transistor' phrase could be tightened to align with 'second transistor' / 'reference transistor unit' terminology in the disclosure."
+        ],
+        "feedback": [
+          "Recast the claim more clearly as a method and reduce apparatus-style structural wording, or alternatively present it as an apparatus claim if the physical arrangement limitations are essential.",
+          "Use consistent terminology from the disclosure: 'detection transistor unit' and 'reference transistor unit' rather than 'illumination-sensitive transistor' and 'matched transistor' unless those are defined in the claim.",
+          "Clarify that the brightness detection value is generated from a difference between the first electrical signal and the reference electrical signal, optionally through a signal processing step.",
+          "If detectability is important, consider adding observable steps such as obtaining the first and reference signals through respective terminals or sampling during a defined interval, but only if supported and desired for scope.",
+          "To improve formulation fidelity, consider splitting the claim into ordered acts: detect light, generate first signal, generate reference signal, compute brightness detection value, adjust display brightness.",
+          "If broader protection is desired, remove the 'arranged in a border region/bonding region' limitations from the method claim and place them in an independent apparatus claim or a dependent claim."
+        ]
+      },
+      "utility": 0.7933333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 9,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit comprising a detection transistor unit and a reference transistor unit, a light intensity of light to be detected corresponding to an environment where the display panel is located, wherein the optical detection circuit is arranged in a border region of the display panel, the detection transistor unit comprises at least one first transistor illuminated by the light to be detected and configured to generate a first electrical signal corresponding to the light intensity of the light to be detected, the reference transistor unit comprises at least one second transistor not illuminated by the light to be detected and configured to generate a reference electrical signal, and the at least one first transistor and the at least one second transistor have matching parameters except for illumination exposure; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.9,
+        "novelty": 0.92,
+        "detectability": 0.72,
+        "fidelity": 0.86,
+        "abstraction_risk": 0.18,
+        "complexity": 0.24,
+        "unsupported_features": [
+          "'matching parameters except for illumination exposure' is broader than the disclosure's more specific matching of transistor parameters except illumination; the claim does not reflect the disclosed optional use of multiple transistors (N>=2) or the signal-collection details, but those are optional rather than mandatory"
+        ],
+        "missing_features": [
+          "Optional but disclosed: using a detection transistor unit and reference transistor unit each formed by multiple transistors (e.g., N>=2) to reduce process/impedance error",
+          "Optional but disclosed: arrangement/alignment of the integrated circuit chip in the bonding region specifically with lead-out wiring constraints",
+          "Optional but disclosed: use of frame-synchronized timing signals / Vporch-aligned sampling",
+          "Optional but disclosed: signal collection via resistance/filter/ADC and/or a signal processing relationship such as quadratic conversion",
+          "Optional but disclosed: alternative brightness-control paths via a signal generation module or application processor, including touch-data-packet multiplexing"
+        ],
+        "feedback": [
+          "The claim is well-structured and captures the core inventive combination: transistor-based optical detection, reference compensation, border-region placement, bonding-region IC, and brightness control based on the derived value.",
+          "If you want stronger fidelity to the disclosure, consider adding that the first and second transistors may be arranged as respective detection and reference units of multiple TFTs, though this is not strictly necessary because it is disclosed as an embodiment.",
+          "For better detectability, you could specify how the integrated circuit chip derives the brightness detection value from the signal difference, e.g., by signal collection and processing circuitry, but this would narrow scope.",
+          "Consider clarifying whether 'signal difference' means a difference in current or another electrical quantity, since the disclosure mainly describes current-based sensing."
+        ]
+      },
+      "utility": 0.83,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    },
+    {
+      "iteration": 10,
+      "claim": "1. A brightness control method, applied to a display panel, the method comprising: detecting, by an optical detection circuit arranged in a border region of the display panel and comprising a detection transistor unit and a reference transistor unit, a light intensity of light to be detected corresponding to an environment where the display panel is located, wherein the detection transistor unit comprises at least one first transistor configured to be illuminated by the light to be detected, and the reference transistor unit comprises at least one second transistor configured to be not illuminated by the light to be detected, and wherein the at least one first transistor and the at least one second transistor are TFTs and have matching parameters except for illumination exposure; generating, by the detection transistor unit, a first electrical signal corresponding to the light intensity of the light to be detected; generating, by the reference transistor unit, a reference electrical signal; generating, by an integrated circuit chip electrically connected with the optical detection circuit and arranged in a bonding region of the display panel, a brightness detection value of the light to be detected based on a signal difference between the first electrical signal and the reference electrical signal, wherein the integrated circuit chip comprises a signal collection module configured to collect the first electrical signal and the reference electrical signal and a signal processing module configured to generate the brightness detection value based on the signal difference; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.9,
+        "detectability": 0.78,
+        "fidelity": 0.7,
+        "abstraction_risk": 0.18,
+        "complexity": 0.32,
+        "unsupported_features": [
+          "Arranged in a border region of the display panel",
+          "Arranged in a bonding region of the display panel",
+          "Detection transistor unit and reference transistor unit are TFTs",
+          "Matching parameters except for illumination exposure",
+          "Signal collection module configured to collect both electrical signals",
+          "Signal processing module configured to generate brightness detection value based on signal difference"
+        ],
+        "missing_features": [
+          "Optional use of multiple transistors (N>=2) per unit to improve accuracy",
+          "Specific arrangement that the reference unit is shielded from light and the detection unit is exposed via channel region",
+          "Explicit note that the integrated circuit chip may use collected signals to compute brightness detection via a stored conversion relationship",
+          "Optional square-wave timing / Vporch-aligned sampling limitation",
+          "Optional direct or AP-mediated brightness control paths",
+          "Optional distinction between source/drain current collection depending on signal polarity",
+          "Optional touch-data-packet multiplexing path if intended to preserve that embodiment"
+        ],
+        "feedback": [
+          "Clarify antecedent basis for 'the detection transistor unit' and 'the reference transistor unit' by introducing them once before using 'wherein'.",
+          "Consider tightening 'arranged in a border region' and 'arranged in a bonding region' only if these spatial placements are essential to the intended scope; otherwise move them to dependent claims to broaden coverage.",
+          "Replace 'a signal difference between the first electrical signal and the reference electrical signal' with clearer functional wording such as 'based on a difference between the first electrical signal and the reference electrical signal' to improve claim flow.",
+          "If the invention relies on the comparative reference structure, explicitly state that the reference unit is used as a baseline/contrast unit for canceling process or temperature variation.",
+          "If broader protection is desired, remove unnecessary limitations such as 'TFTs' and 'matching parameters except for illumination exposure' from the independent claim and place them in dependent claims.",
+          "Consider specifying whether the first electrical signal and reference electrical signal are current signals, voltage signals, or both, since the disclosure discusses current summing as one implementation.",
+          "The method claim is structurally acceptable, but could be improved by separating the device-structure limitations from the method steps to avoid over-constraining the claim."
+        ]
+      },
+      "utility": 0.7666666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8583333333333334
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "patent_id": "US12484807B2",
+  "model": "gpt-5.4-mini",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "wearable sensor",
+      "perspiration analysis device",
+      "perspiration analysis method",
+      "base member",
+      "through hole",
+      "first recess",
+      "second recess",
+      "water absorbing structure",
+      "light emitting element",
+      "laser diode",
+      "light receiving element",
+      "photodiode",
+      "AFE unit",
+      "ADC unit",
+      "storage unit",
+      "MCU",
+      "communication unit",
+      "power supply unit",
+      "perspiration amount calculation unit",
+      "component concentration calculation unit",
+      "wearer's skin",
+      "perspiration",
+      "droplet",
+      "water repellent portion",
+      "analysis target component",
+      "external device",
+      "smartphone",
+      "CPU",
+      "storage device",
+      "interface device"
+    ],
+    "relationships": [
+      {
+        "source": "wearable sensor",
+        "relation": "includes",
+        "target": "base member"
+      },
+      {
+        "source": "wearable sensor",
+        "relation": "includes",
+        "target": "water absorbing structure"
+      },
+      {
+        "source": "wearable sensor",
+        "relation": "includes",
+        "target": "light emitting element"
+      },
+      {
+        "source": "wearable sensor",
+        "relation": "includes",
+        "target": "light receiving element"
+      },
+      {
+        "source": "base member",
+        "relation": "has",
+        "target": "through hole"
+      },
+      {
+        "source": "base member",
+        "relation": "has",
+        "target": "first recess"
+      },
+      {
+        "source": "base member",
+        "relation": "may also have",
+        "target": "second recess"
+      },
+      {
+        "source": "first recess",
+        "relation": "connects with",
+        "target": "through hole"
+      },
+      {
+        "source": "through hole",
+        "relation": "serves as flow path of",
+        "target": "perspiration"
+      },
+      {
+        "source": "water absorbing structure",
+        "relation": "disposed on",
+        "target": "surface of base member on outlet side"
+      },
+      {
+        "source": "water absorbing structure",
+        "relation": "contacts",
+        "target": "perspiration flowing into first recess"
+      },
+      {
+        "source": "light emitting element",
+        "relation": "radiates light toward",
+        "target": "perspiration in first recess"
+      },
+      {
+        "source": "light receiving element",
+        "relation": "receives light transmitted through or reflected by",
+        "target": "perspiration"
+      },
+      {
+        "source": "wearable sensor",
+        "relation": "detects electric signal derived from",
+        "target": "perspiration secreted from wearer's skin"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "wearable sensor"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "AFE unit"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "ADC unit"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "storage unit"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "MCU"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "communication unit"
+      },
+      {
+        "source": "perspiration analysis device",
+        "relation": "includes",
+        "target": "power supply unit"
+      },
+      {
+        "source": "AFE unit",
+        "relation": "amplifies",
+        "target": "faint electric signal detected by wearable sensor"
+      },
+      {
+        "source": "ADC unit",
+        "relation": "converts",
+        "target": "amplified analog signal into digital data"
+      },
+      {
+        "source": "storage unit",
+        "relation": "stores",
+        "target": "digital data"
+      },
+      {
+        "source": "MCU",
+        "relation": "performs signal processing for calculating",
+        "target": "amount of perspiration and electrical resistivity of perspiration"
+      },
+      {
+        "source": "MCU",
+        "relation": "functions as",
+        "target": "perspiration amount calculation unit"
+      },
+      {
+        "source": "MCU",
+        "relation": "functions as",
+        "target": "component concentration calculation unit"
+      },
+      {
+        "source": "perspiration amount calculation unit",
+        "relation": "calculates based on",
+        "target": "light receiving characteristics of photodiode"
+      },
+      {
+        "source": "component concentration calculation unit",
+        "relation": "calculates based on",
+        "target": "light receiving characteristics of photodiode"
+      },
+      {
+        "source": "communication unit",
+        "relation": "transmits",
+        "target": "measurement results and analysis results to external device"
+      },
+      {
+        "source": "laser diode",
+        "relation": "is",
+        "target": "light emitting element"
+      },
+      {
+        "source": "photodiode",
+        "relation": "is",
+        "target": "light receiving element"
+      },
+      {
+        "source": "perspiration",
+        "relation": "introduced into",
+        "target": "through hole by capillary action"
+      },
+      {
+        "source": "perspiration",
+        "relation": "forms",
+        "target": "droplet in first recess"
+      },
+      {
+        "source": "water repellent portion",
+        "relation": "provided on",
+        "target": "inner surface of first recess"
+      },
+      {
+        "source": "droplet",
+        "relation": "reaches",
+        "target": "water absorbing structure"
+      },
+      {
+        "source": "droplet",
+        "relation": "evaporates while moving in",
+        "target": "water absorbing structure"
+      },
+      {
+        "source": "light emitting element",
+        "relation": "used in",
+        "target": "perspiration analysis method"
+      },
+      {
+        "source": "light receiving element",
+        "relation": "used in",
+        "target": "perspiration analysis method"
+      },
+      {
+        "source": "CPU",
+        "relation": "executes",
+        "target": "program stored in storage device"
+      },
+      {
+        "source": "storage device",
+        "relation": "stores",
+        "target": "program for perspiration analysis method"
+      },
+      {
+        "source": "interface device",
+        "relation": "connects",
+        "target": "ADC unit"
+      },
+      {
+        "source": "interface device",
+        "relation": "connects",
+        "target": "communication unit"
+      },
+      {
+        "source": "interface device",
+        "relation": "connects",
+        "target": "power supply unit"
+      }
+    ],
+    "inventive_features": [
+      "Wearable sensor with a base member having a through hole as a liquid flow path and a recess connected to an outlet-side end of the through hole",
+      "Water absorbing structure disposed on the outlet-side surface to contact liquid flowing into the recess",
+      "Light emitting element and light receiving element arranged to use light passing through or reflected by perspiration in the recess",
+      "Measurement of perspiration amount from time-series change in received light without using an air pump",
+      "Calculation of perspiration amount based on number of times received light crosses a threshold or reaches a minimum/maximum value",
+      "Capability to calculate concentration of an analysis target component in perspiration based on received light characteristics",
+      "Use of capillary action and droplet formation in the recess to enable sampling of perspiration in liquid state"
+    ],
+    "optional_features": [
+      "Base member may be hydrophilic glass or resin material",
+      "Base member may be a water-repellent material with surface treatment to impart hydrophilicity to the surface and inner surface of the through hole",
+      "Diameter of through hole may be about 1 mm or less",
+      "A second recess may be provided on the inlet-side surface to collect perspiration from a wider skin area",
+      "Water absorbing structure may be cotton, silk, or a porous ceramic substrate",
+      "Water absorbing structure need not cover the entire opening or recess and may contact only a droplet",
+      "Inner surface of the first recess may be water-repellent to form a spherical droplet",
+      "Distance between water repellent portion and water absorbing structure may be set so the droplet can reach the water absorbing structure",
+      "Light emitting element may be a laser diode and light receiving element may be a photodiode",
+      "Light wavelength may be set to an absorption wavelength of a specific perspiration component",
+      "Measurement results may be transmitted wirelessly or by wire, including BLE or Ethernet",
+      "Perspiration amount per unit area may be computed using droplet volume, elapsed period, and skin area covered by the wearable sensor",
+      "Light receiving element may alternatively receive light reflected at an interface between droplet and air rather than transmitted through the droplet",
+      "Threshold may be set between maximum and minimum received-light values in the reflected-light arrangement",
+      "Storage unit may be flash memory or DRAM",
+      "MCU and storage unit may be realized by a computer with CPU, storage device, and interface device"
+    ]
+  },
+  "baseline_claim": "A method comprising: attaching a wearable sensor to a body of a wearer, the wearable sensor including a base member having a through hole serving as a flow path of perspiration and a recess connected with an end portion of the through hole on an outlet side, and a water absorbing structure disposed on a surface of the base member on the outlet side so as to contact perspiration flowing into the recess from an opening of the through hole on the outlet side; radiating, by a light emitting element of the wearable sensor, light toward the perspiration flowing into the recess from the opening of the through hole on the outlet side; receiving, by a light receiving element of the wearable sensor, light from the light emitting element that is transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on light receiving characteristics of the light receiving element.",
+  "structured_claim": "A method comprising: attaching a wearable sensor to a body of a wearer, the wearable sensor including a base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on a surface of the base member on an outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on light receiving characteristics of the light receiving element.",
+  "optimized_claim": "A method comprising: attaching a wearable sensor to a body of a wearer, the wearable sensor including a base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on a surface of the base member on an outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on light receiving characteristics of the light receiving element.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer, the wearable sensor including a base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on a surface of the base member on an outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on light receiving characteristics of the light receiving element.",
+      "scores": {
+        "breadth": 0.93,
+        "novelty": 0.96,
+        "detectability": 0.88,
+        "fidelity": 0.89,
+        "abstraction_risk": 0.12,
+        "complexity": 0.14,
+        "unsupported_features": [],
+        "missing_features": [
+          "No explicit recitation that the wearable sensor is attached such that the outlet-side surface/opposite surface orientation enables perspiration flow into the through hole and first recess as disclosed in the embodiment",
+          "No explicit recitation of the capillary-action-based introduction/sampling of perspiration into the through hole and recess",
+          "No explicit recitation of the time-series/light-threshold logic used to convert received-light changes into perspiration amount",
+          "No explicit recitation of the optional droplet formation/water-repellent portion feature used in the core embodiment",
+          "No explicit recitation that the light receiving characteristics are used to count events or derive droplet volume to compute perspiration amount",
+          "No explicit recitation of the alternative reflected-light arrangement if that is intended to be covered"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the disclosed core wearable sensor architecture and the light-based measurement concept.",
+          "If the goal is stronger preservation of the embodiment, consider adding that perspiration is introduced into the through hole by capillary action and forms a droplet in the first recess, because that is central to the disclosed operation.",
+          "Consider specifying the calculation as based on changes in received light over time, such as when the signal crosses a threshold or reaches a minimum/maximum, to better track the disclosed algorithmic core.",
+          "If broad coverage is desired, keep the current transmitted-or-reflected light alternative; if narrower fidelity is desired, select one arrangement and make the claim consistent with it.",
+          "The claim structure is clean and readable; only minor refinement is needed for antecedent clarity if additional elements are added in dependent form."
+        ]
+      },
+      "utility": 0.9,
+      "accepted": true,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 1,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member of the wearable sensor on an opposite side to an outlet side faces skin of the wearer, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on a surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing the perspiration into the through hole by capillary action when the wearable sensor is attached to the body of the wearer; forming, in the first recess, a droplet of the perspiration introduced into the through hole; radiating light from a light emitting element toward the droplet of the perspiration in the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the droplet or reflected by the droplet; and calculating an amount of perspiration of the wearer based on time-series light receiving characteristics of the light receiving element, the calculating including determining the amount of perspiration based on a number of times the light receiving characteristics cross a threshold or reach at least one of a minimum value or a maximum value.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.9,
+        "detectability": 0.84,
+        "fidelity": 0.93,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [
+          "introducing the perspiration into the through hole by capillary action when the wearable sensor is attached to the body of the wearer",
+          "forming, in the first recess, a droplet of the perspiration introduced into the through hole",
+          "calculating an amount of perspiration based on time-series light receiving characteristics",
+          "determining the amount of perspiration based on a number of times the light receiving characteristics cross a threshold or reach at least one of a minimum value or a maximum value"
+        ],
+        "missing_features": [
+          "explicitly reciting that the first recess connects with the outlet-side end of the through hole using the disclosure's outlet-side terminology more directly",
+          "explicitly stating the water absorbing structure is on the outlet-side surface of the base member and contacts liquid flowing into the first recess from the outlet-side opening",
+          "optional but disclosed reflected-light-only embodiment where the light receiving element is positioned to receive light reflected at an interface between the droplet and air",
+          "optional but disclosed ability to calculate a perspiration rate per unit area",
+          "optional but disclosed component-concentration analysis feature"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the disclosed core sensor-based method and preserves the main inventive concept.",
+          "Consider tightening support for the functional steps by tying the capillary introduction and droplet formation more directly to the disclosed geometry of the through hole, recess, and water absorbing structure.",
+          "If broader coverage is desired, you could add the alternative reflected-light embodiment as a dependent claim or alternative independent claim.",
+          "To improve detectability, define the thresholding logic more concretely, e.g., specify whether the amount is counted when the signal goes below the threshold, above the threshold, or reaches an extremum, depending on the optical arrangement.",
+          "Minor formulation polish: 'connected with' may be replaced by 'connected to' or 'connecting with' for cleaner claim style, and 'time-series light receiving characteristics' could be simplified to 'time-series changes in light received by the light receiving element'."
+        ]
+      },
+      "utility": 0.8483333333333335,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 2,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an outlet side faces away from the body and a surface of the base member on an inlet side faces the body, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing the perspiration into the through hole by capillary action and causing the perspiration to flow into the first recess from the opening of the through hole on the outlet side; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, including determining the amount of perspiration according to a number of times the light receiving characteristics cross a threshold or reach a minimum or maximum value.",
+      "scores": {
+        "breadth": 0.84,
+        "novelty": 0.9,
+        "detectability": 0.82,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.12,
+        "complexity": 0.24,
+        "unsupported_features": [
+          "surface of the base member on an outlet side faces away from the body",
+          "surface of the base member on an inlet side faces the body",
+          "introducing the perspiration into the through hole by capillary action",
+          "the light receiving characteristics cross a threshold or reach a minimum or maximum value"
+        ],
+        "missing_features": [
+          "the wearable sensor explicitly includes the light emitting element and the light receiving element",
+          "the first recess is a recess on the outlet side that connects with the end portion of the through hole",
+          "the light receiving element receives light from the light emitting element through the perspiration or light reflected by the perspiration",
+          "optional reflected-light embodiment with threshold between maximum and minimum values is not clearly tied to the claim structure",
+          "the calculation may rely on a droplet volume multiplied by count of events, if aiming to preserve the disclosed quantification approach"
+        ],
+        "feedback": [
+          "Clarify orientation language by tying the inlet/outlet surfaces directly to the wearable sensor attachment state rather than using 'faces away/toward' alone.",
+          "Add the light emitting element and light receiving element as claim elements if the claim is intended to cover the full wearable sensor embodiment, not only the method step.",
+          "Replace 'introducing the perspiration into the through hole by capillary action' with language closer to the disclosure, e.g., perspiration is introduced into the through hole due to capillary action.",
+          "Consider reciting the droplet formation at the first recess if you want stronger preservation of the core measurement principle.",
+          "If the reflected-light alternative is intended, specify the threshold relationship for that mode; otherwise keep only the transmitted-light embodiment to avoid mixed or ambiguous alternatives.",
+          "The final calculation clause is acceptable, but could be made more definite by specifying that the number of crossings or extrema corresponds to repeated droplet formation/disappearance events."
+        ]
+      },
+      "utility": 0.8466666666666667,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 3,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that, with the wearable sensor attached to the body, a surface of a base member on an outlet side faces the body and perspiration from the body is introduced by capillary action into a through hole serving as a flow path of the perspiration and forms a droplet in a first recess connected with an outlet-side end portion of the through hole, the wearable sensor including the base member having the through hole and the first recess, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact the perspiration flowing into the first recess from an opening of the through hole on the outlet side; radiating light from a light emitting element toward the droplet in the first recess; receiving, by a light receiving element, the light from the light emitting element transmitted through the droplet or reflected by the droplet; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, including determining the amount of perspiration based on a number of times the light receiving characteristics cross a threshold or reach a minimum or maximum value.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.93,
+        "detectability": 0.88,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.18,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicitly reciting that the wearable sensor is part of or used with a perspiration analysis device, if claim scope should track the disclosed system context",
+          "Reciting that the amount of perspiration may be calculated by multiplying droplet volume by the number of threshold crossings or minima/maxima, rather than only stating determination based on those events",
+          "Including the disclosed alternative where the light receiving element receives reflected light at an interface between the droplet and air, if broader fallback support is desired",
+          "Reciting the optional second recess on the inlet side if a fuller embodiment is desired"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the core wearable-sensor concept and the light-based droplet detection sequence.",
+          "Consider clarifying the antecedent basis for 'the droplet' by anchoring it to the droplet formed in the first recess, which you already mostly do.",
+          "'Calculating an amount of perspiration based on time-series changes in light receiving characteristics' is broad but supported; if you want better fidelity, specify the received-light threshold/min/max event counting and the droplet-volume multiplication step.",
+          "The claim omits several optional structural details that are not essential, so breadth is reasonably preserved.",
+          "If detectability is important, you may want to add measurable parameters such as the droplet volume, threshold definition, or the position of the light path relative to the opening of the through hole.",
+          "The formulation is readable and mostly follows the disclosure, but 'including determining the amount of perspiration based on...' is somewhat nested; a cleaner two-step quantification clause would improve structure.",
+          "No clearly unsupported feature appears in the current claim as written."
+        ]
+      },
+      "utility": 0.7983333333333333,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 4,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an outlet side faces away from the body, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing the perspiration into the through hole by capillary action when the wearable sensor is attached to the body; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, the calculating including determining a number of times the light receiving characteristics cross a threshold value or reach a minimum value and multiplying the number of times by a volume of a droplet of the perspiration formed in the first recess.",
+      "scores": {
+        "breadth": 0.84,
+        "novelty": 0.91,
+        "detectability": 0.78,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [
+          "Calculating an amount of perspiration based on time-series changes in light receiving characteristics is broader than the disclosure unless tied to the specific threshold/minimum-or-maximum counting scheme",
+          "The claim covers either transmitted light or reflected light, but the disclosure treats reflected-light reception as an alternative embodiment with different threshold logic that is not fully integrated into the same recited calculation",
+          "The claim recites only a 'light emitting element' and 'light receiving element' without the disclosed optional specificity of a laser diode/photodiode arrangement"
+        ],
+        "missing_features": [
+          "Optional but core-enabling disclosure detail that the inner surface of the first recess is water-repellent to form a spherical droplet",
+          "The disclosed ability to calculate perspiration rate per unit area, not just total amount of perspiration",
+          "The disclosed alternative where the number of times the received light reaches a maximum value in the reflected-light arrangement",
+          "The disclosed condition that the threshold is set below the received-light level when no droplet is present (for transmitted-light embodiment) or between max/min values (for reflected-light embodiment)",
+          "The disclosed option that a second recess may be present on the inlet side to collect perspiration from a wider area"
+        ],
+        "feedback": [
+          "Tighten the calculation clause to the disclosed algorithmic trigger logic for each embodiment: threshold-below-no-droplet for transmitted light, threshold-between-max/min or maximum-value counting for reflected light.",
+          "If you want closer disclosure fidelity, add the water-repellent inner surface of the first recess and the droplet formation on that surface.",
+          "Consider separating transmitted-light and reflected-light embodiments into dependent claims or alternative subclauses, because the threshold logic differs.",
+          "If breadth is less important, recite the specific LD/PD implementation and the droplet-based volume estimation conditions.",
+          "Add antecedent basis clarification for 'the perspiration' by introducing it as perspiration introduced into the through hole via capillary action, which is mostly satisfied already but could be slightly streamlined."
+        ]
+      },
+      "utility": 0.8516666666666667,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 5,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an outlet side of the wearable sensor faces away from skin of the wearer and a surface of the base member on an inlet side faces the skin, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing perspiration into the through hole by capillary action when the wearable sensor is attached to the body of the wearer; causing the perspiration to flow into the first recess and form a droplet therein; radiating light from a light emitting element toward the droplet in the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the droplet or reflected by the droplet; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, including determining a number of times the light receiving characteristics cross a threshold or reach a minimum or maximum value and calculating the amount of perspiration based on the number of times.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.92,
+        "detectability": 0.88,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.14,
+        "complexity": 0.28,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit recitation that the droplet reaches and interacts with the water absorbing structure, which is part of the disclosed sensing cycle and helps define the liquid-state sampling path",
+          "Explicit statement that the amount of perspiration is obtained by multiplying a droplet volume by the counted number of threshold-crossing/minimum/maximum events",
+          "Optional but disclosed: the alternative arrangement where the light receiving element receives light reflected at an interface between the droplet and air rather than transmitted through the droplet",
+          "Optional but disclosed: setting the threshold relative to the no-droplet state or between maximum and minimum values, depending on optical mode"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the core disclosed method and keeps the main wearable-sensor/capillary-action/light-reception sequence.",
+          "Improve antecedent basis and internal consistency: if you use both 'first recess' and 'outlet-side end portion,' ensure the claim logic tracks the disclosed structure cleanly and avoids ambiguity about where the droplet forms relative to the water absorbing structure.",
+          "Consider adding the droplet-volume calculation step if you want closer fidelity to the disclosed quantification method; currently the claim states counting events but not the disclosed conversion from event count to perspiration amount.",
+          "If broader coverage is desired, you could keep either the transmitted-light or reflected-light embodiment rather than both; if narrower and more faithful, specify one mode and its corresponding threshold behavior.",
+          "The claim is reasonably detectable because the optical state changes and threshold crossings are verifiable, but you could improve detectability by tying the threshold to a measurable baseline state."
+        ]
+      },
+      "utility": 0.8366666666666668,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 6,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an outlet side of the wearable sensor faces an opposite side of the body from a skin-contacting side, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing the perspiration into the through hole from the skin-contacting side by capillary action and causing the perspiration to flow into the first recess and form a droplet therein; radiating light from a light emitting element toward the droplet in the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the droplet or reflected by the droplet; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element by counting, based on the time-series changes, a number of times that the light receiving characteristics cross a threshold or reach a minimum or maximum value.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.92,
+        "detectability": 0.83,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [
+          "Potentially unsupported orientation language: 'surface of a base member on an outlet side ... faces an opposite side of the body from a skin-contacting side' may be less explicit than the disclosure\u2019s description of the lower surface facing the skin and upper/outlet side facing away from the skin.",
+          "'counting ... a number of times that the light receiving characteristics cross a threshold or reach a minimum or maximum value' combines both transmissive and reflective embodiments; this is supported, but the claim does not clearly separate the alternative sensing modes the disclosure describes.",
+          "'calculating an amount of perspiration ... based on time-series changes in light receiving characteristics' is supported, but the claim omits the disclosed use of droplet volume V and may be seen as more abstract than the implementation examples."
+        ],
+        "missing_features": [
+          "Explicitly state that the droplet is formed in the first recess due to capillary action and surface tension/water-repellent portion interaction.",
+          "The disclosure includes an optional water-repellent portion on the inner surface of the first recess to promote droplet formation; this is omitted.",
+          "The disclosure states the water absorbing structure may evaporate the droplet while moving in the structure; this is omitted, though likely optional.",
+          "The disclosure includes a specific alternative where the light receiving element receives reflected light at an interface between the droplet and air and the threshold is set between max/min values; the claim merges this with the transmitted-light embodiment rather than reciting it separately.",
+          "The disclosure also supports calculating perspiration rate per unit area and analyzing a component concentration; these are omitted, but they are optional rather than core to the main method claim."
+        ],
+        "feedback": [
+          "Clarify the body-facing orientation in the attachment step using the disclosure\u2019s terminology: lower surface/skin-contacting side faces the wearer\u2019s skin, outlet side faces away.",
+          "If you want tighter fidelity, separate the transmitted-light and reflected-light embodiments into alternative dependent claims or distinct method variants.",
+          "Consider adding the capillary-action-based introduction of perspiration into the through hole and explicit droplet formation in the first recess to better track the disclosed mechanism.",
+          "If desired, add the optional water-repellent portion only in a dependent claim, since it helps define the droplet behavior but is not necessary for the core invention.",
+          "The claim is generally well structured; no major antecedent-basis issues are apparent, but consistency between 'light emitting element/light receiving element' and the sensor structure could be improved by keeping the same term set throughout."
+        ]
+      },
+      "utility": 0.8683333333333333,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 7,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an inlet side faces skin of the wearer and a surface of the base member on an outlet side is opposite to the skin of the wearer, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing the perspiration into the through hole by capillary action and causing the perspiration to flow into the first recess from the opening of the through hole on the outlet side; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, including determining when the light receiving characteristics cross a threshold or reach a minimum or maximum value, and calculating the amount of perspiration based on a number of such occurrences.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.92,
+        "detectability": 0.86,
+        "fidelity": 0.81,
+        "abstraction_risk": 0.18,
+        "complexity": 0.33,
+        "unsupported_features": [
+          "Calculating an amount of perspiration based on time-series changes in light receiving characteristics, including threshold crossing or minimum/maximum occurrence counting, is more detailed than the core claim language but is supported by the disclosure as an embodiment/processing rule.",
+          "Receiving light that is either transmitted through the perspiration or reflected by the perspiration is supported, but the claim combines both alternatives without separately tailoring the downstream calculation steps to each embodiment."
+        ],
+        "missing_features": [
+          "Explicit recitation that the wearable sensor includes a water repellent portion on an inner surface of the first recess, in embodiments where droplet formation is important.",
+          "Explicit mention that the first recess may cause the perspiration to form a droplet due to surface tension, which is central to the sensing mechanism.",
+          "Explicit recitation that the amount of perspiration may be calculated by multiplying droplet volume by the number of threshold/minimum/maximum events.",
+          "Optional but disclosed support for a second recess on the inlet side to collect perspiration over a wider area is omitted; this is acceptable but slightly narrows the disclosed scope.",
+          "Optional support for the reflected-light alternative could more clearly distinguish threshold logic between the transmitted-light and reflected-light embodiments."
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the disclosed method and preserves the core inventive concept of measuring perspiration without an air pump using a wearable sensor and optical detection.",
+          "Consider splitting the transmitted-light and reflected-light embodiments into separate dependent claims or alternative clauses to improve clarity and reduce ambiguity in the calculation step.",
+          "To better match the disclosure, consider adding the droplet-forming/water-repellent-recess feature, especially if you want to capture the main optical change mechanism described in the specification.",
+          "The phrase 'including determining when the light receiving characteristics cross a threshold or reach a minimum or maximum value' is reasonably supported, but could be tightened for antecedent/logic clarity by specifying the transmitted-light embodiment and reflected-light embodiment separately.",
+          "Overall formulation is acceptable, with only minor structural polish needed; the claim is not overly abstract and most limitations are observable or verifiable in practice."
+        ]
+      },
+      "utility": 0.8166666666666668,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 8,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer, the wearable sensor including a base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on a surface of the base member on an outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side, wherein the wearable sensor is attached such that a surface of the base member on an opposite side to the outlet-side surface faces skin of the wearer and perspiration is introduced into the through hole by capillary action and forms a droplet in the first recess; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, including determining the amount of perspiration based on a count of times the light receiving characteristics cross a threshold or reach a minimum or maximum value.",
+      "scores": {
+        "breadth": 0.76,
+        "novelty": 0.9,
+        "detectability": 0.82,
+        "fidelity": 0.58,
+        "abstraction_risk": 0.18,
+        "complexity": 0.34,
+        "unsupported_features": [
+          "a requirement that the wearable sensor is attached such that the outlet-side surface faces skin of the wearer; the disclosure instead says the opposite-side (inlet-side) surface faces the skin",
+          "the phrasing 'time-series changes in light receiving characteristics' is broader than the disclosed discrete threshold-crossing / minimum-maximum counting logic",
+          "the claim recites both transmitted and reflected-light sensing as alternatives, but the disclosure presents reflected-light sensing as an additional optional embodiment rather than the primary embodiment",
+          "the claim does not explicitly recite the water repellent portion in the first recess that helps form a spherical droplet, which is part of the disclosed operation",
+          "the claim omits the disclosed dependency on droplet volume V and period T/skin area S for some embodiments of amount-per-area calculation"
+        ],
+        "missing_features": [
+          "the inlet-side recess (second recess) that can collect perspiration from a wider skin area",
+          "the water repellent portion on the inner surface of the first recess",
+          "the specific use of droplet volume in converting counts to perspiration amount",
+          "the optional reflected-light arrangement details, if intended to be claimed distinctly (maximum/minimum threshold positioning)",
+          "the disclosed concentration-analysis function for an analysis target component"
+        ],
+        "feedback": [
+          "Correct the attachment orientation: the skin-facing surface should be the side opposite the outlet-side surface, not the outlet-side surface itself.",
+          "Tighten the calculation step to the disclosed logic, e.g. count threshold crossings or minima/maxima and multiply by droplet volume V, rather than broadly stating 'time-series changes.'",
+          "If you want to preserve the primary disclosed embodiment, keep transmitted-light sensing as the main path and move reflected-light sensing into a dependent claim or alternative embodiment.",
+          "Add the water repellent portion in the first recess if the claim is meant to track the disclosed droplet-formation mechanism more closely.",
+          "Consider adding the optional second recess and/or component-concentration calculation only in dependent claims to maintain breadth while improving fidelity."
+        ]
+      },
+      "utility": 0.7566666666666667,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 9,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an outlet side faces an opposite surface of the body and perspiration is introduced into a through hole of the base member by capillary action and flows into a first recess connected with an outlet-side end portion of the through hole, the wearable sensor including the base member having the through hole serving as a flow path for perspiration, the first recess, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact the perspiration flowing into the first recess from an opening of the through hole on the outlet side; radiating light from a light emitting element toward the perspiration flowing into the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the perspiration or reflected by the perspiration; and calculating an amount of perspiration of the wearer based on a time-series change in light receiving characteristics of the light receiving element, including detecting when the light receiving characteristics cross a threshold or reach a minimum or maximum value and deriving the amount of perspiration from a number of such detected events.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.9,
+        "detectability": 0.78,
+        "fidelity": 0.74,
+        "abstraction_risk": 0.18,
+        "complexity": 0.36,
+        "unsupported_features": [
+          "Calculating an amount of perspiration from a time-series change in light receiving characteristics via threshold crossings or minimum/maximum events is described, but the claim does not specify the disclosed droplet-volume multiplication used to convert event count into perspiration amount.",
+          "The claim recites both transmitted-light and reflected-light sensing alternatives in one method, whereas the disclosure presents the reflected-light arrangement as an alternative embodiment rather than a combined requirement.",
+          "The claim refers to an 'opposite surface of the body' without tying it to the wearer's skin as disclosed."
+        ],
+        "missing_features": [
+          "The disclosure specifically explains that the wearable sensor is attached so the lower surface of the base member faces the wearer's skin.",
+          "The disclosure uses a water repellent portion on the inner surface of the first recess to form a spherical droplet; this is omitted.",
+          "The disclosure ties the amount of perspiration calculation to multiplying droplet volume V by the number of threshold/minimum events; this explicit conversion mechanism is absent.",
+          "The disclosure provides optional reflected-light handling with threshold between maximum and minimum values, but the claim does not clearly separate the transmitted-light and reflected-light modes.",
+          "The disclosure also mentions calculation of perspiration rate per unit area, which is omitted, though optional."
+        ],
+        "feedback": [
+          "Clarify antecedent basis and structure by introducing 'the wearable sensor' before referring to its components, and by using consistent terminology for the base member surface and wearer skin.",
+          "If aiming to mirror the disclosure more closely, add the water-repellent portion in the first recess and the droplet formation/capillary-action mechanism.",
+          "Consider explicitly reciting the droplet-volume-based computation if the intent is to preserve the disclosed core algorithm, not just the event counting abstraction.",
+          "Separate the transmitted-light embodiment from the reflected-light embodiment, or recite one in a dependent claim to avoid over-combining alternatives.",
+          "Minor wording cleanup: replace 'opposite surface of the body' with 'the wearer's skin' or 'a surface of the body' consistently, and simplify the final clause to reduce length and improve clarity."
+        ]
+      },
+      "utility": 0.7833333333333333,
+      "accepted": false,
+      "accepted_utility": 0.9
+    },
+    {
+      "iteration": 10,
+      "claim": "A method comprising: attaching a wearable sensor to a body of a wearer such that a surface of a base member on an outlet side of the wearable sensor faces away from the wearer's skin, the wearable sensor including the base member having a through hole serving as a flow path for perspiration and a first recess connected with an outlet-side end portion of the through hole, and a water absorbing structure disposed on the surface of the base member on the outlet side to contact perspiration flowing into the first recess from an opening of the through hole on the outlet side; introducing the perspiration into the through hole from a side of the base member facing the wearer's skin by capillary action and causing the perspiration to form a droplet in the first recess; radiating light from a light emitting element toward the droplet in the first recess from the opening of the through hole on the outlet side; receiving, by a light receiving element, the light from the light emitting element transmitted through the droplet or reflected by the droplet; and calculating an amount of perspiration of the wearer based on time-series changes in light receiving characteristics of the light receiving element, including counting an event in which an amount of received light becomes equal to or less than a threshold or reaches a minimum value and multiplying the count by a volume of the droplet.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.96,
+        "detectability": 0.9,
+        "fidelity": 0.72,
+        "abstraction_risk": 0.12,
+        "complexity": 0.28,
+        "unsupported_features": [
+          "surface of a base member on an outlet side faces away from the wearer's skin",
+          "introducing the perspiration into the through hole from a side of the base member facing the wearer's skin by capillary action",
+          "causing the perspiration to form a droplet in the first recess",
+          "counting an event in which an amount of received light becomes equal to or less than a threshold or reaches a minimum value",
+          "multiplying the count by a volume of the droplet"
+        ],
+        "missing_features": [
+          "explicit step of the light emitting element radiating light toward the liquid/droplet in the recess along the outlet-side surface path",
+          "explicit statement that the base member includes a water repellent portion on an inner surface of the first recess to promote droplet formation",
+          "explicit reception of light characteristics by the light receiving element as the basis for calculation, rather than a more general time-series change",
+          "optional reflected-light embodiment details if intended as a fallback alternative"
+        ],
+        "feedback": [
+          "Clarify the orientation language: the disclosure says the lower surface faces the wearer's skin and the upper/outlet-side surface faces away; the claim is directionally close but could be simplified for antecedent clarity.",
+          "Consider reciting the water-repellent portion of the first recess if the droplet-formation mechanism is intended to be essential; otherwise the claim may be broader than the described core.",
+          "The calculation clause is reasonably supported, but 'including counting an event' is somewhat result-oriented; you can tighten it by tying the count to threshold crossings or minima detected from measured light data.",
+          "If broader coverage is desired, keep both transmitted-light and reflected-light detection in alternative form; if narrower/stronger support is desired, pick one embodiment consistently.",
+          "Minor style issue: 'light receiving characteristics' and 'amount of received light' are used together; consider using one term consistently throughout the method steps."
+        ]
+      },
+      "utility": 0.8433333333333333,
+      "accepted": false,
+      "accepted_utility": 0.9
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "patent_id": "research1",
+  "model": "gpt-6.1-terra",
+  "evaluator_model": "gpt-5.4",
+  "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "Roller Ring",
+      "Robot or human hand",
+      "Grasped object",
+      "One-degree-of-freedom active surface",
+      "Timing belt",
+      "Micro DC motor",
+      "Roller spur",
+      "Needle bearings",
+      "Guide tracks",
+      "Conformable Affixing Sleeve Module (CASM)",
+      "Differential motion model",
+      "Active-surface contacts",
+      "Contact forces and friction",
+      "Velocity controller"
+    ],
+    "relationships": [
+      {
+        "source": "Roller Ring",
+        "relation": "is a modular attachment wearable on",
+        "target": "Robot or human hand"
+      },
+      {
+        "source": "CASM",
+        "relation": "affixes the Roller Ring to a finger and is mounted on",
+        "target": "Guide tracks"
+      },
+      {
+        "source": "Roller Ring",
+        "relation": "provides",
+        "target": "One-degree-of-freedom active surface"
+      },
+      {
+        "source": "Timing belt",
+        "relation": "forms",
+        "target": "One-degree-of-freedom active surface"
+      },
+      {
+        "source": "Micro DC motor",
+        "relation": "drives the timing belt through",
+        "target": "Roller spur"
+      },
+      {
+        "source": "Needle bearings",
+        "relation": "guide",
+        "target": "Timing belt"
+      },
+      {
+        "source": "One-degree-of-freedom active surface",
+        "relation": "moves contact against",
+        "target": "Grasped object"
+      },
+      {
+        "source": "Differential motion model",
+        "relation": "relates motions at multiple non-colinear active surfaces to motion of",
+        "target": "Grasped object"
+      },
+      {
+        "source": "Contact forces and friction",
+        "relation": "influence the object motion produced at",
+        "target": "Active-surface contacts"
+      },
+      {
+        "source": "Velocity controller",
+        "relation": "controls the motion of",
+        "target": "Roller Ring"
+      }
+    ],
+    "inventive_features": [
+      "Modular wearable active-surface attachments augment in-hand manipulation of existing robot and human hands without requiring fingers to lift and remake contacts.",
+      "Each Roller Ring provides a single-degree-of-freedom driven surface, with its orientation configurable relative to the mounting sleeve.",
+      "Multiple rings can be arranged so their active-surface motions are non-colinear, enabling differential manipulation of a grasped object.",
+      "The disclosed motion model combines rotational and translational manipulation and extends from spherical objects to objects of non-uniform shape.",
+      "The model describes a complete manipulation skill set using as few as two active-surface contacts through sequences of non-holonomic motions; additional contacts can improve flexibility and reduce detours.",
+      "The attachment sleeve is customizable to different fingers and hands. Stable manipulation in the experiments relied on compliance of the underlying hand."
+    ],
+    "optional_features": [
+      "A conformable sleeve with an inverted-quatrefoil cross-section deforms around the attachment point and resists plastic deformation.",
+      "The prototype uses a timing belt routed over needle bearings to form a convex object-contacting surface and provide sufficient engagement with the driven roller spur.",
+      "The belt has an outer pattern that engages the roller spur and provides grasping friction, and inner grooves that constrain lateral movement on the bearings.",
+      "The prototype uses a 12 V N20 micro DC motor, 3D-printed PLA plates and gears, and a TPU belt and sleeve.",
+      "The proof-of-concept uses a 30-degree angle between the active surface and sleeve to balance manipulation performance and footprint; the angle is parameterized.",
+      "For two rings, orthogonal active-surface arrangements are described as maximizing manipulability.",
+      "Experiments used velocity-control teleoperation with the same controller on a Yale Model O robot hand and a human hand.",
+      "A manipulation graph can be used to sequence rotations and translations into paths between object poses."
+    ]
+  },
+  "baseline_claim": "1. A method of manipulating an object in a hand, the method comprising:\n\naffixing a plurality of roller rings to respective fingers of the hand, each roller ring comprising a sleeve and a motor-driven belt having an active surface, the active surface being angled relative to a longitudinal axis of the respective finger;\n\ngrasping the object with the hand such that the active surfaces contact the object and move in non-collinear directions at respective contacts with the object; and\n\nwhile maintaining the contacts between the active surfaces and the object, independently driving the belts at different velocities to move the active surfaces against the object and thereby translate or rotate the object relative to the hand without lifting the fingers from the object.",
+  "structured_claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations and have non-collinear directions of motion at the respective locations; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object without lifting the fingers to break and remake the contacts.",
+  "optimized_claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations and have non-collinear surface-motion directions at the respective locations, as measured in a common reference frame fixed to the hand; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations and have non-collinear directions of motion at the respective locations; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.94,
+        "detectability": 0.82,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.12,
+        "complexity": 0.15,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify whether non-collinearity refers to surface-motion directions or to the object rotation axes induced by the contacts; these need not be equivalent.",
+          "Clarify that contact is maintained during manipulation, rather than throughout every step of the method.",
+          "Consider dependent claims for the adjustable surface orientation, conformable sleeve, and belt-and-roller construction without limiting the independent claim to the prototype.",
+          "A separate dependent claim could recite sequencing rotations and translations along a non-holonomic path."
+        ]
+      },
+      "utility": 0.8766666666666666,
+      "accepted": true,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 1,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, the active surfaces having non-collinear directions of surface motion at the respective locations; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.84,
+        "novelty": 0.94,
+        "detectability": 0.86,
+        "fidelity": 0.92,
+        "abstraction_risk": 0.15,
+        "complexity": 0.16,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the wearable, single-degree-of-freedom active surfaces and their non-collinear differential operation without requiring prototype-specific components.",
+          "Clarify whether non-collinearity refers to the surface velocity directions at contact or to the resulting object-rotation axes; the disclosure discusses both concepts.",
+          "Consider a separate, broader claim that does not require continuous contact or prohibit finger lifting throughout manipulation, while retaining those limitations in a dependent claim.",
+          "Consider dependent claims directed to the customizable sleeve, angled belt arrangement, and sequential rotational and translational motions."
+        ]
+      },
+      "utility": 0.8749999999999999,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 2,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, wherein the active surfaces have non-collinear spatial directions of linear motion at the respective contact locations; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.93,
+        "detectability": 0.83,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.13,
+        "complexity": 0.19,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly recite a customizable mounting sleeve, although affixing wearable attachments is covered."
+        ],
+        "feedback": [
+          "Clarify whether 'differentially controlling velocities' requires different velocities or permits independently controlled velocities that may be equal.",
+          "Consider a dependent claim specifying a customizable conformable sleeve, rather than limiting the independent claim.",
+          "Consider dependent claims covering angled active surfaces and the timing-belt implementation."
+        ]
+      },
+      "utility": 0.8683333333333335,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, the directions of motion of the active surfaces at the respective locations being non-collinear with one another; and\n\ndifferentially controlling respective velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the rotation, translation, or both, without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.9,
+        "detectability": 0.84,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.15,
+        "complexity": 0.2,
+        "unsupported_features": [],
+        "missing_features": [
+          "Configurable surface orientation relative to the mounting sleeve and customization of the attachment for different fingers are not expressly recited."
+        ],
+        "feedback": [
+          "Clarify whether non-collinearity is required for at least two active surfaces or for every pair when more than two attachments are used.",
+          "Consider whether non-collinearity should be defined by the resulting object rotation axes rather than only by surface motion directions; the motion model distinguishes these concepts.",
+          "Consider dependent claims for an adjustable surface angle, a customizable sleeve, and sequences of rotations and translations.",
+          "Simplify the final limitation by stating that contact is maintained during manipulation without breaking and remaking finger contacts."
+        ]
+      },
+      "utility": 0.8516666666666666,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 4,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, the active surfaces having directions of surface motion that are non-collinear with one another in a common spatial frame; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the movement without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.88,
+        "detectability": 0.85,
+        "fidelity": 0.89,
+        "abstraction_risk": 0.18,
+        "complexity": 0.2,
+        "unsupported_features": [],
+        "missing_features": [
+          "The disclosed ability to configure the active-surface orientation relative to a mounting sleeve is not expressly claimed."
+        ],
+        "feedback": [
+          "Consider a dependent claim specifying a customizable sleeve and an active surface oriented at an angle to the sleeve.",
+          "Clarify how the non-collinear motion directions are determined at the respective object-contact locations.",
+          "Consider whether requiring differentially controlled velocities is necessary, or whether broader independent control would preserve supported alternatives.",
+          "Optionally add dependent claims for the timing-belt drive and for sequencing rotations and translations."
+        ]
+      },
+      "utility": 0.8433333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 5,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing at least two separate wearable roller-ring attachments to respective fingers of the hand, each attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations and directions of motion of the active surfaces at the respective contact locations are non-collinear relative to the hand; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining the contacts between the active surfaces and the object during the movement without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.9,
+        "detectability": 0.74,
+        "fidelity": 0.93,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly recite sequences combining rotation and translation to reach a target pose or use of the disclosed motion model."
+        ],
+        "feedback": [
+          "Consider a dependent claim covering non-holonomic sequences of rotation and translation, without requiring a complete manipulation solution in the independent claim.",
+          "Clarify whether the active-surface motion directions must remain non-collinear throughout manipulation or only when the object is grasped.",
+          "Consider dependent claims for configurable surface orientation and a customizable conformable sleeve.",
+          "Velocity control and maintained contact may require operational observation or instrumentation to verify."
+        ]
+      },
+      "utility": 0.8550000000000001,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 6,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing at least two separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations and have non-collinear surface-motion directions at the respective locations, expressed in a common coordinate frame fixed to the hand; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.85,
+        "novelty": 0.9,
+        "detectability": 0.83,
+        "fidelity": 0.87,
+        "abstraction_risk": 0.15,
+        "complexity": 0.2,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify what 'differentially controlling velocities' requires, such as independently controlling the surface velocities; it is not clear whether different velocities are required at every moment.",
+          "Consider specifying how each active-surface direction is oriented relative to its mounting sleeve in a dependent claim, preserving the broader method claim.",
+          "Non-collinear surface-motion directions do not necessarily establish non-collinear object-rotation axes. If the latter is intended, define the relationship using the contact geometry.",
+          "The claim covers rotation or translation alone; a dependent claim could recite sequencing both motions if protection for the disclosed combined manipulation is desired.",
+          "The hand-fixed coordinate frame is a useful reference, but identifying it as fixed to the palm or another hand portion could improve clarity."
+        ]
+      },
+      "utility": 0.85,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 7,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing at least two separate wearable roller-ring attachments to respective fingers of the hand, each attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, wherein the directions of motion of the active surfaces at the respective contact locations are non-collinear; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining the contacts between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.93,
+        "detectability": 0.85,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.14,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "Configurable orientation of an active surface relative to its mounting sleeve is not expressly recited.",
+          "Customization of the attachment to different fingers or hands is not expressly recited."
+        ],
+        "feedback": [
+          "Clarify whether differentially controlling velocities means independently setting or varying the velocities.",
+          "Consider dependent claims for a customizable sleeve and an adjustable active-surface angle, rather than narrowing the independent claim.",
+          "If complete spatial manipulation is important, consider a dependent claim directed to sequencing rotational and translational motions; the present claim requires only rotation, translation, or both.",
+          "Retain the contact-maintenance limitation if it is important to distinguish the disclosed manipulation approach, recognizing that it may be harder to verify during use."
+        ]
+      },
+      "utility": 0.8750000000000001,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 8,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing at least two separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, the active surfaces having non-collinear directions of motion relative to the hand at the respective locations; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining the contacts between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.9,
+        "detectability": 0.85,
+        "fidelity": 0.95,
+        "abstraction_risk": 0.12,
+        "complexity": 0.16,
+        "unsupported_features": [],
+        "missing_features": [
+          "Configurability of the active-surface orientation relative to the mounting sleeve is not expressly recited.",
+          "Non-holonomic sequencing of rotations and translations is not recited; the claim covers either motion independently."
+        ],
+        "feedback": [
+          "Consider dependent claims directed to an adjustable surface orientation and sequences of non-holonomic motions, preserving the independent claim\u2019s breadth.",
+          "Consider a dependent claim specifying a customizable conformable sleeve for attachment to different fingers.",
+          "Consider whether continuous contact and attachment to respective fingers are necessary limitations for every intended embodiment.",
+          "If greater operational clarity is desired, specify how the surface velocities are varied relative to one another without limiting the claim to a particular controller."
+        ]
+      },
+      "utility": 0.8733333333333332,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 9,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing at least two separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations, directions of motion of the active surfaces at the respective locations being non-collinear with one another; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the moving without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.93,
+        "detectability": 0.87,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify whether non-collinearity is required for every pair of active-surface motions or only for at least two motions.",
+          "Consider dependent claims to a customizable sleeve, an adjustable active-surface orientation, and sequenced rotational and translational motions.",
+          "Consider whether requiring two separate fingers and uninterrupted active-surface contact is necessary for the desired claim scope."
+        ]
+      },
+      "utility": 0.8816666666666668,
+      "accepted": false,
+      "accepted_utility": 0.8766666666666666
+    },
+    {
+      "iteration": 10,
+      "claim": "1. A method of manipulating an object in a hand, comprising:\n\naffixing separate wearable roller-ring attachments to respective fingers of the hand, each roller-ring attachment having a driven active surface movable with one degree of freedom;\n\ngrasping the object with the hand such that the active surfaces contact the object at respective locations and have non-collinear surface-motion directions at the respective locations, as measured in a common reference frame fixed to the hand; and\n\ndifferentially controlling velocities of the active surfaces to move the active surfaces against the object and thereby rotate, translate, or both rotate and translate the object relative to the hand, while maintaining contact between the active surfaces and the object during the manipulation without lifting the fingers to break and remake the contacts.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.94,
+        "detectability": 0.86,
+        "fidelity": 0.92,
+        "abstraction_risk": 0.1,
+        "complexity": 0.16,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify whether the surface-motion directions must remain non-collinear throughout manipulation or only when the object is grasped.",
+          "If claiming complete rotational manipulation, consider specifying non-collinear induced rotation axes; non-collinear surface-motion directions alone do not necessarily establish them.",
+          "Consider dependent claims covering a customizable conformable sleeve, the belt-and-roller mechanism, and sequencing rotation and translation. The motion model and complete skill set need not limit this independent claim."
+        ]
+      },
+      "utility": 0.89,
+      "accepted": true,
+      "accepted_utility": 0.89
+    }
+  ],
+  "final_evaluations": [
+    {
+      "patent_id": "research1",
+      "model": "gpt-6.1-terra",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+      "method": "Baseline",
+      "breadth": 0.8,
+      "novelty": 0.86,
+      "detectability": 0.88,
+      "fidelity": 0.9,
+      "abstraction_risk": 0.22,
+      "complexity": 0.2,
+      "utility": 0.8366666666666666,
+      "unsupported_count": 0,
+      "missing_count": 7,
+      "word_count": 123,
+      "feedback": "[\"Consider broadening 'to respective fingers of the hand' to 'to digits or contact members of a hand' if support for non-finger placements is desired, while keeping disclosure alignment.\", \"If the invention's core point is modular augmentation for existing hands, add a limitation or dependent claim reciting that the roller rings are wearable attachments that augment an existing hand without altering its native grasping capability.\", \"Add a dependent claim reciting that at least two roller rings have active-surface motion axes arranged non-colinearly, optionally orthogonally, to better capture the disclosed manipulation principle.\", \"The claim is supported in reciting independent belt velocities, but a dependent claim should expressly state that object motion is generated by differential active-surface motion.\", \"If desired, add dependent claims covering both robot and human hands, since cross-platform wearability is emphasized in the disclosure.\", \"'Translate or rotate' is supported, but the disclosure emphasizes complete in-hand manipulation including both translation and rotation; a dependent claim could recite sequencing translation and rotation to move between arbitrary poses.\", \"The phrase 'without lifting the fingers from the object' is well supported, but if greater precision is preferred, consider 'without breaking contact between the active surfaces and the object during manipulation'.\", \"A dependent claim to the sleeve being conformable/customizable, such as the CASM structure, would better preserve a prominent disclosed implementation feature.\", \"If claim breadth is a priority, consider whether requiring every roller ring to have the active surface angled relative to the finger axis is necessary, or whether only a subset needs to be angled to achieve the disclosed effect.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Wearable and modular nature as a key purpose of the roller rings beyond merely being affixed to fingers\", \"Applicability to robot hands as well as human hands / any hand\", \"Use of as few as two roller rings to provide a complete non-holonomic in-hand manipulation skill set\", \"Differential-motion concept as the basis for manipulation, not just 'different velocities'\", \"Non-holonomic manipulation character and possible detour-based motion planning\", \"Customizable/conformable affixing sleeve module (CASM) enabling attachment across different finger geometries\", \"Optional importance of orthogonal or non-colinear spatial arrangement of roller-ring motions to maximize manipulability\"]"
+    },
+    {
+      "patent_id": "research1",
+      "model": "gpt-6.1-terra",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+      "method": "Structured",
+      "breadth": 0.82,
+      "novelty": 0.9,
+      "detectability": 0.84,
+      "fidelity": 0.88,
+      "abstraction_risk": 0.28,
+      "complexity": 0.2,
+      "utility": 0.8266666666666667,
+      "unsupported_count": 0,
+      "missing_count": 6,
+      "word_count": 114,
+      "feedback": "[\"The claim is well aligned with the disclosure\\u2019s central concept: wearable roller-ring active surfaces on fingers, with non-collinear contact motions and differential velocity control for in-hand manipulation without lifting fingers.\", \"Breadth is strong because the claim avoids unnecessary structural details such as CASM geometry, belt routing, motor type, materials, and specific angle values.\", \"If stronger disclosure fidelity is desired, add that the roller-ring attachments are modular and affixable to existing robot or human hands without altering the hand\\u2019s native grasping capability.\", \"Consider reciting 'at least two' roller-ring attachments explicitly, since the disclosure emphasizes that two non-collinear active surfaces are sufficient for complete in-hand manipulation skill sets.\", \"To better preserve the inventive formulation, replace or supplement 'non-collinear directions of motion at the respective locations' with wording tied to the disclosure such as active surfaces arranged so their spatial motions are not colinear, optionally by angled mounting relative to finger axes.\", \"The phrase 'rotate, translate, or both rotate and translate' is supported by the disclosure, but remains somewhat result-oriented; detectability could improve by linking motion generation to differential velocity control of multiple contacted active surfaces.\", \"Consider clarifying antecedent/logic slightly: 'while maintaining the contacts between the active surfaces and the object without lifting the fingers to break and remake the contacts' reads more precisely.\", \"If the applicant wants closer capture of the theory, add that the manipulation is achieved through differential, non-holonomic object motion generated by simultaneous actuation of the active surfaces.\", \"If broader enforcement is preferred, keep the claim as is and move structural specifics such as angled surfaces, belts, motors, and conformable sleeves into dependent claims.\", \"Potential dependent claims: angled active surfaces relative to finger axes; orthogonal arrangement of two attachments; timing-belt active surface; conformable affixing sleeve; use on robot hand, human hand, or both; simultaneous rotation and translation through differential control.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Wearable/modular attachment aspect being attachable to robot and human hands or generally any hand is not reflected beyond 'a hand'.\", \"Angled active surfaces arranged so their spatial motions are not collinear/orthogonal-maximizing is only captured functionally, not structurally.\", \"The disclosure\\u2019s core idea that as few as two roller rings can provide a complete non-holonomic manipulation solution is not expressly captured.\", \"Non-holonomic/differential manipulation model is only partially reflected; 'differentially controlling velocities' is present, but not the weighted interaction of multiple contacts.\", \"Optional preservation of original hand capability / no modification to existing hand is omitted.\", \"Compliant-grasp dependency/requirement discussed in the disclosure is omitted, though this may be acceptable for breadth.\"]"
+    },
+    {
+      "patent_id": "research1",
+      "model": "gpt-6.1-terra",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "c1c2c9b87936dfa873b30db7448a7dedb6c29977f05d4720679785d2930db42e",
+      "method": "Agentic",
+      "breadth": 0.84,
+      "novelty": 0.9,
+      "detectability": 0.78,
+      "fidelity": 0.88,
+      "abstraction_risk": 0.24,
+      "complexity": 0.18,
+      "utility": 0.8300000000000001,
+      "unsupported_count": 0,
+      "missing_count": 6,
+      "word_count": 127,
+      "feedback": "[\"The claim is well aligned with the disclosure's core concept: wearable modular roller rings with 1-DoF active surfaces that manipulate an in-hand object by differential surface motion while maintaining contact.\", \"Breadth is strong because the claim captures the central method without importing many prototype-specific details such as timing belts, motors, CASM geometry, 30-degree angle, materials, or specific hand types.\", \"If stronger disclosure fidelity is desired, add that the non-collinear surface-motion directions are produced by differently oriented or angled roller rings mounted on different fingers.\", \"Consider reciting that at least two roller-ring attachments are used, since the disclosure repeatedly emphasizes complete manipulation with as few as two active surfaces; the current plural 'attachments' likely covers this but is less explicit.\", \"To better preserve the disclosed inventive theory, consider adding that the object motion is produced by differential control of the active surfaces in a non-holonomic manner.\", \"The phrase 'rotate, translate, or both rotate and translate' is supported by the disclosure, but it is somewhat result-oriented. If desired, tie it more concretely to relative slip-driven contact motion at the active surfaces.\", \"Detectability is reasonably good: one can observe wearable attachments on fingers, active-surface contact, and object motion. Detectability of 'non-collinear surface-motion directions ... in a common reference frame fixed to the hand' may require kinematic analysis rather than simple observation, so consider simplifying or defining how this is determined.\", \"The final clause 'without lifting the fingers to break and remake the contacts' is strongly supported and helps distinguish from finger-gaiting-style manipulation.\", \"If claim robustness is a goal, consider clarifying antecedent/reference consistency by using 'the object' and 'the hand' consistently and perhaps replacing 'separate wearable roller-ring attachments' with 'a plurality of wearable roller-ring attachments' for cleaner claim style.\", \"If the invention's transferability is important, consider adding a dependent claim directed to the attachments being modular and affixable to robot hands or human hands without altering existing hand functionality.\", \"Consider dependent claims on: angled active surfaces relative to finger axes; orthogonal arrangement of two roller rings; customizable conformable sleeve attachment; and manipulation while maintaining a power grasp or precision grasp.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"modularity/adaptability of the roller-ring attachments for use on different robot or human hands\", \"angled active-surface arrangement as the disclosed way to achieve non-collinear motions in common hand/finger configurations\", \"minimum configuration insight that as few as two roller rings can provide a complete non-holonomic manipulation skill set\", \"non-holonomic/differential manipulation character of the motion model\", \"wearable attachment preserving the original hand capability / no modification to the underlying hand\", \"compliance or stable grasp support from the underlying hand, which the disclosure identifies as important for reliable manipulation\"]"
+    }
+  ]
+}

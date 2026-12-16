@@ -1,0 +1,263 @@
+Claims (
+20
+)
+What is claimed is:
+1. A device for reducing noise in an input image corresponding to a color filter array of an image sensor, the device comprising:
+an average value generator configured to generate local color average values by averaging, color by color, color pixel values for a target pixel and each of neighboring pixels adjacent to the target pixel among color pixels included in the input image;
+a converter configured to generate offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values; and
+a compensator configured to generate a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values,
+wherein the average value generator includes:
+a red average value generator configured to generate a local red average value by averaging red pixel values;
+a green average value generator configured to generate a local green average value by averaging green pixel values; and
+a blue average value generator configured to generate a local blue average value by averaging blue pixel values.
+2. The device of
+claim 1
+, wherein the compensator is configured to generate the compensated color pixel value of the target pixel based on all of the color pixel values corresponding to the same color as the target pixel and the color pixel values corresponding to colors different from the color of the target pixel.
+3. The device of
+claim 1
+, wherein an average value of the offset color pixel values corresponding to each color is equal to a target color average value, wherein the target color average value is the local color average value corresponding to the color of the target pixel.
+4. The device of
+claim 1
+, wherein the converter is configured to:
+generate each of color offset values by subtracting each of the local color average values from a target color average value, wherein the target color average value is the local color average value corresponding to the color of the target pixel; and
+generate each of the offset color pixel values by adding each of the color pixel values of the target pixel and the neighboring pixels to each of the color offset values.
+5. The device of
+claim 1
+, wherein offset color pixel values corresponding to the same color as the target pixel is equal to the color pixel values before converting the color pixel values.
+6. The device of
+claim 1
+, wherein the compensator is configured to:
+generate weight values respectively corresponding to the offset color pixel values;
+generate a weighted average value by applying the weight values to the offset color pixel values with respect to all of the target pixel and the neighboring pixels; and
+provide the weighted average value as the compensated color pixel value of the target pixel.
+7. The device of
+claim 6
+, wherein each of the weight values is obtained by the following expression
+Ï
+i
+(
+k
+)
+=
+e
+-
+â
+"\[LeftBracketingBar]"
+P
+â¡
+(
+i
+)
+-
+P
+â²
+(
+k
+)
+â
+"\[RightBracketingBar]"
+k
+,
+where P (i) indicates the color pixel value of the target pixel, Pâ²(k) indicates each offset color pixel value, h indicates a noise reduction strength, and Ïi(k) indicates each weight value corresponding to each offset color pixel value.
+8. The device of
+claim 1
+, wherein the input image has a Bayer pattern that includes the red pixel values of red pixels, the green pixel values of green pixels and the blue pixel values of blue pixels.
+9. The device of
+claim 1
+, wherein the red average value generator is configured to:
+when the target pixel is a red pixel, generate the offset color pixel values including an offset red pixel value, an offset green pixel value and an offset blue pixel value by the following expression
+Râ²=R
+Gâ²=G
++OFSrg
+Bâ²=B
++OFSrb
+OFSrg=
+Rm
+-
+Gm
+OFSrb=
+Rm
+-
+Bm
+wherein R, G and B indicate the red pixel value, the green pixel value and the blue pixel value respectively, Râ², Gâ² and Bâ² indicate the offset red pixel value, the offset green pixel value and the offset blue pixel value respectively, Rm, Gm and Bm indicate the local red average value, the local green average value and the local blue average value respectively, OFSrg and OFSrb indicate a green offset value and a blue offset value respectively.
+10. The device of
+claim 1
+, wherein the green average value generator is configured to:
+when the target pixel is a green pixel, generating the offset color pixel values including an offset red pixel value, an offset green pixel value and an offset blue pixel value by following expression
+Râ²=R
++OFSgr
+Gâ²=G
+Bâ²=B
++OFSgb
+OFSgr=
+Gm
+-
+Rm
+OFSgb=
+Gm
+-
+Bm
+wherein R, G and B indicate the red pixel value, the green pixel value and the blue pixel value respectively, Râ², Gâ² and Bâ² indicate the offset red pixel value, the offset green pixel value and the offset blue pixel value respectively, Rm, Gm and Bm indicate the local red average value, the local green average value and the local blue average value respectively, OFSgr and OFSgb indicate a red offset value and a blue offset value respectively.
+11. The device of
+claim 1
+, wherein the blue average value generator is configured to:
+when the target pixel is the blue pixel, generating the offset color pixel values including an offset red pixel value, an offset green pixel value and an offset blue pixel value by following expression
+Râ²=R
++OFSbr
+Gâ²=G
++OFSbg
+Bâ²=B
+OFSbr=
+Bm
+-
+Rm
+OFSbg=
+Bm
+-
+Gm
+wherein R, G and B indicate the red pixel value, the green pixel value and the blue pixel value respectively, Râ², Gâ² and Bâ² indicate the offset red pixel value, the offset green pixel value and the offset blue pixel value respectively, Rm, Gm and Bm indicate the local red average value, the local green average value and the local blue average value respectively, OFSbr and OFSbg indicate a red offset value and a green offset value respectively.
+12. The device of
+claim 1
+, further comprising:
+a local window generator configured to:
+set, as a local window among the color pixels included in the input image, the target pixel and the neighboring pixels adjacent to the target pixel, and
+provide the color pixel values for the target pixel and each of the neighboring pixels included in the local window.
+13. A device for reducing noise in an input image corresponding to a color filter array of an image sensor, the device comprising:
+a local window generator configured to
+set, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel, and
+provide color pixel values for the target pixel and each of the neighboring pixels included in the local window;
+an average value generator configured to generate local color average values by averaging, color by color, the color pixel values;
+a converter configured to generate offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values;
+an edge detector configured to generate edge information by detecting edges in the input image; and
+a compensator configured to generate a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values and the edge information.
+14. The device of
+claim 13
+, wherein the converter is configured to generate the compensated color pixel value of the target pixel by following expression
+CP
+â¡
+(
+i
+)
+=
+â
+k
+â¢
+Ï
+i
+(
+k
+)
+Â·
+P
+â²
+(
+k
+)
+Â·
+E
+i
+(
+k
+)
+â
+k
+â¢
+Ï
+i
+(
+k
+)
+Â·
+E
+i
+(
+k
+)
+E
+i
+(
+k
+)
+=
+{
+1
+-
+EG
+,
+if
+â¢
+P
+â¡
+(
+i
+)
+â¢
+and
+â¢
+P
+â²
+(
+k
+)
+â¢
+correspond
+â¢
+to
+â¢
+different
+â¢
+colors
+1
+,
+if
+â¢
+P
+â¢
+(
+i
+)
+â¢
+and
+â¢
+P
+â²
+(
+k
+)
+â¢
+correspond
+â¢
+to
+â¢
+same
+â¢
+colors
+,
+where Î£
+k
+indicates a sum with respect to all of the target pixel and the neighboring pixels in the local window, Pâ²(k) indicates each offset color pixel value, Ïi(k) indicates each weight value corresponding to each offset color pixel value, and EG indicates an edge grade value that is determined during detecting the edges.
+15. The device of
+claim 13
+, wherein, when the local window is divided into sub windows by the edges as boundaries, the average value generator is configured to generate the local color average values by averaging, color by color, the color pixel values included in a target sub window in which the target pixel is included.
+16. The device of
+claim 15
+, wherein the converter is configured to generate the compensated color pixel value of the target pixel by compensating the color pixel value of the target pixel based on the offset color pixel values included in the target sub window.
+17. The device of
+claim 13
+, wherein the compensator is configured to generate the compensated color pixel value of the target pixel based on all of the color pixel values corresponding to the same color as the target pixel and the color pixel values corresponding to colors different from the color of the target pixel.
+18. A device for reducing noise in an input image corresponding to a color filter array of an image sensor, the device comprising:
+a local window generator configured to
+set, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel, and
+provide color pixel values for the target pixel and each of the neighboring pixels included in the local window; and
+an average value generator configured to generate local color average values by averaging, color by color, the color pixel values.
+19. The device of
+claim 18
+, further comprising:
+a converter configured to generate offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values; and
+a compensator configured to generate a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.
+20. The device of
+claim 18
+, wherein the average value generator includes:
+a red average value generator configured to generate a local red average value by averaging red pixel values in the local window;
+a green average value generator configured to generate a local green average value by averaging green pixel values in the local window; and
+a blue average value generator configured to generate a local blue average value by averaging blue pixel values in the local window.

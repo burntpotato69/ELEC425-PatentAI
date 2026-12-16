@@ -1,0 +1,4 @@
+model,accepted_revisions,attempted_revisions,acceptance_rate
+gpt-6-luna,0,10,0.0
+gpt-5.4-mini,0,10,0.0
+gpt-6.1-terra,1,10,0.1

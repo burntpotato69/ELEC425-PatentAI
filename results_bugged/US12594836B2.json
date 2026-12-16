@@ -1,0 +1,281 @@
+{
+  "patent_id": "US12594836B2",
+  "model": "gpt-5.4-mini",
+  "knowledge_graph": {
+    "entities": [
+      "vehicle",
+      "brake system",
+      "electric machine",
+      "electric motor",
+      "drive unit",
+      "internal combustion engine",
+      "control unit",
+      "sensor unit",
+      "brake pedal",
+      "accelerator pedal",
+      "regenerative braking",
+      "overrun braking",
+      "overrun mode",
+      "regeneration torque",
+      "overrun regeneration torque",
+      "setpoint overrun regeneration torque",
+      "setpoint total regeneration torque",
+      "actual drive torque",
+      "actual overrun regeneration torque",
+      "activation offset",
+      "friction brake",
+      "energy storage device",
+      "battery",
+      "capacitor",
+      "electric vehicle",
+      "hybrid vehicle",
+      "motor vehicle",
+      "two-track motor vehicle",
+      "single-track vehicle",
+      "autonomous driving mode",
+      "automatic headway control",
+      "ACC",
+      "cruise control",
+      "DSC"
+    ],
+    "relationships": [
+      {
+        "source": "electric machine",
+        "relation": "used for",
+        "target": "regenerative braking"
+      },
+      {
+        "source": "electric machine",
+        "relation": "configured as",
+        "target": "electric motor"
+      },
+      {
+        "source": "electric motor",
+        "relation": "drives",
+        "target": "vehicle"
+      },
+      {
+        "source": "drive unit",
+        "relation": "used for",
+        "target": "overrun braking"
+      },
+      {
+        "source": "drive unit",
+        "relation": "can be formed by",
+        "target": "electric machine"
+      },
+      {
+        "source": "drive unit",
+        "relation": "can be formed by",
+        "target": "internal combustion engine"
+      },
+      {
+        "source": "control unit",
+        "relation": "detects",
+        "target": "initiation of deceleration"
+      },
+      {
+        "source": "sensor unit",
+        "relation": "detects",
+        "target": "driving situation suitable for regeneration"
+      },
+      {
+        "source": "control unit",
+        "relation": "initiates",
+        "target": "regenerative braking"
+      },
+      {
+        "source": "control unit",
+        "relation": "sets",
+        "target": "regeneration torque"
+      },
+      {
+        "source": "regeneration torque",
+        "relation": "acts on",
+        "target": "electric machine"
+      },
+      {
+        "source": "overrun mode",
+        "relation": "includes",
+        "target": "overrun braking"
+      },
+      {
+        "source": "overrun mode",
+        "relation": "starts when",
+        "target": "accelerator pedal release or reduction"
+      },
+      {
+        "source": "overrun braking",
+        "relation": "uses",
+        "target": "overrun regeneration torque"
+      },
+      {
+        "source": "overrun regeneration torque",
+        "relation": "reaches",
+        "target": "setpoint overrun regeneration torque"
+      },
+      {
+        "source": "setpoint total regeneration torque",
+        "relation": "is achieved by superimposing",
+        "target": "overrun regeneration torque and regeneration torque"
+      },
+      {
+        "source": "regenerative braking",
+        "relation": "is activated only after",
+        "target": "activation offset below a specified limit value"
+      },
+      {
+        "source": "activation offset",
+        "relation": "is difference between",
+        "target": "actual drive torque and setpoint overrun regeneration torque"
+      },
+      {
+        "source": "regenerative braking",
+        "relation": "is activated only after",
+        "target": "specified actual drive torque or actual overrun regeneration torque threshold"
+      },
+      {
+        "source": "brake system",
+        "relation": "balances between",
+        "target": "friction brake and braking regeneration"
+      },
+      {
+        "source": "brake system",
+        "relation": "comprises",
+        "target": "electric machine"
+      },
+      {
+        "source": "brake system",
+        "relation": "comprises",
+        "target": "drive unit"
+      },
+      {
+        "source": "brake system",
+        "relation": "comprises",
+        "target": "control unit"
+      },
+      {
+        "source": "brake system",
+        "relation": "comprises",
+        "target": "sensor unit"
+      },
+      {
+        "source": "electric vehicle",
+        "relation": "comprises",
+        "target": "brake system"
+      },
+      {
+        "source": "hybrid vehicle",
+        "relation": "comprises",
+        "target": "brake system"
+      },
+      {
+        "source": "electric vehicle",
+        "relation": "uses",
+        "target": "electromotive drive"
+      },
+      {
+        "source": "hybrid vehicle",
+        "relation": "has",
+        "target": "electric machine"
+      },
+      {
+        "source": "hybrid vehicle",
+        "relation": "has",
+        "target": "further drive unit"
+      },
+      {
+        "source": "regenerative braking",
+        "relation": "depends on",
+        "target": "brake pedal travel"
+      }
+    ],
+    "inventive_features": [
+      "Regenerative braking is activated only after the difference between actual drive torque or actual overrun regeneration torque and setpoint overrun regeneration torque falls below a specified limit value",
+      "Alternative activation criterion: regenerative braking is activated only when actual drive torque falls below a specified minimum relative to setpoint overrun regeneration torque",
+      "The delay between onset of overrun braking and regenerative braking is used to reduce unsteady braking behavior",
+      "Setpoint total regeneration torque is achieved by superimposing overrun braking and regenerative braking",
+      "Method improves predictability and comfort of vehicle deceleration"
+    ],
+    "optional_features": [
+      "Vehicle may be a motor vehicle, two-track motor vehicle, or single-track vehicle such as a motorcycle",
+      "Electric machine is preferably an electric motor driving at least one axle or wheel",
+      "Drive unit may alternatively or additionally be an internal combustion engine",
+      "Deceleration initiation may be detected by brake pedal actuation or by automatic braking in autonomous driving or ACC mode",
+      "Suitable regeneration situations include load change, active braking, interruption of ACC or cruise control, two-footed driving, and ending engine coasting",
+      "Minimum actual drive torque threshold may be 0-100% of setpoint overrun regeneration torque, preferably 60-80%",
+      "Brake system may be pedal-decoupled by-wire integrated brake system",
+      "Electric machine may operate in overrun mode and regeneration mode simultaneously or in parallel",
+      "Regenerative braking can be dependent on brake pedal travel",
+      "Energy storage device may be battery or capacitor"
+    ]
+  },
+  "baseline_claim": "1. A method for operating a brake system of a vehicle comprising at least one electric machine configured for regenerative braking and a drive unit configured for overrun braking in an overrun mode, the method comprising: detecting initiation of deceleration of the vehicle; detecting a driving situation suitable for regenerative braking; initiating the overrun mode of the drive unit such that the drive unit approaches a setpoint overrun regeneration torque; and initiating the regenerative braking by setting a regeneration torque at the electric machine only after at least one of (i) an absolute difference between an actual drive torque of the drive unit and the setpoint overrun regeneration torque has fallen below a predetermined threshold value or (ii) the actual drive torque has fallen below a predetermined minimum actual drive torque relative to the setpoint overrun regeneration torque.",
+  "structured_claim": "1. A method for operating a brake system of a vehicle, the vehicle comprising at least one electric machine configured to perform regenerative braking and at least one drive unit configured to perform overrun braking in an overrun mode, the method comprising: detecting initiation of deceleration of the vehicle; detecting a driving situation suitable for regeneration; initiating the overrun mode of the drive unit to thereby establish an actual drive torque or an actual overrun regeneration torque; and thereafter initiating the regenerative braking by setting a regeneration torque at the electric machine only when a difference between the actual drive torque or the actual overrun regeneration torque and a setpoint overrun regeneration torque has fallen below a specified limit value, thereby causing a setpoint total regeneration torque to be achieved by superimposing the overrun braking and the regenerative braking.",
+  "optimized_claim": "1. A method for operating a brake system of a vehicle, the vehicle comprising at least one electric machine configured to perform regenerative braking and at least one drive unit configured to perform overrun braking in an overrun mode, the method comprising: detecting initiation of deceleration of the vehicle; detecting a driving situation suitable for regeneration; initiating the overrun mode of the drive unit to thereby establish an actual drive torque or an actual overrun regeneration torque; and thereafter initiating the regenerative braking by setting a regeneration torque at the electric machine only when a difference between the actual drive torque or the actual overrun regeneration torque and a setpoint overrun regeneration torque has fallen below a specified limit value, thereby causing a setpoint total regeneration torque to be achieved by superimposing the overrun braking and the regenerative braking.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method for operating a brake system of a vehicle, the vehicle comprising at least one electric machine configured to perform regenerative braking and at least one drive unit configured to perform overrun braking in an overrun mode, the method comprising: detecting initiation of deceleration of the vehicle; detecting a driving situation suitable for regeneration; initiating the overrun mode of the drive unit to thereby establish an actual drive torque or an actual overrun regeneration torque; and thereafter initiating the regenerative braking by setting a regeneration torque at the electric machine only when a difference between the actual drive torque or the actual overrun regeneration torque and a setpoint overrun regeneration torque has fallen below a specified limit value, thereby causing a setpoint total regeneration torque to be achieved by superimposing the overrun braking and the regenerative braking.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.92,
+        "detectability": 0.84,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.18,
+        "complexity": 0.24,
+        "unsupported_features": [],
+        "missing_features": [
+          "Alternative activation criterion based on a minimum actual drive torque relative to the setpoint overrun regeneration torque (e.g., 0-100%, preferably 60-80%)",
+          "Explicit disclosure that the drive unit may itself be the electric machine or may alternatively be an internal combustion engine",
+          "More explicit linkage that the regenerative braking is delayed to avoid unsteady braking behavior / two-phase braking",
+          "Optional disclosure that the brake system is an integrated or pedal-decoupled by-wire brake system"
+        ],
+        "feedback": [
+          "Claim is generally well aligned with the core disclosed method and preserves the central delayed-activation concept.",
+          "Consider adding the alternative relative-threshold embodiment to broaden coverage of the disclosed invention without departing from the disclosure.",
+          "If desired, specify that the drive unit can be the electric machine itself or an internal combustion engine to better match the disclosed variants.",
+          "The phrase 'thereafter initiating' is acceptable, but 'subsequently initiating' may read more smoothly and track the disclosure.",
+          "No major antecedent-basis or structural issues; the claim is readable and sufficiently concrete.",
+          "If detectability is important, consider clarifying how the 'specified limit value' is determined or measured in the control system."
+        ]
+      },
+      "utility": 0.8333333333333334,
+      "accepted": true
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A method for operating a brake system of a vehicle, the vehicle comprising at least one electric machine configured to perform regenerative braking and at least one drive unit configured to perform overrun braking in an overrun mode, the method comprising: detecting initiation of deceleration of the vehicle; detecting a driving situation suitable for regeneration; initiating the overrun mode of the drive unit to thereby establish an actual drive torque or an actual overrun regeneration torque; and subsequently initiating the regenerative braking by setting a regeneration torque at the electric machine only when a difference between the actual drive torque or the actual overrun regeneration torque and a setpoint overrun regeneration torque has fallen below a specified limit value, thereby delaying the regenerative braking to reduce unsteady braking behavior and causing a setpoint total regeneration torque to be achieved by superimposing the overrun braking and the regenerative braking, wherein the regenerative braking is alternatively initiated only when the actual drive torque has fallen to a minimum actual drive torque that is 0-100% of the setpoint overrun regeneration torque.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.93,
+        "detectability": 0.78,
+        "fidelity": 0.72,
+        "abstraction_risk": 0.28,
+        "complexity": 0.34,
+        "unsupported_features": [
+          "'driving situation suitable for regeneration' as a claimed condition is described broadly and examples are not clearly tied to the method steps",
+          "'causing a setpoint total regeneration torque to be achieved by superimposing the overrun braking and the regenerative braking' is described in the disclosure but not as a separately verifiable structural step",
+          "'minimum actual drive torque that is 0-100% of the setpoint overrun regeneration torque' is broad and partly functional without a concrete implementation rule",
+          "The clause 'to thereby establish an actual drive torque or an actual overrun regeneration torque' is wording from the claim but the disclosure frames this as an already-existing actual torque during the overrun mode, not as a separate result of initiation"
+        ],
+        "missing_features": [
+          "Explicit statement that the drive unit may be an electric motor, an internal combustion engine, or both",
+          "Explicit recitation that the brake system may be an integrated/pedal-decoupled by-wire brake system",
+          "Explicit linkage to a control unit and/or sensor unit detecting deceleration and the suitable regeneration situation",
+          "Optional examples of suitable regeneration situations such as load change, ACC interruption, two-footed driving, or ending engine coasting",
+          "The disclosure's emphasis that the regenerative braking is delayed until the actual drive torque or actual overrun regeneration torque is at/near the setpoint overrun regeneration torque via an activation offset concept"
+        ],
+        "feedback": [
+          "Clarify antecedent basis for 'the actual drive torque' and 'the actual overrun regeneration torque' by stating they are measured or determined during the overrun mode.",
+          "Consider replacing the long final clause with two clearer alternative subclauses: one for the absolute difference threshold and one for the relative minimum-torque threshold.",
+          "If broadest support is desired, remove or separate the purpose/result language ('thereby delaying...', 'causing...') from the core operational steps.",
+          "The alternative criterion is supported, but the current phrasing '0-100%' is very broad; consider narrowing to the disclosed preferred range (e.g., 60-80%) or marking it as optional.",
+          "For better claim structure, recast the method as sequential steps with clearer timing language: detect deceleration, detect suitable regeneration condition, start overrun mode, then activate regeneration upon threshold satisfaction."
+        ]
+      },
+      "utility": 0.7716666666666666,
+      "accepted": false
+    }
+  ]
+}

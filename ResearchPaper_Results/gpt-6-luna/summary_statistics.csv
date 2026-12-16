@@ -1,0 +1,6 @@
+,breadth,breadth,breadth,breadth,novelty,novelty,novelty,novelty,detectability,detectability,detectability,detectability,fidelity,fidelity,fidelity,fidelity,abstraction_risk,abstraction_risk,abstraction_risk,abstraction_risk,complexity,complexity,complexity,complexity,utility,utility,utility,utility,unsupported_count,unsupported_count,unsupported_count,unsupported_count,missing_count,missing_count,missing_count,missing_count,word_count,word_count,word_count,word_count
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+method,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Baseline,0.82,,0.82,0.82,0.9,,0.9,0.9,0.84,,0.84,0.84,0.88,,0.88,0.88,0.32,,0.32,0.32,0.22,,0.22,0.22,0.8166666666666668,,0.8166666666666668,0.8166666666666668,0.0,,0,0,6.0,,6,6,123.0,,123,123
+Structured,0.78,,0.78,0.78,0.84,,0.84,0.84,0.66,,0.66,0.66,0.74,,0.74,0.74,0.44,,0.44,0.44,0.34,,0.34,0.34,0.7066666666666667,,0.7066666666666667,0.7066666666666667,0.0,,0,0,6.0,,6,6,128.0,,128,128
+Agentic,0.78,,0.78,0.78,0.84,,0.84,0.84,0.66,,0.66,0.66,0.74,,0.74,0.74,0.44,,0.44,0.44,0.34,,0.34,0.34,0.7066666666666667,,0.7066666666666667,0.7066666666666667,0.0,,0,0,6.0,,6,6,128.0,,128,128

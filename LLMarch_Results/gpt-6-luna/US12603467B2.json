@@ -1,0 +1,552 @@
+{
+  "patent_id": "US12603467B2",
+  "model": "gpt-6-luna",
+  "evaluator_model": "gpt-5.4",
+  "disclosure_sha256": "6bfc6fbff572d25dd4c4b8ec4cf714282b70e5d87587ea720dbd884bcce244a1",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "Soldering device",
+      "Soldering hand tool",
+      "Soldering iron",
+      "Soldering tip",
+      "Heating head",
+      "Substrate",
+      "Electronic component",
+      "Soldering point",
+      "Solder material",
+      "Energy dissipation",
+      "Device position",
+      "Device acceleration",
+      "Soldering state",
+      "Handling state",
+      "Idle state",
+      "Time series",
+      "Monitoring device",
+      "State sensor",
+      "Position sensor",
+      "Acceleration sensor",
+      "State signal",
+      "Position signal",
+      "Acceleration signal",
+      "Introduced energy",
+      "Soldering-point state",
+      "Substrate state",
+      "Component state",
+      "User interface",
+      "LED display",
+      "Control and regulation device",
+      "Processor and memory unit",
+      "Database",
+      "User soldering profile",
+      "Movement profile",
+      "Statistical classification algorithm",
+      "Soldering system",
+      "Soldering station",
+      "Base housing",
+      "Line"
+    ],
+    "relationships": [
+      {
+        "source": "Soldering device",
+        "relation": "heats",
+        "target": "Soldering point"
+      },
+      {
+        "source": "Soldering point",
+        "relation": "connects",
+        "target": "Substrate and electronic component"
+      },
+      {
+        "source": "Soldering device",
+        "relation": "has measurable",
+        "target": "Energy dissipation"
+      },
+      {
+        "source": "Soldering device",
+        "relation": "has measurable",
+        "target": "Device position and/or device acceleration"
+      },
+      {
+        "source": "Energy dissipation",
+        "relation": "is represented over time by",
+        "target": "Time series"
+      },
+      {
+        "source": "Device position and/or device acceleration",
+        "relation": "is represented over time by",
+        "target": "Time series"
+      },
+      {
+        "source": "Monitoring device",
+        "relation": "determines soldering and handling states from",
+        "target": "Time series of energy dissipation and device position and/or device acceleration"
+      },
+      {
+        "source": "Soldering state",
+        "relation": "is associated with",
+        "target": "Relatively high energy dissipation and/or defined position and/or low acceleration"
+      },
+      {
+        "source": "Handling state",
+        "relation": "is associated with",
+        "target": "Relatively low energy dissipation and/or variable position and/or high acceleration"
+      },
+      {
+        "source": "Handling state",
+        "relation": "involves movement of the soldering device",
+        "target": "Toward and/or away from the soldering point"
+      },
+      {
+        "source": "Soldering device",
+        "relation": "may also have",
+        "target": "Idle state"
+      },
+      {
+        "source": "Monitoring device",
+        "relation": "determines",
+        "target": "Introduced energy"
+      },
+      {
+        "source": "Introduced energy",
+        "relation": "is determined using",
+        "target": "Energy-dissipation time series and soldering-state time series"
+      },
+      {
+        "source": "Monitoring device",
+        "relation": "infers from introduced energy and/or its time series",
+        "target": "Soldering-point state, substrate state, and/or component state"
+      },
+      {
+        "source": "State sensor",
+        "relation": "generates",
+        "target": "State signal representing energy dissipation"
+      },
+      {
+        "source": "Position sensor",
+        "relation": "generates",
+        "target": "Position signal"
+      },
+      {
+        "source": "Acceleration sensor",
+        "relation": "generates",
+        "target": "Acceleration signal"
+      },
+      {
+        "source": "Monitoring device",
+        "relation": "receives, stores, and/or processes",
+        "target": "State signal, position signal, and/or acceleration signal"
+      },
+      {
+        "source": "User interface",
+        "relation": "displays",
+        "target": "Soldering states and/or inferred state of the soldering point, substrate, or component"
+      },
+      {
+        "source": "Control and regulation device",
+        "relation": "controls and/or regulates",
+        "target": "Energy dissipation of the soldering device"
+      },
+      {
+        "source": "Control and regulation device",
+        "relation": "bases control and/or regulation on",
+        "target": "Energy dissipation, device position, device acceleration, and/or their time series"
+      },
+      {
+        "source": "Database",
+        "relation": "stores",
+        "target": "Detected soldering-process time series and/or user soldering profiles"
+      },
+      {
+        "source": "User soldering profile",
+        "relation": "may be formed from",
+        "target": "Multiple soldering processes and movement profiles"
+      },
+      {
+        "source": "Statistical classification algorithm",
+        "relation": "evaluates",
+        "target": "Soldering state, handling state, and/or soldering-point state"
+      },
+      {
+        "source": "Soldering system",
+        "relation": "comprises",
+        "target": "Soldering device and monitoring device"
+      },
+      {
+        "source": "Soldering station",
+        "relation": "may contain",
+        "target": "Monitoring device, state sensor, user interface, and/or control and regulation device"
+      },
+      {
+        "source": "Base housing",
+        "relation": "may house",
+        "target": "Monitoring device and/or state sensor"
+      },
+      {
+        "source": "Line",
+        "relation": "connects",
+        "target": "Soldering device and base housing"
+      }
+    ],
+    "inventive_features": [
+      "Determine the state of a soldering point, substrate, and/or electronic component from a time series of soldering-device energy dissipation together with a time series of device position and/or device acceleration.",
+      "Use the combined measurements to distinguish a soldering state from a handling state, with the soldering state generally associated with greater energy dissipation and steadier position and/or lower acceleration.",
+      "Use the inferred soldering-state time series together with the energy-dissipation time series to determine energy introduced into the soldering point, substrate, and/or component.",
+      "Infer soldering-point, substrate, and/or component condition, including possible defects from excessive or repeatedly approached energy-absorption limits, during the soldering process.",
+      "Monitor soldering in real time without requiring a camera system, using process history rather than only post-process inspection."
+    ],
+    "optional_features": [
+      "Determine energy dissipation using device voltage, current, power, output level, and/or temperature of the soldering point, substrate, or component.",
+      "Include an idle state, for example when the soldering device is placed on a support or in a soldering station.",
+      "Use state, position, and/or acceleration sensors located in the soldering device or in a higher-level soldering system.",
+      "Use a gyro sensor, geomagnetic sensor, multi-axis acceleration sensor, or a sensor that also measures position and/or speed.",
+      "Display process parameters and inferred condition using a display or colored LEDs, optionally with an acoustic signal.",
+      "Reduce or otherwise regulate soldering-device heating power in response to measured conditions or inferred state.",
+      "Store soldering-process time series for documentation and associate processes with user soldering profiles or movement profiles.",
+      "Evaluate time series using statistical classification, including linear or nonlinear classifiers and optionally training, reinforcement methods, or artificial intelligence.",
+      "Detect and display a soldering-device angle relative to the soldering point and provide angle-correction feedback to the user.",
+      "Identify the soldering tip and use its geometry, including a beveled end face or notch, in connection with angle guidance.",
+      "Implement the monitoring device in or on the soldering device or as part of a soldering system, such as a soldering station; the soldering device may also be used in an automated soldering system."
+    ]
+  },
+  "baseline_claim": "1. A method of monitoring a soldering operation performed with a soldering device to heat a soldering point on a substrate or an electronic component arranged on the substrate, the method comprising: obtaining, during operation of the soldering device, a time series of values representing energy dissipation of the soldering device and a time series of values representing at least one of a position or an acceleration of the soldering device; determining, based on the time series of values representing energy dissipation and the time series of values representing the at least one of the position or the acceleration, whether the soldering device is in a soldering state in which the soldering device heats the soldering point or a handling state in which the soldering device is moved toward or away from the soldering point; and determining a state of at least one of the soldering point, the substrate, or the electronic component based on the time series of values representing energy dissipation and the time series of values representing the at least one of the position or the acceleration.",
+  "structured_claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on at least one of a substrate or an electronic component, the method comprising: obtaining a time series of energy dissipation of the soldering device and a time series of at least one of a position or an acceleration of the soldering device; determining, based on the time series of energy dissipation and the time series of the at least one of the position or the acceleration, when the soldering device is in a soldering state in which the soldering device heats the soldering point and when the soldering device is in a handling state in which the soldering device is moved toward or away from the soldering point; determining an amount of energy introduced into at least one of the soldering point, the substrate, or the electronic component based on the time series of energy dissipation and the determined soldering state; and determining a condition of at least one of the soldering point, the substrate, or the electronic component based on the amount of energy introduced.",
+  "optimized_claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, the energy dissipation representing heating power transferred from the soldering device to its surroundings or to the soldering point, the substrate, or the electronic component;\n\nobtaining a time series of position, acceleration, or both, of the soldering device, the time series being temporally aligned with the time series of energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of position, acceleration, or both, to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point;\n\nestimating an amount of energy introduced into the soldering point, the substrate, the electronic component, or one or more thereof, by accumulating energy dissipation over the identified time intervals in the soldering state; and\n\ndetermining, during the soldering process, a condition of the soldering point, the substrate, the electronic component, or one or more thereof, based on the estimated amount of energy introduced.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on at least one of a substrate or an electronic component, the method comprising: obtaining a time series of energy dissipation of the soldering device and a time series of at least one of a position or an acceleration of the soldering device; determining, based on the time series of energy dissipation and the time series of the at least one of the position or the acceleration, when the soldering device is in a soldering state in which the soldering device heats the soldering point and when the soldering device is in a handling state in which the soldering device is moved toward or away from the soldering point; determining an amount of energy introduced into at least one of the soldering point, the substrate, or the electronic component based on the time series of energy dissipation and the determined soldering state; and determining a condition of at least one of the soldering point, the substrate, or the electronic component based on the amount of energy introduced.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.94,
+        "detectability": 0.82,
+        "fidelity": 0.86,
+        "abstraction_risk": 0.25,
+        "complexity": 0.22,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the central disclosed combination: energy-dissipation and position and/or acceleration time series are used to identify soldering and handling states, estimate introduced energy, and determine a condition.",
+          "For clearer wording, replace \u201cat least one of a position or an acceleration\u201d with \u201cposition, acceleration, or both.\u201d",
+          "Consider clarifying how energy dissipation is obtained or represented\u2014for example, by reference to device power, current, voltage, output level, or temperature\u2014in a dependent claim.",
+          "A dependent claim could add a specific condition assessment, such as identifying a defect when an energy-absorption limit is exceeded or approached repeatedly, or providing a real-time indication. These are disclosed refinements, not necessary elements of the present core claim."
+        ]
+      },
+      "utility": 0.8283333333333333,
+      "accepted": true,
+      "accepted_utility": 0.8283333333333333
+    },
+    {
+      "iteration": 1,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, the energy dissipation representing heating power transferred from the soldering device to its surroundings or to the soldering point, the substrate, or the electronic component;\n\nobtaining a time series of position, acceleration, or both, of the soldering device;\n\nusing the time series of energy dissipation and the time series of position, acceleration, or both, to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point;\n\ndetermining an amount of energy introduced into the soldering point, the substrate, the electronic component, or one or more thereof, based on the time series of energy dissipation during the identified time intervals in the soldering state; and\n\ndetermining a condition of the soldering point, the substrate, the electronic component, or one or more thereof, based on the amount of energy introduced.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.94,
+        "detectability": 0.83,
+        "fidelity": 0.89,
+        "abstraction_risk": 0.28,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "Clarify that the energy-dissipation and position and/or acceleration time series are temporally aligned or otherwise jointly evaluated when identifying the soldering and handling intervals.",
+          "Consider specifying that the condition determination is performed during the soldering process if real-time monitoring is intended to be an express limitation.",
+          "If greater technical precision is desired, explain how energy dissipation during soldering intervals is used to estimate energy introduced, since dissipation may also include energy transferred to the surroundings."
+        ]
+      },
+      "utility": 0.8433333333333334,
+      "accepted": true,
+      "accepted_utility": 0.8433333333333334
+    },
+    {
+      "iteration": 2,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device and a time series of position, acceleration, or both, of the soldering device, the time series being temporally aligned;\n\njointly evaluating corresponding values of the time series to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point;\n\nestimating an amount of energy introduced into the soldering point, the substrate, the electronic component, or one or more thereof, by accumulating energy dissipation represented by the time series during the identified time intervals in the soldering state; and\n\ndetermining, during the soldering process, a condition of the soldering point, the substrate, the electronic component, or one or more thereof, based on the estimated amount of energy.",
+      "scores": {
+        "breadth": 0.9,
+        "novelty": 0.94,
+        "detectability": 0.87,
+        "fidelity": 0.92,
+        "abstraction_risk": 0.3,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not specify the disclosed indicators for distinguishing states: relatively high energy dissipation and steadier position and/or lower acceleration in the soldering state, compared with relatively lower energy dissipation and more variable position and/or higher acceleration in the handling state."
+        ],
+        "feedback": [
+          "The claim captures the central combination of energy-dissipation and position/acceleration time series, state identification, energy estimation during soldering intervals, and condition assessment.",
+          "Consider adding the disclosed relative state indicators, at least as alternatives, to make the state-identification step more concrete without requiring a particular sensor or classifier.",
+          "Consider clarifying that the energy-dissipation time series represents energy transferred from the soldering device and that the condition assessment may identify a defect or an approaching or exceeded energy-absorption limit.",
+          "The phrase \u201cone or more thereof\u201d is understandable but can be streamlined to \u201cany one or more of\u201d the listed targets."
+        ]
+      },
+      "utility": 0.8683333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8433333333333334
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, the energy dissipation representing heating power transferred from the soldering device to its surroundings or to the soldering point, the substrate, or the electronic component;\n\nobtaining a time series of position, acceleration, or both, of the soldering device, the time series being temporally aligned with the time series of energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of position, acceleration, or both, to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point;\n\nestimating an amount of energy introduced into the soldering point, the substrate, the electronic component, or one or more thereof, by accumulating energy dissipation over the identified time intervals in the soldering state; and\n\ndetermining, during the soldering process, a condition of the soldering point, the substrate, the electronic component, or one or more thereof, based on the estimated amount of energy introduced.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.96,
+        "detectability": 0.82,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.24,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim captures the disclosed core combination: time series of energy dissipation and device position and/or acceleration are used to identify soldering and handling intervals, estimate introduced energy, and assess condition during soldering.",
+          "Clarify how energy dissipation is measured or derived and how it is accumulated over time. Because the disclosure allows dissipation to the surroundings as well as to the workpiece, consider specifying how the estimate represents energy introduced into the soldering point, substrate, or component.",
+          "Consider defining or exemplifying the basis for determining condition, such as comparison with an energy-absorption limit, to make the assessment more objectively verifiable.",
+          "For cleaner claim language, replace \u201cor one or more thereof\u201d with a consistent alternative formulation, such as \u201cat least one of the soldering point, the substrate, and the electronic component.\u201d"
+        ]
+      },
+      "utility": 0.855,
+      "accepted": true,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 4,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate and/or an electronic component, the method comprising:\n\nobtaining, over time, device power and a temperature of the soldering device, and determining from the device power and the temperature a time series of energy dissipation representing heating power transferred from the soldering device to its surroundings and/or to the soldering point, the substrate, or the electronic component, by comparing energy provided by the device power with energy required to maintain the temperature;\n\nobtaining a time series of position and/or acceleration of the soldering device, temporally aligned with the time series of energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of position and/or acceleration to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point, and time intervals in which the soldering device is in a handling state in which it is moved toward and/or away from the soldering point;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, and the electronic component by accumulating the energy dissipation over the identified time intervals in the soldering state; and\n\ndetermining, during the soldering process, a condition of at least one of the soldering point, the substrate, and the electronic component based on the estimated amount of energy introduced, including by comparing the estimated amount with an upper limit for energy absorption of the at least one.",
+      "scores": {
+        "breadth": 0.68,
+        "novelty": 0.92,
+        "detectability": 0.82,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.24,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly state that the state determination is performed in real time, although it does require determining condition during the soldering process."
+        ],
+        "feedback": [
+          "The claim preserves the central combination of energy-dissipation and position and/or acceleration time series, state identification, energy estimation, and condition assessment.",
+          "The required device-power-and-temperature calculation narrows the claim to one disclosed way of determining energy dissipation. Consider placing that calculation in a dependent claim and using broader independent-claim language for determining energy dissipation.",
+          "Clarify that energy dissipation is a rate or power represented over time and that the energy amount is obtained by integrating or otherwise accumulating it over the soldering-state intervals.",
+          "Consider clarifying how the accumulated energy dissipation corresponds to energy introduced into the workpiece, since the disclosure distinguishes transfer to the workpiece from dissipation to the surroundings.",
+          "If real-time monitoring is important to the intended scope, state expressly that the condition is determined in real time."
+        ]
+      },
+      "utility": 0.7916666666666666,
+      "accepted": false,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 5,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate and/or an electronic component arranged on the substrate, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, each value of the energy dissipation representing a heating power transferred from the soldering device to its surroundings and/or to at least one of the soldering point, the substrate, and the electronic component, the energy dissipation being determined based on at least one of a device voltage, a device current, a device power, an output level of the soldering device, and a temperature of at least one of the soldering point, the substrate, and the electronic component;\n\nobtaining a time series of device position, device acceleration, or both, temporally aligned with the time series of energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of device position, device acceleration, or both, to identify soldering-state intervals in which the soldering device heats the soldering point and handling-state intervals in which the soldering device is moved toward and/or away from the soldering point, wherein the soldering-state intervals are identified based on energy dissipation that is higher than in the handling-state intervals and, when device position or device acceleration is used, a defined device position and/or lower device acceleration relative to the handling-state intervals;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, and the electronic component by integrating the energy dissipation over time during the identified soldering-state intervals; and\n\ndetermining, during the soldering process, a condition of at least one of the soldering point, the substrate, and the electronic component by comparing the estimated amount of energy with an energy-absorption limit for the at least one of the soldering point, the substrate, and the electronic component, wherein the condition indicates a defect when the estimated amount exceeds the energy-absorption limit or repeatedly approaches the energy-absorption limit.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.95,
+        "detectability": 0.82,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.29,
+        "complexity": 0.38,
+        "unsupported_features": [
+          "The claim specifically requires integrating energy dissipation over time. The disclosure supports determining introduced energy from the energy-dissipation and soldering-state time series, but does not expressly prescribe integration as the calculation method."
+        ],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the central combination of energy-dissipation data with position and/or acceleration data, classification of soldering and handling intervals, and assessment of the resulting energy input.",
+          "Consider replacing \u201cintegrating\u201d with broader language such as \u201cdetermining the amount of energy based on\u201d the energy-dissipation and soldering-state time series, unless the narrower calculation method is intentional.",
+          "Clarify how the energy-absorption limit is established or selected. The claim need not specify a particular calibration method, but the comparison would be more objectively verifiable if the limit\u2019s source or relationship to the workpiece were stated.",
+          "Consider clarifying whether the energy-dissipation values represent power or energy per time interval. The current wording calls each value heating power while describing the quantity as energy dissipation.",
+          "The claim is logically ordered and has good antecedent basis. To broaden it, consider making the energy-absorption-limit comparison a dependent-claim limitation; it currently narrows the claim beyond the core time-series monitoring concept."
+        ]
+      },
+      "utility": 0.7883333333333332,
+      "accepted": false,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 6,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate and/or an electronic component, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, each value of the energy dissipation representing a rate of thermal energy transfer from the soldering device and being determined based on at least one of a device voltage, a device current, a device power, an output level of the soldering device, or a temperature of the soldering point, the substrate, or the electronic component;\n\nobtaining a time series of at least one of a position or an acceleration of the soldering device, the time series being temporally aligned with the time series of energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of at least one of the position or the acceleration to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point, the soldering state being indicated by at least one of a higher energy dissipation, a smaller position variation, or a lower acceleration than in the handling state;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, or the electronic component by time-integrating the energy-dissipation values over the identified time intervals in the soldering state; and\n\ndetermining, during the soldering process, a condition of the at least one of the soldering point, the substrate, or the electronic component by comparing the estimated amount of energy with an energy-absorption limit applicable to the at least one of the soldering point, the substrate, or the electronic component.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.94,
+        "detectability": 0.82,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.34,
+        "complexity": 0.28,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the central combination of energy-dissipation and position and/or acceleration time series, state identification, and condition assessment based on introduced energy.",
+          "For broader scope, consider moving the enumerated methods of determining energy dissipation (voltage, current, power, output level, or temperature) to a dependent claim; the disclosure describes energy dissipation more generally.",
+          "The energy-absorption-limit comparison is well supported but narrows the condition assessment. Consider whether an independent claim should also cover inferring condition from introduced energy or its time series without requiring an explicit limit comparison.",
+          "Clarify how the energy-absorption limit is selected or established, or leave that detail to a dependent claim. As written, the limit is measurable in principle, but its basis is unspecified.",
+          "The claim is logically ordered and its terminology and antecedent references are generally clear. The temporal alignment and integration steps make the proposed evaluation readily understandable."
+        ]
+      },
+      "utility": 0.805,
+      "accepted": false,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 7,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate and/or an electronic component arranged on the substrate, the method comprising:\n\nobtaining a time series of an energy-dissipation rate of the soldering device, the energy-dissipation rate representing a rate of thermal energy transfer from the soldering device and being determined based on at least one of a device voltage, a device current, a device power, an output level of the soldering device, or a temperature of at least one of the soldering point, the substrate, and the electronic component;\n\nobtaining a time series of a position and/or an acceleration of the soldering device, temporally aligned with the time series of the energy-dissipation rate;\n\njointly evaluating temporally corresponding values of the time series of the energy-dissipation rate and the time series of the position and/or the acceleration to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point, and time intervals in which the soldering device is in a handling state in which it is moved toward and/or away from the soldering point;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, and the electronic component by time-integrating the energy-dissipation rate over the identified time intervals in the soldering state; and\n\ndetermining, during the soldering process, a condition of at least one of the soldering point, the substrate, and the electronic component by comparing the estimated amount of energy with an upper energy-absorption limit for the at least one of the soldering point, the substrate, and the electronic component.",
+      "scores": {
+        "breadth": 0.76,
+        "novelty": 0.93,
+        "detectability": 0.87,
+        "fidelity": 0.87,
+        "abstraction_risk": 0.28,
+        "complexity": 0.22,
+        "unsupported_features": [
+          "Time-integrating the energy-dissipation rate is a specific calculation method not expressly stated in the disclosure, although it is a plausible implementation of determining introduced energy from the two time series."
+        ],
+        "missing_features": [],
+        "feedback": [
+          "The claim captures the central combination of energy-dissipation and position and/or acceleration time series, state identification, and condition assessment during soldering.",
+          "Consider defining energy-dissipation rate as thermal power transferred from the soldering device, to avoid confusion between a rate and an amount of energy.",
+          "If broader condition assessment is intended, consider allowing the condition to be inferred from the introduced-energy time series as well as, or instead of, comparison with a single upper limit; the disclosure also discusses limits approached repeatedly.",
+          "The requirement to obtain the energy-dissipation rate from at least one listed input narrows scope. If those measurement bases are examples rather than essential limitations, consider moving them to a dependent claim."
+        ]
+      },
+      "utility": 0.8216666666666668,
+      "accepted": false,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 8,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, the energy dissipation representing time-varying heating power transferred from the soldering device to its surroundings or to at least one of the soldering point, the substrate, and the electronic component, and being determined over time based on at least one of a device voltage, a device current, a device power, an output level of the soldering device, and a temperature of at least one of the soldering point, the substrate, and the electronic component;\n\nobtaining a time series of device position, device acceleration, or both, temporally aligned with the time series of energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of device position, device acceleration, or both, to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point, wherein the soldering state is identified based on relatively greater energy dissipation than in the handling state and/or a relatively defined device position and/or relatively low device acceleration;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, and the electronic component by accumulating, over time, values of the energy dissipation during the identified time intervals in the soldering state and excluding the identified time intervals in the handling state; and\n\ndetermining, during the soldering process, a condition of at least one of the soldering point, the substrate, and the electronic component by comparing the estimated amount of energy introduced with an upper energy-absorption limit for the at least one of the soldering point, the substrate, and the electronic component.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.92,
+        "detectability": 0.84,
+        "fidelity": 0.89,
+        "abstraction_risk": 0.3,
+        "complexity": 0.22,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not require camera-free monitoring, which is described as an advantage but is not essential to the disclosed core method.",
+          "It does not specify how the upper energy-absorption limit is established or how reaching or exceeding it maps to a condition determination."
+        ],
+        "feedback": [
+          "Clarify that the energy estimate is a time integration or weighted accumulation of dissipation values, such as power multiplied by sampling intervals.",
+          "Consider specifying how dissipation attributed to the soldering point, substrate, or component is distinguished from heat transferred to other surroundings.",
+          "Make the soldering-state criteria more objective\u2014for example, define a position range or acceleration threshold, or state how the relative criteria are applied.",
+          "Specify the decision rule for comparing estimated energy with the upper limit, such as identifying a warning condition when approached and a defective condition when exceeded."
+        ]
+      },
+      "utility": 0.8183333333333334,
+      "accepted": false,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 9,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\ndetermining, over time, energy dissipation of the soldering device as heating power transferred from the soldering device by heat conduction, heat radiation, or heat convection, based on at least one of a device voltage, a device current, a device power, an output level of the soldering device, or a temperature of the soldering point, the substrate, or the electronic component, and thereby obtaining a time series of the energy dissipation;\n\nobtaining a time series of position, acceleration, or both, of the soldering device, temporally aligned with the time series of the energy dissipation;\n\njointly evaluating temporally corresponding values of the time series of the energy dissipation and the time series of position, acceleration, or both, to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, and the electronic component by time-integrating the energy dissipation over the identified time intervals in the soldering state, the integrated energy representing an estimate of thermal energy transferred to the at least one of the soldering point, the substrate, and the electronic component during the soldering state; and\n\ndetermining, during the soldering process, a condition of at least one of the soldering point, the substrate, and the electronic component by comparing the estimated amount of energy with an upper energy-absorption limit for the at least one of the soldering point, the substrate, and the electronic component, and identifying a potential defect when the estimated amount of energy exceeds the limit or approaches the limit multiple times.",
+      "scores": {
+        "breadth": 0.74,
+        "novelty": 0.96,
+        "detectability": 0.84,
+        "fidelity": 0.92,
+        "abstraction_risk": 0.18,
+        "complexity": 0.3,
+        "unsupported_features": [],
+        "missing_features": [],
+        "feedback": [
+          "The claim preserves the central combination of energy-dissipation and position and/or acceleration time series, state identification, and condition assessment from estimated introduced energy.",
+          "Consider broadening the final assessment step if the intended scope includes inferring condition from introduced energy or its time series without requiring a defined upper energy-absorption limit or repeated approaches to that limit.",
+          "Clarify how the upper energy-absorption limit is established and what measurement or criterion constitutes approaching it multiple times; this would improve reproducibility and detectability.",
+          "The claim is logically ordered and uses clear antecedent basis. Its length is reasonable for the recited sequence, though the energy-source list and the detailed threshold test impose meaningful scope limitations."
+        ]
+      },
+      "utility": 0.8300000000000001,
+      "accepted": false,
+      "accepted_utility": 0.855
+    },
+    {
+      "iteration": 10,
+      "claim": "1. A method of monitoring a soldering process performed with a soldering device to heat a soldering point on a substrate, an electronic component, or both, the method comprising:\n\nobtaining a time series of energy dissipation of the soldering device, the energy dissipation representing heating power transferred from the soldering device and being determined based on at least one of a device voltage, a device current, a device power, an output level of the soldering device, or a temperature of the soldering point, the substrate, or the electronic component;\n\nobtaining, temporally aligned with the time series of energy dissipation, a time series of at least one of position or acceleration of the soldering device;\n\njointly evaluating temporally corresponding values of the time series of energy dissipation and the time series of the at least one of position or acceleration to identify time intervals in which the soldering device is in a soldering state in which it heats the soldering point and time intervals in which the soldering device is in a handling state in which it is moved toward or away from the soldering point, wherein the soldering state is identified based at least on energy dissipation higher than in the handling state and at least one of a more stable position or lower acceleration than in the handling state;\n\nestimating an amount of energy introduced into at least one of the soldering point, the substrate, or the electronic component by accumulating, over the identified time intervals in the soldering state, energy represented by the energy dissipation values; and\n\ndetermining, during the soldering process, a condition of at least one of the soldering point, the substrate, or the electronic component by comparing the estimated amount of energy introduced with an upper energy-absorption limit for the at least one of the soldering point, the substrate, or the electronic component.",
+      "scores": {
+        "breadth": 0.64,
+        "novelty": 0.91,
+        "detectability": 0.79,
+        "fidelity": 0.84,
+        "abstraction_risk": 0.21,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly require real-time display or feedback, although these are optional disclosed features and are not necessary to the core inventive concept.",
+          "The claim does not expressly identify the monitoring device or sensors that obtain the time series; these are disclosed implementation details rather than essential method features."
+        ],
+        "feedback": [
+          "The claim captures the central combination of energy-dissipation data and position and/or acceleration data, state identification, energy estimation, and condition assessment.",
+          "The requirement that the soldering state have both higher energy dissipation and at least one stability or acceleration characteristic is narrower than the disclosure, which describes these indicators as alternatives. Consider using \u201cand/or\u201d if broader supported coverage is desired.",
+          "Clarify that energy represented by the energy-dissipation values is accumulated over time\u2014for example, by integrating power over each soldering-state interval\u2014because energy dissipation is described as heating power and the current wording could imply summing power values directly.",
+          "Consider specifying how the upper energy-absorption limit is established or selected, such as a stored or predetermined limit, to make the comparison more readily verifiable.",
+          "The repeated alternatives for the soldering point, substrate, and component are understandable but make the claim lengthy; consider defining a concise collective term for the monitored workpiece or target."
+        ]
+      },
+      "utility": 0.7716666666666666,
+      "accepted": false,
+      "accepted_utility": 0.855
+    }
+  ],
+  "final_evaluations": [
+    {
+      "patent_id": "US12603467B2",
+      "model": "gpt-6-luna",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "6bfc6fbff572d25dd4c4b8ec4cf714282b70e5d87587ea720dbd884bcce244a1",
+      "method": "Baseline",
+      "breadth": 0.9,
+      "novelty": 0.85,
+      "detectability": 0.9,
+      "fidelity": 0.9,
+      "abstraction_risk": 0.25,
+      "complexity": 0.2,
+      "utility": 0.85,
+      "unsupported_count": 0,
+      "missing_count": 5,
+      "word_count": 180,
+      "feedback": "[\"The claim is well supported by the disclosure and captures the central concept: inferring soldering/handling state and monitoring workpiece condition from combined time series of energy dissipation and tool motion/position data.\", \"Breadth is strong because the claim does not unnecessarily limit the source of the energy, position, or acceleration data, nor the exact algorithm used for state determination.\", \"To better preserve the disclosed inventive substance, consider adding that the state determination distinguishes soldering state from handling state because the combined time series act as indicators of contact-related heating versus free-space movement.\", \"Consider adding a dependent claim reciting determination of an amount of energy introduced into the soldering point based on the energy-dissipation time series and the determined soldering state over time; this is a repeatedly emphasized mechanism for evaluating solder quality.\", \"Consider adding a dependent claim reciting that the state of the soldering point/substrate/component is inferred from whether introduced energy reaches or exceeds an upper limit.\", \"Add dependent claims covering the disclosed relative signatures: soldering state associated with higher energy dissipation and lower movement/acceleration variation, and handling state associated with lower energy dissipation and higher movement/acceleration variation.\", \"Add dependent claims for the optional idle state, real-time user feedback, and automatic control/regulation of heating power, as these are well-supported implementation features.\", \"Formulation is generally clean. 'A time series of values representing at least one of a position or an acceleration' is understandable, but could be tightened to 'a time series representing position and/or acceleration of the soldering device' for closer alignment with the disclosure terminology.\", \"The final step 'determining a state ... based on the time series ...' is broad but still supported. If stronger causal structure is desired, tie this determination to the previously determined soldering state and/or to cumulative introduced energy.\", \"No clear unsupported limitations are present; the claim is actually somewhat narrower than the full disclosure because it requires distinguishing soldering and handling states before determining the monitored state.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Determining introduced energy amount or heat input into the soldering point from the energy-dissipation time series and soldering-state time series\", \"Using relative characteristics of soldering vs. handling states, such as higher energy dissipation and lower positional/acceleration fluctuation in soldering state\", \"Optional idle state distinction, which is repeatedly emphasized in the disclosure as part of the state model\", \"Real-time feedback/warning or display to the user regarding approaching/exceeding thermal limits\", \"Threshold/upper-limit based assessment of solder joint, substrate, or component condition\"]"
+    },
+    {
+      "patent_id": "US12603467B2",
+      "model": "gpt-6-luna",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "6bfc6fbff572d25dd4c4b8ec4cf714282b70e5d87587ea720dbd884bcce244a1",
+      "method": "Structured",
+      "breadth": 0.89,
+      "novelty": 0.9,
+      "detectability": 0.87,
+      "fidelity": 0.93,
+      "abstraction_risk": 0.22,
+      "complexity": 0.2,
+      "utility": 0.8616666666666667,
+      "unsupported_count": 0,
+      "missing_count": 8,
+      "word_count": 185,
+      "feedback": "[\"The claim is well grounded in the disclosure's core concept: combining energy-dissipation history with motion/position history to infer soldering vs handling state, then using that to estimate introduced energy and assess condition.\", \"Breadth is strong because the claim captures the main method without importing many optional implementation details such as AI, specific sensors, thresholds, ratios, displays, or databases.\", \"Novelty preservation is high because the claim retains the disclosed inventive chain: time-series sensing -> state discrimination -> introduced-energy estimation -> condition determination.\", \"Detectability is good: energy dissipation, position/acceleration, state transitions, and introduced energy are in principle measurable or inferable. 'Condition' is somewhat less directly observable because it may rely on inference from energy input rather than direct inspection.\", \"Formulation fidelity is strong. Antecedent basis is clean, the sequence is logical, and the terminology tracks the disclosure. The 'when ... and when ...' state determination language is understandable and structurally sound.\", \"Abstraction risk is low but not zero. 'Condition' is broad and functional; consider aligning it with disclosed examples such as quality, suitability, defect state, or approaching/exceeding an energy limit.\", \"If stronger disclosure fidelity is desired, add that the condition is determined in real time and/or that the soldering and handling states are distinguished from the combined time series without requiring a camera system.\", \"Consider clarifying that the amount of introduced energy is determined from the energy-dissipation time series during intervals classified as soldering state. That would make the causal link more explicit and improve detectability/fidelity further.\", \"If a fallback position is desired, add dependent claims reciting: idle state detection; use of voltage/current/power/output level to derive energy dissipation; acceleration and/or position sensors; user feedback via LED/display; and automatic power reduction when an energy threshold is approached or exceeded.\", \"Avoid adding narrow exemplary details such as specific energy ratios, specific classifiers, or 6-axis sensors to the independent claim unless needed for patentability, because they would unnecessarily reduce breadth.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Real-time display or user feedback of the determined condition\", \"Idle-state detection as a third distinguishable state\", \"Specific state-characterization cues such as higher energy dissipation in soldering state and lower acceleration / more variable position in handling state\", \"Optional use of introduced-energy time series, not just total amount of introduced energy\", \"Alternative determination of condition directly from time series of energy dissipation plus position/acceleration, rather than only through introduced energy\", \"Sensor- and signal-level implementation details for obtaining energy dissipation, position, and acceleration\", \"Optional control/regulation response to reduce power or intervene when excessive energy is detected\", \"Optional user/soldering profile or classification/database aspects\"]"
+    },
+    {
+      "patent_id": "US12603467B2",
+      "model": "gpt-6-luna",
+      "evaluator_model": "gpt-5.4",
+      "iterations": 10,
+      "disclosure_sha256": "6bfc6fbff572d25dd4c4b8ec4cf714282b70e5d87587ea720dbd884bcce244a1",
+      "method": "Agentic",
+      "breadth": 0.84,
+      "novelty": 0.88,
+      "detectability": 0.86,
+      "fidelity": 0.91,
+      "abstraction_risk": 0.28,
+      "complexity": 0.34,
+      "utility": 0.8116666666666666,
+      "unsupported_count": 0,
+      "missing_count": 7,
+      "word_count": 221,
+      "feedback": "[\"The claim is generally well supported and captures the disclosed core concept: combining energy-dissipation time series with position/acceleration time series to distinguish soldering from handling and infer condition from introduced energy.\", \"Breadth is good because the claim preserves the disclosure's alternatives of position, acceleration, or both, and covers condition determination for the solder point, substrate, component, or combinations thereof.\", \"The strongest inventive feature preserved is the state-based energy accounting: identify soldering intervals using combined sensor streams, then estimate introduced energy only over those intervals.\", \"The claim is slightly narrower than the disclosure because it requires estimating introduced energy by accumulating dissipation over identified soldering intervals. The disclosure also supports condition determination directly from the time series of introduced energy and broader monitoring formulations.\", \"Detectability is strong because claimed limitations are based on measurable time series and identifiable intervals. 'Condition' is the least directly observable element, but the claim anchors it to estimated introduced energy during the process.\", \"Formulation fidelity is high. The claim has clear antecedent basis, logical sequencing, and coherent dependency between sensing, state identification, energy estimation, and condition determination.\", \"Abstraction risk is relatively low. 'Condition' is somewhat broad/result-oriented, but it is sufficiently grounded by the concrete estimation of introduced energy and identified soldering-state intervals.\", \"Complexity is modest. The claim is somewhat long, but the steps are linear and not unduly repetitive.\", \"If stronger alignment to the disclosure is desired, add that soldering-state and handling-state identification is based on differences in energy dissipation and position stability and/or acceleration magnitude.\", \"If desired, add an optional limitation that the determination occurs in real time and may trigger a user indication or warning when an energy threshold or upper limit is approached or exceeded.\", \"Consider clarifying whether 'accumulating energy dissipation' means integrating power over time, to improve technical precision without materially narrowing scope.\", \"Consider reciting that the intervals are identified from the joint evaluation of the two temporally aligned time series without requiring any camera-based inspection, if that distinction is strategically useful and supported.\", \"If prosecution breadth is important, consider broadening 'estimating an amount of energy ... by accumulating energy dissipation over the identified time intervals' to 'determining introduced energy based on the energy-dissipation time series and the identified soldering-state intervals,' which better matches the disclosure's broader language.\"]",
+      "unsupported_features": "[]",
+      "missing_features": "[\"Optional idle state distinction, which is repeatedly emphasized in the disclosure as part of the state model\", \"Use of relative state signatures such as high first energy dissipation vs lower second energy dissipation and lower first acceleration vs higher second acceleration\", \"Real-time user feedback/display or warning functionality tied to determined condition\", \"Alternative determination of condition directly from time series of introduced energy, not only cumulative estimated amount\", \"Optional use of known/defined soldering position as part of soldering-state detection\", \"Optional user/profile/database-based refinement of state detection and condition assessment\", \"Optional control/regulation action to reduce heating power when excessive energy input is detected\"]"
+    }
+  ]
+}

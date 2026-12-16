@@ -1,0 +1,7 @@
+pipeline_model,model,input_tokens,cached_tokens,output_tokens,seconds
+gpt-5.4-mini,gpt-5.4,17140,16384,1161,23.969
+gpt-5.4-mini,gpt-5.4-mini,240703,187392,9464,79.128
+gpt-6-luna,gpt-5.4,17120,8192,1254,24.341
+gpt-6-luna,gpt-6-luna,228486,86949,30696,253.019
+gpt-6.1-terra,gpt-5.4,25678,24576,1740,36.071
+gpt-6.1-terra,gpt-6.1-terra,219340,82557,10443,385.101

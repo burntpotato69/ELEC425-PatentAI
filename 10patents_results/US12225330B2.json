@@ -1,0 +1,654 @@
+{
+  "patent_id": "US12225330B2",
+  "model": "gpt-5.4-mini",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "denoising method",
+      "denoising device",
+      "input image",
+      "color filter array",
+      "image sensor",
+      "local window",
+      "target pixel",
+      "neighboring pixels",
+      "color pixel values",
+      "local color average values",
+      "offset color pixel values",
+      "compensated color pixel value",
+      "local window generator",
+      "average value generator",
+      "converter",
+      "compensator",
+      "edge detector",
+      "edge information",
+      "edge grade value",
+      "pixel array",
+      "row driver",
+      "analog-to-digital conversion circuit",
+      "column driver",
+      "controller",
+      "reference signal generator",
+      "camera module",
+      "system",
+      "electronic device",
+      "application processor",
+      "PMIC",
+      "external memory",
+      "image sensing device",
+      "image sensor chip",
+      "prism",
+      "optical path folding element",
+      "actuator",
+      "storage device",
+      "control logic",
+      "memory",
+      "photo-sensitive element",
+      "photodiode",
+      "transfer transistor",
+      "reset transistor",
+      "drive transistor",
+      "selection transistor",
+      "floating diffusion node",
+      "column line",
+      "row",
+      "unit pattern",
+      "Bayer pattern",
+      "Tetra pattern",
+      "Nona pattern",
+      "RGBW pattern"
+    ],
+    "relationships": [
+      {
+        "source": "denoising method",
+        "relation": "reduces_noise_in",
+        "target": "input image"
+      },
+      {
+        "source": "input image",
+        "relation": "corresponds_to",
+        "target": "color filter array"
+      },
+      {
+        "source": "local window",
+        "relation": "includes",
+        "target": "target pixel"
+      },
+      {
+        "source": "local window",
+        "relation": "includes",
+        "target": "neighboring pixels"
+      },
+      {
+        "source": "local window generator",
+        "relation": "sets",
+        "target": "local window"
+      },
+      {
+        "source": "local window generator",
+        "relation": "provides",
+        "target": "color pixel values"
+      },
+      {
+        "source": "average value generator",
+        "relation": "generates",
+        "target": "local color average values"
+      },
+      {
+        "source": "average value generator",
+        "relation": "averages_color_by_color",
+        "target": "color pixel values"
+      },
+      {
+        "source": "converter",
+        "relation": "generates",
+        "target": "offset color pixel values"
+      },
+      {
+        "source": "converter",
+        "relation": "converts_based_on",
+        "target": "local color average values"
+      },
+      {
+        "source": "compensator",
+        "relation": "generates",
+        "target": "compensated color pixel value"
+      },
+      {
+        "source": "compensator",
+        "relation": "adjusts_based_on",
+        "target": "offset color pixel values"
+      },
+      {
+        "source": "edge detector",
+        "relation": "generates",
+        "target": "edge information"
+      },
+      {
+        "source": "edge detector",
+        "relation": "detects",
+        "target": "edges"
+      },
+      {
+        "source": "compensator",
+        "relation": "adjusts_based_on",
+        "target": "edge information"
+      },
+      {
+        "source": "pixel array",
+        "relation": "includes",
+        "target": "plurality of pixels"
+      },
+      {
+        "source": "pixels",
+        "relation": "generate",
+        "target": "analog signals"
+      },
+      {
+        "source": "analog-to-digital conversion circuit",
+        "relation": "converts",
+        "target": "analog signals"
+      },
+      {
+        "source": "column driver",
+        "relation": "outputs",
+        "target": "output data Dout"
+      },
+      {
+        "source": "controller",
+        "relation": "controls",
+        "target": "row driver"
+      },
+      {
+        "source": "controller",
+        "relation": "controls",
+        "target": "analog-to-digital conversion circuit"
+      },
+      {
+        "source": "controller",
+        "relation": "controls",
+        "target": "column driver"
+      },
+      {
+        "source": "controller",
+        "relation": "controls",
+        "target": "reference signal generator"
+      },
+      {
+        "source": "reference signal generator",
+        "relation": "generates",
+        "target": "reference signal"
+      },
+      {
+        "source": "camera module",
+        "relation": "includes",
+        "target": "image sensor"
+      },
+      {
+        "source": "system",
+        "relation": "includes",
+        "target": "camera module"
+      },
+      {
+        "source": "system",
+        "relation": "includes",
+        "target": "transceiver"
+      },
+      {
+        "source": "system",
+        "relation": "includes",
+        "target": "control unit"
+      },
+      {
+        "source": "system",
+        "relation": "includes",
+        "target": "user interface"
+      },
+      {
+        "source": "electronic device",
+        "relation": "includes",
+        "target": "camera module group"
+      },
+      {
+        "source": "electronic device",
+        "relation": "includes",
+        "target": "application processor"
+      },
+      {
+        "source": "electronic device",
+        "relation": "includes",
+        "target": "PMIC"
+      },
+      {
+        "source": "electronic device",
+        "relation": "includes",
+        "target": "external memory"
+      },
+      {
+        "source": "image sensing device",
+        "relation": "includes",
+        "target": "image sensor"
+      },
+      {
+        "source": "image sensing device",
+        "relation": "includes",
+        "target": "control logic"
+      },
+      {
+        "source": "image sensing device",
+        "relation": "includes",
+        "target": "memory"
+      },
+      {
+        "source": "image sensor",
+        "relation": "includes",
+        "target": "photo-sensitive element"
+      },
+      {
+        "source": "photo-sensitive element",
+        "relation": "includes",
+        "target": "photodiode"
+      },
+      {
+        "source": "photodiode",
+        "relation": "transfers_charge_to",
+        "target": "floating diffusion node"
+      },
+      {
+        "source": "transfer transistor",
+        "relation": "transfers",
+        "target": "photo-charge"
+      },
+      {
+        "source": "reset transistor",
+        "relation": "resets",
+        "target": "floating diffusion node"
+      },
+      {
+        "source": "selection transistor",
+        "relation": "transfers",
+        "target": "pixel signal Vpix"
+      },
+      {
+        "source": "row driver",
+        "relation": "drives",
+        "target": "rows"
+      },
+      {
+        "source": "unit pattern",
+        "relation": "may_be",
+        "target": "Bayer pattern"
+      },
+      {
+        "source": "unit pattern",
+        "relation": "may_be",
+        "target": "Tetra pattern"
+      },
+      {
+        "source": "unit pattern",
+        "relation": "may_be",
+        "target": "Nona pattern"
+      },
+      {
+        "source": "unit pattern",
+        "relation": "may_be",
+        "target": "RGBW pattern"
+      }
+    ],
+    "inventive_features": [
+      "Setting a local window with a target pixel and neighboring pixels in an input image corresponding to a color filter array",
+      "Generating local color average values color by color from all pixels in the local window",
+      "Generating offset color pixel values by converting pixel values based on the local color average values so that average values per color are maintained relative to the target pixel's color",
+      "Generating a compensated target pixel value using the offset color pixel values rather than only same-color pixels",
+      "In the edge-aware embodiment, generating edge information and using it to modulate compensation so pixels across edges can be weighted differently or excluded"
+    ],
+    "optional_features": [
+      "Local window size may be determined according to image characteristics and required noise reduction performance",
+      "The local window may be moved row-wise and column-wise to compensate all pixels sequentially",
+      "For a Bayer pattern, the local averages may be red, green, and blue averages",
+      "Offset values may be computed as differences between the target color average and the other color averages",
+      "Compensated value may be a weighted average of offset color pixel values",
+      "Weights may be based on a noise reduction strength parameter h",
+      "Weight values may be expressed using an exponential function of the distance between the target pixel value and offset pixel values",
+      "The denoising method may be performed by a DSP, GPU, NPU, ISP, CPU, or software executed by a processor",
+      "Edge information may be generated using a high-pass filter or Canny edge detection",
+      "Edge information may be provided as an edge map with 1 for edges and 0 otherwise",
+      "The local window may be divided into sub-windows by edges, and compensation may use only the sub-window containing the target pixel",
+      "The disclosure gives example local windows of 5x5 for red, green, and blue target pixels in a Bayer pattern",
+      "The disclosed image sensor may use correlated double sampling, analog double sampling, digital double sampling, or dual CDS",
+      "The camera module may include a prism, optical path folding element, actuator, image sensing device, and storage device",
+      "The electronic device may include multiple camera modules with different fields of view and zoom-related image generation"
+    ]
+  },
+  "baseline_claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising: setting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel; determining color pixel values for the target pixel and each of the neighboring pixels included in the local window; generating local color average values by averaging, color by color, the color pixel values; generating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values; and generating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+  "structured_claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+  "optimized_claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.93,
+        "detectability": 0.78,
+        "fidelity": 0.91,
+        "abstraction_risk": 0.18,
+        "complexity": 0.08,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not expressly state that the local averages are computed separately for each color present in the color filter array, although this is implied by 'color by color'.",
+          "The claim omits the disclosed idea that the offset color pixel values preserve the target color average while reducing cross-color bias.",
+          "The claim omits the weighted averaging example used to generate the compensated color pixel value from the offset color pixel values.",
+          "The claim omits the edge-aware embodiment using edge information or an edge grade value to modulate compensation.",
+          "The claim omits the optional sequential processing of all pixels by moving the local window across the image."
+        ],
+        "feedback": [
+          "Consider adding that the local color average values are computed per color channel within the local window, if you want tighter support and clearer structure.",
+          "If the edge-aware embodiment is intended, add a separate dependent claim reciting generating edge information and modulating the compensation using an edge grade value or sub-window selection.",
+          "If the weighted-average implementation is important, recite that the compensated value is a weighted average of the offset color pixel values and optionally define the weights.",
+          "Consider clarifying that the offset conversion aligns the mean of each color group to the target pixel's color average to better preserve the disclosed core mechanism.",
+          "The claim is already concise and structurally sound; no major antecedent-basis issues are present, but 'determining' and 'generating' could be harmonized for parallelism if desired."
+        ]
+      },
+      "utility": 0.8700000000000001,
+      "accepted": true,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 1,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color and separately for each color included in the color filter array, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values so that an average value of the offset color pixel values for each color corresponds to a target color average value of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values using a weighted average of the offset color pixel values.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.96,
+        "detectability": 0.72,
+        "fidelity": 0.83,
+        "abstraction_risk": 0.18,
+        "complexity": 0.22,
+        "unsupported_features": [
+          "'separately for each color included in the color filter array' narrows the claim beyond the disclosure's general 'color by color' averaging and may imply an explicit per-color separation not stated verbatim",
+          "'so that an average value of the offset color pixel values for each color corresponds to a target color average value of the target pixel' is a functional restatement of the disclosure and is somewhat result-oriented rather than structural",
+          "'using a weighted average of the offset color pixel values' is supported, but the claim omits the disclosed possibility that the weights may depend on a noise-reduction strength parameter and/or distance-like difference term; not unsupported, just partial"
+        ],
+        "missing_features": [
+          "The disclosure's optional edge-aware embodiment: generating edge information and using it to modulate compensation",
+          "The disclosure's explicit step of converting by adding color offset values derived from differences between the target color average and other color averages",
+          "The disclosure's explicit mention that the method operates on all colors in the window regardless of target pixel color, which is a core motivation and could help distinguish the invention",
+          "The disclosure's example of a fixed local window such as 5x5, if intended to capture a concrete implementation",
+          "The disclosure's optional use of a noise reduction strength parameter h in the weight computation"
+        ],
+        "feedback": [
+          "Consider replacing the result-oriented 'so that' clause with a more structural conversion step, e.g., 'adding a color offset value to each color pixel value, the color offset value being based on a difference between the target color average value and another color average value.'",
+          "If you want fuller novelty preservation, add the edge-aware embodiment as a dependent claim rather than in claim 1.",
+          "Clarify antecedent basis and terminology by consistently using one term for the converter/convertor and one term for the compensated pixel value.",
+          "The phrase 'separately for each color included in the color filter array' is acceptable but somewhat redundant; 'color by color' may be cleaner and closer to the disclosure.",
+          "If stronger detectability is desired, consider reciting the weighted-average calculation more concretely, such as weights based on a difference between the target pixel value and each offset color pixel value."
+        ]
+      },
+      "utility": 0.8150000000000001,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 2,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values separately for each color present in the color filter array by averaging, color by color, the color pixel values in the local window;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value of the offset color pixel values for each color is maintained relative to a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.9,
+        "novelty": 0.97,
+        "detectability": 0.72,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.18,
+        "complexity": 0.18,
+        "unsupported_features": [],
+        "missing_features": [
+          "No explicit edge-aware limitation from the second embodiment (edge information / edge grade value / sub-window exclusion near edges).",
+          "No explicit weighted averaging or noise-strength parameter h for deriving the compensated color pixel value, though this is disclosed as an example.",
+          "No explicit limitation to Bayer or other specific color filter array patterns, if desired to better anchor implementation examples."
+        ],
+        "feedback": [
+          "The claim tracks the disclosed core denoising workflow well: local window, per-color local averages, offset conversion, and compensation using all colors in the window.",
+          "The phrase 'separately for each color present in the color filter array' is clear, but could be tightened to match the disclosure's 'color by color' language and avoid ambiguity about required colors.",
+          "Consider adding the edge-detection embodiment as a dependent claim rather than the independent claim, unless edge awareness is intended to be core.",
+          "If stronger support and detectability are desired, recite that the compensated value may be a weighted average of the offset color pixel values, optionally using a noise reduction strength parameter.",
+          "Formulation is generally good; however, 'maintained relative to a target color average value' could be simplified to 'such that an average value of the offset color pixel values corresponding to each color equals the local color average value corresponding to the target pixel color.'",
+          "The claim is concise and avoids unnecessary limitations, so breadth is strong."
+        ]
+      },
+      "utility": 0.8516666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 3,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color, the color pixel values for respective colors present in the color filter array;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value of the offset color pixel values corresponding to each color is maintained as a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values, wherein the compensated color pixel value is generated as a weighted average of the offset color pixel values.",
+      "scores": {
+        "breadth": 0.83,
+        "novelty": 0.95,
+        "detectability": 0.78,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.22,
+        "complexity": 0.28,
+        "unsupported_features": [
+          "\u201cwherein the compensated color pixel value is generated as a weighted average of the offset color pixel values\u201d is not explicitly claimed in the core summary, though it is disclosed as an example embodiment",
+          "\u201csuch that an average value of the offset color pixel values corresponding to each color is maintained as a target color average value corresponding to a color of the target pixel\u201d is a stronger functional refinement than the broader disclosure and may be read as an implementation constraint rather than a necessary step"
+        ],
+        "missing_features": [
+          "No explicit recitation that the local window includes the target pixel and neighboring pixels adjacent to it as a movable window used sequentially across the image",
+          "No explicit mention that the averaging is performed over all colors in the local window regardless of the target pixel color, which is a core inventive advantage",
+          "No explicit mention of the offset-conversion concept as color-offset values derived by subtracting non-target local averages from the target-color average",
+          "No explicit mention of optional edge-aware embodiment; edge information can further refine the invention if desired"
+        ],
+        "feedback": [
+          "The claim is generally well-structured and tracks the disclosed core denoising workflow closely.",
+          "Consider broadening the final limitation if you want stronger breadth: replace the weighted-average-only formulation with \u201cgenerating a compensated color pixel value based on the offset color pixel values\u201d or add \u201cfor example, as a weighted average\u201d in a dependent claim.",
+          "If preservation of the core inventive concept is important, explicitly state that the offset conversion preserves per-color local averages relative to the target pixel color.",
+          "The claim could be improved by clarifying whether the local window is fixed-size and whether the method is applied repeatedly across the image by moving the window.",
+          "If edge-aware coverage is desired, add a dependent claim reciting generating edge information and excluding or down-weighting pixels across edges."
+        ]
+      },
+      "utility": 0.8233333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 4,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values separately for colors present in the color filter array by averaging, color by color, the color pixel values in the local window;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value for each color of the offset color pixel values is maintained relative to a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.95,
+        "detectability": 0.74,
+        "fidelity": 0.83,
+        "abstraction_risk": 0.18,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "Edge-aware modulation of compensation based on detected edge information/edge grade value is not included.",
+          "The claim does not expressly recite weighting/weighted averaging of the offset color pixel values to form the compensated color pixel value, which is a disclosed implementation.",
+          "The claim does not specify that all color pixels in the local window may be used regardless of the target pixel color, which is a key disclosed advantage but not strictly required.",
+          "The claim omits example support that the method may be applied to Bayer-pattern pixels and may compute red/green/blue local averages."
+        ],
+        "feedback": [
+          "Consider adding an optional edge-aware dependent claim if you want to capture the second disclosed embodiment: detect edges, generate edge information, and modulate or exclude pixels across edges.",
+          "If the intended scope should better track the specification, recite that the compensated value may be a weighted average of the offset color pixel values, optionally using a noise-strength parameter h.",
+          "For stronger formulation fidelity, replace 'determining color pixel values' with a more direct phrase such as 'obtaining' or 'providing' the pixel values from the local window, if consistent with the spec terminology.",
+          "The current claim is already well structured; avoid adding the detailed equation-style limitations unless you need narrower, more implementation-specific coverage.",
+          "If broader coverage is desired, consider removing 'separately for colors present in the color filter array' only if the specification support is sufficient, but this language is presently well supported and clear."
+        ]
+      },
+      "utility": 0.8466666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 5,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values for respective colors present in the color filter array by averaging, color by color, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value for each color of the offset color pixel values is maintained relative to a target color average value corresponding to a color of the target pixel;  \nand generating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.84,
+        "novelty": 0.92,
+        "detectability": 0.63,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.18,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "Optional but disclosure-supported edge-aware embodiment is not included: generating edge information and modulating compensation based on edge grade or excluding pixels across edges",
+          "No explicit statement that the compensated value may be a weighted average of the offset color pixel values across the local window",
+          "No explicit recitation that the local window is moved sequentially across the image to compensate all pixels",
+          "No explicit mention of a Bayer pattern or other specific CFA, though the claim is generic enough to cover them"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the core disclosed denoising concept and preserves the main inventive flow from local window -> per-color averages -> offset conversion -> compensation.",
+          "If broader coverage is desired, keep the current generic CFA language, but consider adding an edge-aware dependent claim to capture the second embodiment.",
+          "For stronger fidelity, consider adding that the compensated pixel value may be a weighted average of the offset pixel values, since that is the disclosed example for the compensator.",
+          "The phrase 'maintained relative to a target color average value' is understandable, but could be tightened to mirror the disclosure more closely, e.g., 'such that each color average of the offset color pixel values equals the local average value corresponding to the target pixel color.'",
+          "The claim is concise and structurally sound; no major antecedent-basis or ordering issues."
+        ]
+      },
+      "utility": 0.8283333333333333,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 6,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color and separately for each color present in the color filter array, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that average values of the offset color pixel values for each color are maintained relative to a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.94,
+        "detectability": 0.72,
+        "fidelity": 0.86,
+        "abstraction_risk": 0.18,
+        "complexity": 0.24,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim omits the optional edge-aware embodiment that uses edge information/edge grade values to modulate compensation or exclude pixels across edges.",
+          "The claim omits the disclosed weighting/weighted-average implementation for generating the compensated color pixel value.",
+          "The claim omits the disclosed example of converting all colors to offset values using differences between local color averages and the target color average (e.g., OFS values).",
+          "The claim omits explicit support for a moved local window over the image to process pixels sequentially, though this is likely implicit in a method claim."
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the core disclosed denoising concept and preserves the main inventive flow.",
+          "Consider simplifying 'separately for each color present in the color filter array' because 'color by color' already conveys the point and the added phrase may be seen as redundant.",
+          "The clause 'such that average values of the offset color pixel values for each color are maintained relative to a target color average value corresponding to a color of the target pixel' is reasonably faithful, but could be tightened for clarity and detectability by reciting that each color channel is shifted by an offset derived from the target pixel's channel average.",
+          "If broader coverage is desired, add an optional dependent claim for the edge-aware variant using edge information and sub-window exclusion/weighting.",
+          "If narrower, more verifiable claim language is desired, specify that the compensated color pixel value is obtained as a weighted average of the offset color pixel values with weights based on pixel similarity or distance."
+        ]
+      },
+      "utility": 0.8199999999999998,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 7,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color, the color pixel values, the local color average values including respective average values for colors present in the color filter array;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value of the offset color pixel values for each color is maintained relative to a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.94,
+        "detectability": 0.82,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.18,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim omits the optional edge-aware embodiment in which edge information is generated and used to modulate compensation.",
+          "The claim omits the explicit weighted-average compensation example over the local window using weight values.",
+          "The claim omits the explicit notion that the offset values may be computed as differences between the target color average and the other color averages.",
+          "The claim omits the disclosure that the method may be applied sequentially across the image by moving the local window row-wise and column-wise."
+        ],
+        "feedback": [
+          "The claim is generally well-aligned with the core disclosed denoising concept and is reasonably compact.",
+          "Consider adding an optional dependent claim for edge-aware compensation using edge information or an edge grade value, since that is a disclosed inventive variant.",
+          "If broader support is desired, remove or soften the phrase 'including respective average values for colors present in the color filter array' because it is somewhat redundant with the preceding averaging language.",
+          "To improve detectability and claim clarity, consider recasting 'such that an average value ... is maintained relative to a target color average value' into a more concrete conversion rule, e.g., by adding per-color offset terms as in the disclosure.",
+          "If you want to capture the disclosed implementation more fully, add dependent claims covering weighted averaging and the use of a Bayer-pattern-specific local window."
+        ]
+      },
+      "utility": 0.8533333333333334,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 8,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values, separately for each color present in the color filter array, by averaging the color pixel values color by color;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value for each color of the offset color pixel values is maintained relative to a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.86,
+        "novelty": 0.94,
+        "detectability": 0.78,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.18,
+        "complexity": 0.22,
+        "unsupported_features": [],
+        "missing_features": [
+          "Optional edge-aware embodiment: generating edge information/edge grade value and modulating compensation based on edges",
+          "Explicit weighted-average compensation formula or any specific weighting scheme",
+          "Express language that the method is applicable to a Bayer pattern or other specific CFA patterns (if intended as a narrower fallback)"
+        ],
+        "feedback": [
+          "Claim is well-aligned with the core disclosed denoising concept and preserves the main inventive flow: local window -> per-color averages -> offset conversion -> compensated target value.",
+          "The added phrase 'such that an average value for each color of the offset color pixel values is maintained relative to a target color average value' tracks the disclosed purpose but could be tightened to avoid sounding like a pure result statement; consider reciting the offset-generation operation more concretely.",
+          "If you want broader support for implementations, consider adding an alternative dependent claim for the edge-aware embodiment with edge information / edge grade value.",
+          "For stronger antecedent clarity, 'each of the neighboring pixels' and 'the offset color pixel values' are acceptable, but you could simplify by using one defined term for the local-window pixels throughout.",
+          "Overall the claim is concise and faithful, with no major unsupported hardware or system limitations."
+        ]
+      },
+      "utility": 0.8466666666666667,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 9,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values for respective colors present in the color filter array by averaging, color by color, the color pixel values in the local window;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values such that an average value of the offset color pixel values for each of the respective colors is maintained at a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.82,
+        "novelty": 0.95,
+        "detectability": 0.72,
+        "fidelity": 0.89,
+        "abstraction_risk": 0.18,
+        "complexity": 0.22,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicit mention that the input image corresponds to a specific color filter array pattern such as Bayer is omitted, though the disclosure supports broader CFA coverage.",
+          "No explicit recitation that the compensated value may be formed as a weighted average of the offset color pixel values, which is a disclosed implementation detail.",
+          "No explicit edge-aware limitation from the second embodiment (edge information / edge grade / sub-window exclusion).",
+          "No express mention of sequentially moving the local window across the image to process all pixels, though this is implicit in the disclosure."
+        ],
+        "feedback": [
+          "The claim is well aligned with the core disclosed denoising concept and preserves the central conversion-to-offset-and-compensation flow.",
+          "Consider adding dependent claims for the weighted-average formulation and optional noise-strength parameter if you want closer support to the specific embodiments.",
+          "If edge-aware protection is important, add a separate dependent claim reciting edge information and modulation or exclusion of pixels across edges.",
+          "For better detectability, consider clarifying how the offset values are computed (e.g., as differences between the target color average and other color averages) or how compensation is calculated.",
+          "The claim structure and antecedent basis are generally good; minor tightening could improve clarity by defining 'respective colors present in the color filter array' as a finite set of CFA colors."
+        ]
+      },
+      "utility": 0.8300000000000001,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    },
+    {
+      "iteration": 10,
+      "claim": "1. A method of reducing noise in an input image corresponding to a color filter array of an image sensor, the method comprising:  \nsetting, as a local window among color pixels included in the input image, a target pixel and neighboring pixels adjacent to the target pixel;  \ndetermining color pixel values for the target pixel and each of the neighboring pixels included in the local window;  \ngenerating local color average values by averaging, color by color and separately for each color included in the color filter array, the color pixel values;  \ngenerating offset color pixel values by converting the color pixel values of the target pixel and the neighboring pixels based on the local color average values, wherein the converting maintains an average value for each color of the offset color pixel values to a target color average value corresponding to a color of the target pixel; and  \ngenerating a compensated color pixel value of the target pixel by adjusting the color pixel value of the target pixel based on the offset color pixel values.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.88,
+        "detectability": 0.84,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.18,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "An explicit step of applying the compensated value to produce an output/denoised image pixel or sequentially processing pixels across the image",
+          "Any edge-aware limitation from the alternative embodiment (edge detection/edge information) if that embodiment is intended to be claimed",
+          "Any explicit weighting/averaging mechanism for generating the compensated value, if the claim is intended to match the disclosed weighted-average implementation"
+        ],
+        "feedback": [
+          "The claim captures the core inventive concept well: local window, per-color averaging, cross-color offset conversion, and target-pixel compensation.",
+          "The added phrase 'separately for each color included in the color filter array' is consistent with the disclosure, but it slightly narrows breadth; consider whether it is necessary if 'color by color' is sufficient.",
+          "'Maintains an average value for each color ... to a target color average value' is faithful to the spec, but could be tightened for clarity by saying 'such that each offset-color set has an average equal to the target color average value.'",
+          "If you want stronger alignment with the described embodiments, consider adding that the compensated value may be a weighted average of the offset color pixel values.",
+          "No major antecedent-basis or structural issues are present; the claim is readable and reasonably well-formed as written."
+        ]
+      },
+      "utility": 0.8300000000000001,
+      "accepted": false,
+      "accepted_utility": 0.8700000000000001
+    }
+  ]
+}

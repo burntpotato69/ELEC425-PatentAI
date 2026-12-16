@@ -1,0 +1,488 @@
+{
+  "patent_id": "US12236901B2",
+  "model": "gpt-5.4-mini",
+  "knowledge_graph": {
+    "entities": [
+      "brightness control apparatus",
+      "optical detection circuit",
+      "integrated circuit chip",
+      "display panel",
+      "display region",
+      "bonding region",
+      "border region",
+      "detection transistor unit",
+      "reference transistor unit",
+      "first transistor",
+      "second transistor",
+      "first electrical signal I1",
+      "second electrical signal I2",
+      "input signal S",
+      "first control signal G1",
+      "second control signal G2",
+      "power supply module",
+      "signal collection module",
+      "signal processing module",
+      "signal generation module",
+      "light emitting driving module",
+      "detection module",
+      "control module",
+      "application processor",
+      "first pin P1",
+      "second pin P2",
+      "third pin P3",
+      "fourth pin P4",
+      "fifth pin P5",
+      "first lead-out line",
+      "second lead-out line",
+      "third lead-out line",
+      "fourth lead-out line",
+      "fifth lead-out line",
+      "timing signal wiring region CGOUT",
+      "touch signal wiring region TX/RX",
+      "cutting region",
+      "cutting line",
+      "light to be detected",
+      "brightness detection value L",
+      "electrical signal difference V",
+      "display apparatus",
+      "light emitting device",
+      "touch data packet",
+      "data communication interface",
+      "I2C interface",
+      "SPI interface",
+      "GPIO interface",
+      "ADC",
+      "filter circuit",
+      "first resistance unit R1",
+      "second resistance unit R2",
+      "memory",
+      "processor",
+      "TDDI chip",
+      "DDI chip",
+      "TIC",
+      "Gate IC",
+      "LCD display panel"
+    ],
+    "relationships": [
+      {
+        "source": "brightness control apparatus",
+        "relation": "includes",
+        "target": "optical detection circuit"
+      },
+      {
+        "source": "brightness control apparatus",
+        "relation": "includes",
+        "target": "integrated circuit chip"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "detects",
+        "target": "light to be detected"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "generates",
+        "target": "electrical signal corresponding to light intensity"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "generates",
+        "target": "brightness detection value L"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "adjusts",
+        "target": "display brightness of display panel"
+      },
+      {
+        "source": "display apparatus",
+        "relation": "includes",
+        "target": "display panel"
+      },
+      {
+        "source": "display apparatus",
+        "relation": "includes",
+        "target": "brightness control apparatus"
+      },
+      {
+        "source": "display panel",
+        "relation": "includes",
+        "target": "display region"
+      },
+      {
+        "source": "display panel",
+        "relation": "includes",
+        "target": "bonding region"
+      },
+      {
+        "source": "display panel",
+        "relation": "includes",
+        "target": "border region"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "is arranged in",
+        "target": "border region"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "is in bonding connection with",
+        "target": "bonding region"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "includes",
+        "target": "detection transistor unit"
+      },
+      {
+        "source": "optical detection circuit",
+        "relation": "includes",
+        "target": "reference transistor unit"
+      },
+      {
+        "source": "detection transistor unit",
+        "relation": "includes",
+        "target": "first transistor"
+      },
+      {
+        "source": "reference transistor unit",
+        "relation": "includes",
+        "target": "second transistor"
+      },
+      {
+        "source": "detection transistor unit",
+        "relation": "receives",
+        "target": "first control signal G1"
+      },
+      {
+        "source": "reference transistor unit",
+        "relation": "receives",
+        "target": "second control signal G2"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "provides",
+        "target": "input signal S"
+      },
+      {
+        "source": "detection transistor unit",
+        "relation": "generates",
+        "target": "first electrical signal I1"
+      },
+      {
+        "source": "reference transistor unit",
+        "relation": "generates",
+        "target": "second electrical signal I2"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "collects",
+        "target": "first electrical signal I1"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "collects",
+        "target": "second electrical signal I2"
+      },
+      {
+        "source": "signal processing module",
+        "relation": "generates based on",
+        "target": "electrical signal difference V"
+      },
+      {
+        "source": "signal generation module",
+        "relation": "generates",
+        "target": "first driving signal"
+      },
+      {
+        "source": "light emitting driving module",
+        "relation": "controls",
+        "target": "display brightness of display panel"
+      },
+      {
+        "source": "control module",
+        "relation": "controls connection between",
+        "target": "light emitting driving module"
+      },
+      {
+        "source": "detection module",
+        "relation": "detects",
+        "target": "signal change at application processor output terminal"
+      },
+      {
+        "source": "application processor",
+        "relation": "provides",
+        "target": "second driving signal"
+      },
+      {
+        "source": "light emitting driving module",
+        "relation": "receives",
+        "target": "first driving signal"
+      },
+      {
+        "source": "light emitting driving module",
+        "relation": "receives",
+        "target": "second driving signal"
+      },
+      {
+        "source": "power supply module",
+        "relation": "provides",
+        "target": "input signal S"
+      },
+      {
+        "source": "power supply module",
+        "relation": "provides",
+        "target": "first control signal G1"
+      },
+      {
+        "source": "power supply module",
+        "relation": "provides",
+        "target": "second control signal G2"
+      },
+      {
+        "source": "power supply module",
+        "relation": "connects via",
+        "target": "first pin P1"
+      },
+      {
+        "source": "power supply module",
+        "relation": "connects via",
+        "target": "second pin P2"
+      },
+      {
+        "source": "power supply module",
+        "relation": "connects via",
+        "target": "third pin P3"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "connects via",
+        "target": "fourth pin P4"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "connects via",
+        "target": "fifth pin P5"
+      },
+      {
+        "source": "first pin P1",
+        "relation": "connected to",
+        "target": "first terminal of detection transistor unit"
+      },
+      {
+        "source": "first pin P1",
+        "relation": "connected to",
+        "target": "first terminal of reference transistor unit"
+      },
+      {
+        "source": "second pin P2",
+        "relation": "connected to",
+        "target": "control terminal of detection transistor unit"
+      },
+      {
+        "source": "third pin P3",
+        "relation": "connected to",
+        "target": "control terminal of reference transistor unit"
+      },
+      {
+        "source": "fourth pin P4",
+        "relation": "connected to",
+        "target": "second terminal of detection transistor unit"
+      },
+      {
+        "source": "fifth pin P5",
+        "relation": "connected to",
+        "target": "second terminal of reference transistor unit"
+      },
+      {
+        "source": "signal processing module",
+        "relation": "adds brightness detection value to",
+        "target": "touch data packet"
+      },
+      {
+        "source": "touch data packet",
+        "relation": "transmitted through",
+        "target": "data communication interface"
+      },
+      {
+        "source": "data communication interface",
+        "relation": "includes",
+        "target": "I2C interface"
+      },
+      {
+        "source": "data communication interface",
+        "relation": "includes",
+        "target": "SPI interface"
+      },
+      {
+        "source": "data communication interface",
+        "relation": "includes",
+        "target": "GPIO interface"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "may include",
+        "target": "ADC"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "may include",
+        "target": "filter circuit"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "may include",
+        "target": "first resistance unit R1"
+      },
+      {
+        "source": "signal collection module",
+        "relation": "may include",
+        "target": "second resistance unit R2"
+      },
+      {
+        "source": "signal processing module",
+        "relation": "may be implemented by",
+        "target": "memory"
+      },
+      {
+        "source": "signal processing module",
+        "relation": "may be implemented by",
+        "target": "processor"
+      },
+      {
+        "source": "signal generation module",
+        "relation": "may be implemented by",
+        "target": "memory"
+      },
+      {
+        "source": "signal generation module",
+        "relation": "may be implemented by",
+        "target": "processor"
+      },
+      {
+        "source": "display apparatus",
+        "relation": "may include",
+        "target": "light emitting device"
+      },
+      {
+        "source": "display panel",
+        "relation": "has peripheral region including",
+        "target": "bonding region"
+      },
+      {
+        "source": "display panel",
+        "relation": "has peripheral region including",
+        "target": "border region"
+      },
+      {
+        "source": "bonding region",
+        "relation": "includes",
+        "target": "timing signal wiring region CGOUT"
+      },
+      {
+        "source": "bonding region",
+        "relation": "includes",
+        "target": "touch signal wiring region TX/RX"
+      },
+      {
+        "source": "cutting region",
+        "relation": "includes",
+        "target": "cutting line"
+      },
+      {
+        "source": "cutting line",
+        "relation": "has same shape as",
+        "target": "bonding region"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "may be",
+        "target": "TDDI chip"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "may be",
+        "target": "DDI chip"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "may be",
+        "target": "TIC"
+      },
+      {
+        "source": "integrated circuit chip",
+        "relation": "may be",
+        "target": "Gate IC"
+      },
+      {
+        "source": "display panel",
+        "relation": "may be",
+        "target": "LCD display panel"
+      }
+    ],
+    "inventive_features": [
+      "Using an optical detection circuit formed by at least one transistor on the display panel to detect ambient/light-to-be-detected intensity and generate an electrical signal, instead of a separate optical sensor.",
+      "Generating a brightness detection value in the integrated circuit chip from the electrical signal and using it to control display brightness.",
+      "Arranging the optical detection circuit in the border region of the display panel and bonding the integrated circuit chip in the bonding region.",
+      "Using a detection transistor unit illuminated by the light to be detected and a reference transistor unit shielded from the light to provide comparative sensing.",
+      "Using multiple transistors in the detection and reference units to reduce process-related and impedance-related detection errors.",
+      "Collecting first and second electrical signals during frame synchronization idle time using coordinated square-wave timing signals.",
+      "Optionally integrating manual brightness control and automatic brightness control via a detection module and control module that switch between the application processor and the signal generation module.",
+      "Multiplexing the brightness detection value into a touch data packet for transmission through an existing data communication interface."
+    ],
+    "optional_features": [
+      "The display panel may be an LCD panel.",
+      "The integrated circuit chip may be a TDDI chip, DDI chip, Touch IC, or Gate IC.",
+      "The optical detection circuit may include N first transistors and N second transistors, where N >= 2.",
+      "The first and second transistor units may have substantially the same parameters except illumination.",
+      "The signal collection module may include an analog front end, first/second resistance units, a filter circuit, and an ADC.",
+      "The signal processing module may compute brightness using a quadratic formula L = aV^2 + bV + c.",
+      "The signal generation module may map brightness values to driving signals, including PWM duty cycles.",
+      "The brightness control apparatus may work with an application processor or directly control display brightness without one.",
+      "The light emitting driving module may control a backlight source or other light emitting device.",
+      "The signal processing module may send the brightness detection value to an application processor.",
+      "The brightness detection value may be 2-byte data inserted into a touch data packet, e.g., at the 45th and 46th bytes.",
+      "The timing signal wiring region and touch signal wiring region may be arranged on one or both sides of a central region.",
+      "The bonding region and chip pin region may be arranged symmetrically to reduce wiring conflicts and maintain impedance consistency.",
+      "The display apparatus may be a mobile phone, tablet, television, display, notebook, digital photo frame, or navigator.",
+      "The first, second, and third square-wave timing signals may have synchronized timing, with rising edges before Vporch ends.",
+      "The front/back porch of Vporch may be partitioned so sensing and touch operations share the interval."
+    ]
+  },
+  "baseline_claim": "1. A brightness control method applied to a display panel, the method comprising: detecting, by an optical detection circuit including at least one transistor, a light intensity of light to be detected corresponding to an environment where the display panel is located and generating an electrical signal corresponding to the light intensity of the light to be detected; generating, by an integrated circuit chip connected with the optical detection circuit, a brightness detection value of the light to be detected based on the electrical signal; and adjusting, by the integrated circuit chip, display brightness of the display panel according to the brightness detection value of the light to be detected.",
+  "structured_claim": "1. A method of controlling brightness of a display panel, the method comprising: detecting, by an optical detection circuit arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located and generating, by the optical detection circuit, an electrical signal corresponding to the light intensity of the light to be detected; and generating, by an integrated circuit chip bonded to a bonding region of the display panel and connected with the optical detection circuit, a brightness detection value of the light to be detected based on the electrical signal and adjusting display brightness of the display panel according to the brightness detection value.",
+  "optimized_claim": "1. A method of controlling brightness of a display panel, the method comprising: detecting, by an optical detection circuit arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located and generating, by the optical detection circuit, an electrical signal corresponding to the light intensity of the light to be detected; and generating, by an integrated circuit chip bonded to a bonding region of the display panel and connected with the optical detection circuit, a brightness detection value of the light to be detected based on the electrical signal and adjusting display brightness of the display panel according to the brightness detection value.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "1. A method of controlling brightness of a display panel, the method comprising: detecting, by an optical detection circuit arranged in a border region of the display panel, a light intensity of light to be detected corresponding to an environment where the display panel is located and generating, by the optical detection circuit, an electrical signal corresponding to the light intensity of the light to be detected; and generating, by an integrated circuit chip bonded to a bonding region of the display panel and connected with the optical detection circuit, a brightness detection value of the light to be detected based on the electrical signal and adjusting display brightness of the display panel according to the brightness detection value.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.72,
+        "detectability": 0.88,
+        "fidelity": 0.84,
+        "abstraction_risk": 0.18,
+        "complexity": 0.12,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim omits the disclosed use of a detection transistor unit and a reference transistor unit for differential sensing.",
+          "The claim omits that the optical detection circuit includes at least one transistor.",
+          "The claim omits the disclosed advantage of arranging the optical detection circuit in the border region and the integrated circuit chip in the bonding region, though the location is partially recited.",
+          "The claim omits the signal collection and signal processing details used to derive the brightness detection value from the electrical signal difference.",
+          "The claim omits optional but disclosed multiplexing through touch data packet / data communication interface, if that feature is intended to be protected.",
+          "The claim omits the embodiment where the integrated circuit chip may be a TDDI/DDI/TIC/Gate IC, though this may be unnecessary for a method claim."
+        ],
+        "feedback": [
+          "The claim is concise and generally well-grounded in the disclosure, but it is slightly under-specific relative to the core inventive sensing architecture.",
+          "If broader protection is desired, consider reciting that the optical detection circuit includes at least one transistor, and preferably a detection transistor unit and a reference transistor unit, to better preserve the inventive sensing concept.",
+          "Consider adding that the brightness detection value is generated based on a comparison or difference between signals from illuminated and shielded transistor regions, if that is essential to the invention.",
+          "The current wording is structurally sound; however, you may improve antecedent clarity by separating the two acts more distinctly and tying 'the electrical signal' back to the optical detection circuit with slightly more explicit language.",
+          "If the intended scope includes implementation on a display panel with an existing touch/display driver, you may add an optional dependent claim for the data-packet multiplexing embodiment rather than burdening this independent claim.",
+          "No major unsupported language appears in the claim; the main tradeoff is that it is broad enough to cover a generic ambient-light-to-brightness control method, but not as specific as the disclosure's preferred implementation."
+        ]
+      },
+      "utility": 0.82,
+      "accepted": true
+    }
+  ]
+}

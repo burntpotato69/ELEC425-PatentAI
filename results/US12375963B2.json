@@ -1,0 +1,670 @@
+{
+  "patent_id": "US12375963B2",
+  "model": "gpt-5.4-mini",
+  "iterations": 10,
+  "knowledge_graph": {
+    "entities": [
+      "user equipment (UE)",
+      "network entity",
+      "first UE",
+      "second UE",
+      "beam management report",
+      "situational information",
+      "capability indication",
+      "configuration for a beam management report",
+      "one or more sensors",
+      "data collected at the UE",
+      "reference signals",
+      "synchronization signal blocks (SSBs)",
+      "channel state information reference signals (CSI-RSs)",
+      "beam selection procedure",
+      "beam management",
+      "beam pair",
+      "transmit beam",
+      "receive beam",
+      "beam codebook",
+      "signal reflector",
+      "object detected by the UE",
+      "location of UE",
+      "dimensions of object",
+      "Doppler spread",
+      "confidence bounds",
+      "RACH procedure",
+      "RRC configuration message",
+      "measurement configuration",
+      "report configuration",
+      "TCI framework",
+      "TCI states",
+      "beam report",
+      "periodic SSBs",
+      "active SSBs",
+      "wide beam",
+      "narrow beam",
+      "associated UE",
+      "sensing/perception capability",
+      "camera",
+      "radar",
+      "LiDAR"
+    ],
+    "relationships": [
+      {
+        "source": "UE",
+        "relation": "receives",
+        "target": "configuration for a beam management report"
+      },
+      {
+        "source": "UE",
+        "relation": "collects data at",
+        "target": "one or more sensors"
+      },
+      {
+        "source": "UE",
+        "relation": "generates",
+        "target": "situational information"
+      },
+      {
+        "source": "UE",
+        "relation": "transmits",
+        "target": "beam management report"
+      },
+      {
+        "source": "beam management report",
+        "relation": "includes",
+        "target": "situational information"
+      },
+      {
+        "source": "situational information",
+        "relation": "is based on",
+        "target": "data collected at the UE"
+      },
+      {
+        "source": "UE",
+        "relation": "transmits",
+        "target": "capability indication"
+      },
+      {
+        "source": "capability indication",
+        "relation": "indicates capability of",
+        "target": "collecting data at one or more sensors and generating situational information"
+      },
+      {
+        "source": "network entity",
+        "relation": "receives",
+        "target": "capability indication"
+      },
+      {
+        "source": "network entity",
+        "relation": "transmits",
+        "target": "configuration for a beam management report"
+      },
+      {
+        "source": "network entity",
+        "relation": "receives",
+        "target": "beam management report"
+      },
+      {
+        "source": "UE",
+        "relation": "selects",
+        "target": "one or more beams"
+      },
+      {
+        "source": "one or more beams",
+        "relation": "used to receive",
+        "target": "reference signals"
+      },
+      {
+        "source": "situational information",
+        "relation": "used for",
+        "target": "beam selection procedure"
+      },
+      {
+        "source": "UE",
+        "relation": "performs measurements on",
+        "target": "reference signals"
+      },
+      {
+        "source": "UE",
+        "relation": "skips measurements on",
+        "target": "second subset of reference signals"
+      },
+      {
+        "source": "UE",
+        "relation": "transmits measurements in",
+        "target": "beam management report"
+      },
+      {
+        "source": "measurements",
+        "relation": "include",
+        "target": "reference signal received power measurements"
+      },
+      {
+        "source": "UE",
+        "relation": "identifies",
+        "target": "signal reflector"
+      },
+      {
+        "source": "situational information",
+        "relation": "indicates location of",
+        "target": "signal reflector"
+      },
+      {
+        "source": "network entity",
+        "relation": "selects",
+        "target": "one or more first beams"
+      },
+      {
+        "source": "one or more first beams",
+        "relation": "used to transmit",
+        "target": "one or more first reference signals"
+      },
+      {
+        "source": "network entity",
+        "relation": "transmits",
+        "target": "request for UE to monitor and report measurements"
+      },
+      {
+        "source": "network entity",
+        "relation": "transmits",
+        "target": "indication of one or more first beams"
+      },
+      {
+        "source": "network entity",
+        "relation": "transmits",
+        "target": "one or more first reference signals"
+      },
+      {
+        "source": "UE",
+        "relation": "reports",
+        "target": "one or more measurements on one or more first reference signals"
+      },
+      {
+        "source": "network entity",
+        "relation": "selects beam for communicating with",
+        "target": "first UE"
+      },
+      {
+        "source": "network entity",
+        "relation": "selects",
+        "target": "one or more second beams"
+      },
+      {
+        "source": "one or more second beams",
+        "relation": "used to transmit",
+        "target": "one or more second reference signals"
+      },
+      {
+        "source": "second UE",
+        "relation": "is associated with",
+        "target": "first UE"
+      },
+      {
+        "source": "network entity",
+        "relation": "transmits",
+        "target": "one or more second reference signals"
+      },
+      {
+        "source": "signal reflector",
+        "relation": "reflects",
+        "target": "reference signals to UE"
+      },
+      {
+        "source": "UE",
+        "relation": "communicates with",
+        "target": "network entity using beam pair"
+      },
+      {
+        "source": "beam management report",
+        "relation": "may include",
+        "target": "location of UE"
+      },
+      {
+        "source": "beam management report",
+        "relation": "may include",
+        "target": "dimensions of object"
+      },
+      {
+        "source": "beam management report",
+        "relation": "may include",
+        "target": "Doppler spread"
+      },
+      {
+        "source": "beam management report",
+        "relation": "may include",
+        "target": "confidence bounds"
+      },
+      {
+        "source": "reference signals",
+        "relation": "include",
+        "target": "synchronization signal blocks (SSBs)"
+      },
+      {
+        "source": "reference signals",
+        "relation": "include",
+        "target": "channel state information reference signals (CSI-RSs)"
+      },
+      {
+        "source": "network entity",
+        "relation": "configures",
+        "target": "measurement configuration"
+      },
+      {
+        "source": "network entity",
+        "relation": "configures",
+        "target": "report configuration"
+      },
+      {
+        "source": "network entity",
+        "relation": "configures",
+        "target": "active SSBs"
+      },
+      {
+        "source": "UE",
+        "relation": "uses",
+        "target": "wide beam"
+      },
+      {
+        "source": "UE",
+        "relation": "uses",
+        "target": "narrow beam"
+      },
+      {
+        "source": "UE",
+        "relation": "may include",
+        "target": "camera"
+      },
+      {
+        "source": "UE",
+        "relation": "may include",
+        "target": "radar"
+      },
+      {
+        "source": "UE",
+        "relation": "may include",
+        "target": "LiDAR"
+      }
+    ],
+    "inventive_features": [
+      "Using situational information derived from UE sensor data to aid beam management at the UE and/or network entity",
+      "Configuring a beam management report so the UE reports situational information to the network entity",
+      "Conditioning report configuration on a UE capability indication",
+      "Selecting receive beams at the UE based on situational information to receive reference signals",
+      "Skipping measurement of reference signals based on situational information",
+      "Reporting measurements together with situational information in a beam management report",
+      "Network entity selecting transmit beams for reference signals based on received situational information",
+      "Using situational information to identify a signal reflector and to direct reference signals toward reflected paths",
+      "Using situational information to extend beam management to an associated second UE"
+    ],
+    "optional_features": [
+      "Sensors may include cameras, radar, LiDAR, or other sensors",
+      "Situational information may include UE location, object dimensions, Doppler spread, and/or confidence bounds",
+      "Reference signals may include SSBs or CSI-RSs",
+      "Measurements may include RSRP",
+      "Beam management may occur during initial acquisition, RACH, or connected mode",
+      "Network entity may transmit a request for the UE to monitor and report measurements",
+      "Network entity may indicate selected beams through TCI states or a TCI framework",
+      "UE may select beams based on promising directions or likely high signal quality",
+      "Signal reflector may be identified from collected sensor data, measurements, or a beam codebook",
+      "Reference signals may be aperiodic or semi-persistent",
+      "Associated second UE may be linked by spatial proximity or be in the same vehicle",
+      "Beam selection may involve wide beams and narrow beams at different beam levels"
+    ]
+  },
+  "baseline_claim": "1. A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; collecting data at one or more sensors at the UE based at least in part on the configuration for the beam management report; and transmitting the beam management report comprising the situational information to the network entity, wherein the situational information is based at least in part on the collected data.",
+  "structured_claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; collecting data at one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; and transmitting the beam management report including the situational information to the network entity.",
+  "optimized_claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; collecting data at one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; and transmitting the beam management report including the situational information to the network entity.",
+  "optimization_history": [
+    {
+      "iteration": 0,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; collecting data at one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; and transmitting the beam management report including the situational information to the network entity.",
+      "scores": {
+        "breadth": 0.9,
+        "novelty": 0.95,
+        "detectability": 0.75,
+        "fidelity": 0.9,
+        "abstraction_risk": 0.15,
+        "complexity": 0.1,
+        "unsupported_features": [],
+        "missing_features": [
+          "An explicit capability indication from the UE to the network entity conditioning the report configuration",
+          "Any beam-management use of the situational information, such as selecting receive beams or skipping measurements",
+          "Any reporting of measurements together with the situational information",
+          "Any signal-reflector/object-specific use cases or directing reference signals toward reflected paths",
+          "Any network-entity-side use of the situational information, including beam selection or configuration of reference signals",
+          "Any recitation that the situational information is based on sensor data at the UE in the claim language itself beyond the generic 'based on the collected data' phrasing"
+        ],
+        "feedback": [
+          "The claim is clean and reasonably faithful to the core disclosure, but it captures only the UE-side reporting skeleton.",
+          "If you want stronger preservation of the inventive concept, add the optional capability-indication precondition and at least one beam-management action driven by the situational information.",
+          "Consider adding that the situational information is generated by the UE from sensor data and may be used to select receive beams or skip measuring some reference signals.",
+          "If network-entity-side scope is desired, add a companion step for the network entity using the reported situational information to select transmit beams or configure reference signals.",
+          "The current claim is easy to verify at a high level, but detectability would improve if the claim tied the report to concrete observable payload elements, such as measurements or reflector/location data."
+        ]
+      },
+      "utility": 0.875,
+      "accepted": true,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 1,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; based at least in part on the indication of the configuration for the beam management report, transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; and transmitting the beam management report including the situational information to the network entity, wherein the beam management report further includes one or more measurements performed by the UE on one or more reference signals received from the network entity, and wherein the situational information is usable by the UE to select one or more beams for receiving the one or more reference signals or to skip performing one or more measurements on a subset of the one or more reference signals.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.64,
+        "detectability": 0.78,
+        "fidelity": 0.76,
+        "abstraction_risk": 0.22,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "The claim does not explicitly recite that the network entity may condition the report configuration on the capability indication.",
+          "The claim does not expressly state that the UE\u2019s situational information is used to perform both beam selection and measurement skipping; it only states one or the other.",
+          "The claim does not explicitly identify the reference signals as SSBs or CSI-RSs.",
+          "The claim does not recite the optional reflector-identification path or beam-reflector-based refinement.",
+          "The claim does not mention that the beam management report may include specific situational information types such as UE location, object dimensions, Doppler spread, or confidence bounds.",
+          "The claim does not recite that the report configuration is a measurement/report configuration signaled via RRC or that the network entity requests monitoring/reporting of measurements."
+        ],
+        "feedback": [
+          "Move the capability indication before or separately from the report configuration if the intent is to preserve the disclosed conditioning flow; the current wording ties capability transmission to the configuration receipt, which is less faithful to the disclosed sequencing.",
+          "Consider splitting the final functional clause into separate dependent alternatives: one for beam selection based on situational information and one for skipping measurements based on situational information. This would improve clarity and antecedent structure.",
+          "If broader protection is desired, add that the reference signals may comprise SSBs or CSI-RSs and that the situational information may include at least one of UE location, object dimensions, Doppler spread, or confidence bounds.",
+          "If you want better alignment with the core invention, add the network-entity side counterpart: receiving the capability indication and then transmitting the beam management report configuration based on that indication.",
+          "To improve detectability and claim clarity, specify the subset of reference signals and the measurement type (e.g., RSRP) rather than leaving them generic.",
+          "The phrase 'usable by the UE to select one or more beams ... or to skip' is somewhat result-oriented; consider recasting it as an active step performed by the UE in response to the situational information."
+        ]
+      },
+      "utility": 0.7233333333333333,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 2,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information, wherein receiving the indication of the configuration for the beam management report is based at least in part on transmitting the capability indication; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information, the one or more reference signals being for beam management; performing one or more measurements on a first subset of the one or more reference signals received from the network entity based on the situational information; skipping performing one or more measurements on a second subset of the one or more reference signals received from the network entity based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements performed on the first subset of the one or more reference signals to the network entity.",
+      "scores": {
+        "breadth": 0.94,
+        "novelty": 0.96,
+        "detectability": 0.8,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.1,
+        "complexity": 0.28,
+        "unsupported_features": [
+          "No explicit requirement that the situational information be derived from specific sensor types such as camera, radar, or LiDAR",
+          "No explicit limitation that the one or more reference signals are SSBs or CSI-RSs",
+          "No explicit limitation that the measurements are RSRP measurements",
+          "No explicit requirement that the UE identifies a signal reflector",
+          "No explicit requirement that the network entity uses the situational information to select transmit beams or configure TCI states",
+          "No explicit limitation to a RACH procedure or connected-mode measurement/report configuration"
+        ],
+        "missing_features": [
+          "Capability indication as a prerequisite for the report configuration is present, but the claim omits the network-entity-side conditional configuration language and any explicit network-side receipt/processing step",
+          "No explicit network-entity use of the reported situational information to select beams or refine beam management",
+          "No explicit association with a second UE based on the situational information",
+          "No explicit optional examples of situational information such as UE location, object dimensions, Doppler spread, or confidence bounds"
+        ],
+        "feedback": [
+          "The claim is strong and closely tracks the disclosed UE-side core flow: capability indication, sensor data collection, situational information generation, beam selection, selective measurement, and reporting.",
+          "To improve formulation fidelity, consider separating the capability indication and report configuration steps more clearly, and use consistent antecedent basis for 'the one or more reference signals' and 'the first subset/second subset.'",
+          "If broader protection is desired, consider adding dependent claims for SSBs/CSI-RSs, RSRP, reflector identification, and network-side beam selection/TCI actions rather than packing them into the independent claim.",
+          "The claim is reasonably detectable because most steps are observable through signaling and report content, but internal 'generating' and 'selecting' steps remain partially inferential unless tied to explicit report fields or signaling artifacts.",
+          "Complexity is moderate due to the long chained method and multiple conditional sub-operations; consider splitting into a base method claim and dependent claims for measurement skipping and report content."
+        ]
+      },
+      "utility": 0.8500000000000001,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 3,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information, wherein receiving the indication of the configuration for the beam management report is based on transmitting the capability indication; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information, the one or more reference signals being for beam management; performing one or more measurements on a first subset of the one or more reference signals based on the situational information and skipping performing one or more measurements on a second subset of the one or more reference signals based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements performed on the first subset of the one or more reference signals to the network entity.",
+      "scores": {
+        "breadth": 0.58,
+        "novelty": 0.92,
+        "detectability": 0.72,
+        "fidelity": 0.88,
+        "abstraction_risk": 0.14,
+        "complexity": 0.18,
+        "unsupported_features": [
+          "None material relative to the disclosure; all recited operations are supported at a high level by the specification.",
+          "The phrase 'one or more beams for receiving one or more reference signals' is supported, but the claim does not specify the optional beam levels (e.g., L1/L2/L3) or the types of beams (wide/narrow), which are optional rather than required."
+        ],
+        "missing_features": [
+          "Optional but disclosed: the capability indication being transmitted before receipt of the report configuration may be stated more explicitly as a precondition flow.",
+          "Optional but disclosed: the reference signals may be specified as SSBs and/or CSI-RSs.",
+          "Optional but disclosed: the beam management report may include RSRP measurements.",
+          "Optional but disclosed: the situational information may include UE location, object dimensions, Doppler spread, confidence bounds, or a detected signal reflector location.",
+          "Optional but disclosed: the network entity may use the situational information to configure downstream beams/measurements or TCI states; this is outside the present claim scope.",
+          "Optional but disclosed: the claim does not mention a request from the network entity for the UE to monitor and report measurements."
+        ],
+        "feedback": [
+          "The claim is well aligned with the core inventive concept: UE sensing/perception data is used to generate situational information that shapes beam management and reporting.",
+          "Consider reciting the reference-signal type (SSB, CSI-RS, or both) if you want to better anchor the beam-management context and improve detectability.",
+          "If you want tighter support to the disclosure, add that the network entity's report configuration is based at least in part on the capability indication.",
+          "To improve antecedent clarity, keep 'the one or more reference signals' consistent throughout and consider explicitly defining the first/second subsets as subsets of the same configured reference-signal set.",
+          "If broader coverage is desired, remove or generalize the capability-indication prerequisite, since it is disclosed as optional in the specification rather than essential to every embodiment.",
+          "If stronger patent-style structure is desired, consider separating the UE-side sensing/reporting steps from the beam-selection/measurement steps into dependent claims or separate alternatives to reduce claim density."
+        ]
+      },
+      "utility": 0.7966666666666665,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 4,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors at the UE and generating the situational information, wherein receiving the indication of the configuration for the beam management report is based at least in part on transmitting the capability indication; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information; performing one or more measurements on a first subset of the one or more reference signals received from the network entity based on the situational information and skipping performing one or more measurements on a second subset of the one or more reference signals received from the network entity based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements to the network entity.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.94,
+        "detectability": 0.86,
+        "fidelity": 0.79,
+        "abstraction_risk": 0.18,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "No explicit step for selecting a beam pair or serving beam for communication with the network entity after measurement/reporting.",
+          "No explicit identification of a signal reflector or use of reflector location to guide beam selection, though this is a disclosed core refinement example.",
+          "No explicit recitation that the reference signals may be SSBs or CSI-RSs, or that measurements may be RSRP.",
+          "No explicit network-entity-side use of the reported situational information to select transmit beams or configure reference signals."
+        ],
+        "feedback": [
+          "The claim is well aligned with the disclosed UE-side core flow: capability indication, report configuration, sensor data collection, situational-information generation, beam selection, selective measurement, and reporting.",
+          "Consider adding an express limitation that the one or more reference signals comprise SSBs or CSI-RSs, and optionally that the measurements comprise RSRP, to better anchor the claim in the disclosure.",
+          "If you want to capture a stronger core embodiment, add reflector identification or another perception-derived feature used to refine the selected beams.",
+          "The phrase 'collecting data ... based on the configuration for the beam management report' is acceptable, but you could tighten it to 'in response to receiving the configuration' for cleaner causal ordering.",
+          "If network-side symmetry is desired, add a corresponding step that the network entity uses the situational information to select transmit beams or configure reference signals for the UE or an associated second UE.",
+          "The claim structure is generally sound; only minor polishing is needed for antecedent basis and to reduce broad result-oriented phrasing around 'situational information.'"
+        ]
+      },
+      "utility": 0.7983333333333333,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 5,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information, wherein the indication of the configuration for the beam management report is based on the capability indication; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information, the one or more reference signals being for beam management; performing one or more measurements on a first subset of the one or more reference signals based on the situational information and skipping performing one or more measurements on a second subset of the one or more reference signals based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements to the network entity.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.95,
+        "detectability": 0.78,
+        "fidelity": 0.68,
+        "abstraction_risk": 0.12,
+        "complexity": 0.22,
+        "unsupported_features": [
+          "The claim requires 'generating the situational information' as a distinct step, which is supported in the disclosure but is not always expressly recited in the core method examples as a standalone step in every embodiment.",
+          "The claim bundles both situational-information reporting and beam-selection/measurement-skipping into one UE-side claim; the disclosure supports these as separate optional/alternative examples, but not necessarily as a mandatory combined sequence in every embodiment."
+        ],
+        "missing_features": [
+          "No explicit step that the network entity uses the capability indication as a basis for transmitting the configuration (the claim includes this, but the disclosure often frames it as 'may' or optional).",
+          "No explicit recitation that the one or more reference signals are SSBs or CSI-RSs, which are core disclosed examples.",
+          "No explicit recitation that the measurements are RSRP measurements, a common disclosed measurement type.",
+          "No explicit recitation that the UE may identify a signal reflector or that situational information can indicate reflector location, which is a notable disclosed beam-reflection use case.",
+          "No explicit mention that the report may be triggered in connected mode / RRC configuration context, which is part of the disclosed implementation context."
+        ],
+        "feedback": [
+          "Good overall alignment with the disclosed UE-side inventive concept: capability indication, sensor-based situational information, and use of that information for beam selection and reporting.",
+          "To improve formulation fidelity, consider separating the capability-indication dependency into an explicit optional dependent claim if you want the broader core method to stand on its own.",
+          "If broader scope is desired, consider softening or making optional the 'selecting beams' and 'skipping performing measurements' limitations, because the disclosure treats them as examples rather than universal requirements.",
+          "If stronger novelty preservation is desired, add one of the more distinctive disclosed features such as reflector identification, reflector-directed reference signals, or reporting RSRP measurements.",
+          "For clearer claim structure, consider placing 'generating the situational information' before 'transmitting the beam management report' and using consistent antecedent wording for 'the one or more reference signals' and 'the beam management report'."
+        ]
+      },
+      "utility": 0.7983333333333335,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 6,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report, wherein receiving the indication of the configuration for the beam management report is based on the UE transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information; performing one or more measurements on a first subset of the one or more reference signals received from the network entity based on the situational information and skipping performing one or more measurements on a second subset of the one or more reference signals received from the network entity based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements to the network entity.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.97,
+        "detectability": 0.82,
+        "fidelity": 0.74,
+        "abstraction_risk": 0.12,
+        "complexity": 0.28,
+        "unsupported_features": [],
+        "missing_features": [
+          "A dependent-style limitation or alternative embodiment covering identification of a signal reflector from sensor data, measurements, or a beam codebook, and using that reflector location in the report",
+          "A dependent-style limitation covering receiving one or more reference signals reflected by the signal reflector and reporting subsequent measurements",
+          "A dependent-style limitation covering the network entity using the received situational information to select transmit beams / reference signals",
+          "A dependent-style limitation covering the network entity extending the same technique to an associated second UE",
+          "Explicit support for example situational-information content such as UE location, object dimensions, Doppler spread, or confidence bounds",
+          "Explicit mention that the one or more reference signals may be SSBs or CSI-RSs",
+          "Explicit mention that the measurements may be RSRP measurements",
+          "Explicit mention that the beam management report may be a connected-mode or configured report tied to RRC/report configuration terminology"
+        ],
+        "feedback": [
+          "The claim captures the core UE-side invention well: capability indication, report configuration, sensor data collection, situational information generation, beam selection, selective measurement, and reporting.",
+          "To improve formulation fidelity, consider breaking the final reporting clause into separate reporting of situational information and measurements, because the disclosure often treats these as related but distinct report contents.",
+          "If you want broader support and cleaner dependency structure, move some of the optional subfeatures (signal reflector, RSRP, SSB/CSI-RS, associated UE) into dependent claims rather than the independent claim.",
+          "The phrase 'based on the UE transmitting ... a capability indication' is supported, but could be tightened for grammar and antecedent clarity by using 'based at least in part on' and consistent 'the UE' references.",
+          "If detectability is important, specifying the type of reference signals or measurements would make enforcement easier, but it would narrow the claim."
+        ]
+      },
+      "utility": 0.8183333333333332,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 7,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: transmitting, to a network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating situational information; receiving, from the network entity based on the capability indication, an indication of a configuration for a beam management report indicating that the UE is to transmit the situational information to the network entity in the beam management report; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information; receiving the one or more reference signals from the network entity using the one or more beams; performing one or more measurements on a first subset of the one or more reference signals based on the situational information while skipping performing one or more measurements on a second subset of the one or more reference signals based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements to the network entity.",
+      "scores": {
+        "breadth": 0.92,
+        "novelty": 0.97,
+        "detectability": 0.82,
+        "fidelity": 0.78,
+        "abstraction_risk": 0.12,
+        "complexity": 0.22,
+        "unsupported_features": [],
+        "missing_features": [
+          "No explicit recitation that the one or more reference signals are for beam management, such as SSBs or CSI-RSs, though that is implied",
+          "No explicit mention that the measurement type may be RSRP, which is a disclosed common example",
+          "No explicit step for identifying a signal reflector or using reflected paths, which is a core optional inventive feature",
+          "No explicit support for reporting a capability indication from the UE as enabling the report configuration, beyond the stated causation"
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the disclosed UE-side embodiment and preserves the main inventive flow.",
+          "To improve fidelity, consider using the disclosure's terminology more closely, e.g., 'report configuration' and 'based at least in part on' instead of repeated plain 'based on'.",
+          "If broader coverage is desired, add explicit language that the reference signals are for beam management and may include SSBs or CSI-RSs.",
+          "If you want stronger support for the measurement-skipping feature, specify an example measurement such as RSRP and/or indicate that the skipped subset is identified as unlikely to yield high signal quality.",
+          "Consider adding the reflector/reflected-path aspect only if that feature is intended to be part of the independent claim; otherwise it can remain in a dependent claim.",
+          "The antecedent basis and sequence are mostly good, though the long chain of 'based on' clauses could be tightened for readability and claim robustness."
+        ]
+      },
+      "utility": 0.8583333333333334,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 8,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information, wherein receiving the indication of the configuration for the beam management report is based at least in part on transmitting the capability indication; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information; receiving the one or more reference signals from the network entity using the one or more beams; performing one or more measurements on a first subset of the one or more reference signals based on the situational information while skipping performing one or more measurements on a second subset of the one or more reference signals based on the situational information; and transmitting the beam management report including the situational information and the one or more measurements to the network entity.",
+      "scores": {
+        "breadth": 0.78,
+        "novelty": 0.96,
+        "detectability": 0.82,
+        "fidelity": 0.79,
+        "abstraction_risk": 0.12,
+        "complexity": 0.22,
+        "unsupported_features": [
+          "None of the added claim limitations are clearly unsupported by the disclosure; they are all described as variations or examples in the specification."
+        ],
+        "missing_features": [
+          "The claim omits optional but disclosed refinements such as identifying a signal reflector and using that to direct/refine beams.",
+          "The claim omits the explicit possibility that the reference signals include SSBs or CSI-RSs.",
+          "The claim omits the disclosed measurement type example (RSRP).",
+          "The claim omits the network-entity-side reciprocal features: selecting transmit beams, transmitting requests/TCI states, and using the situational information for a second associated UE."
+        ],
+        "feedback": [
+          "The claim is generally well aligned with the core disclosed UE-side invention and captures the main end-to-end flow: capability indication, report configuration, sensor data collection, situational information generation, beam selection, selective measurement, and reporting.",
+          "Consider tightening antecedent basis and terminology by using a single term consistently for the report (e.g., 'beam management report') and for the signals ('reference signals').",
+          "'Receiving the one or more reference signals ... using the one or more beams' is structurally fine, but you may improve clarity by stating that the beams are receive beams.",
+          "The 'while skipping' clause is understandable, but could be simplified to improve readability, e.g., 'performing measurements on a first subset ... and skipping measurements on a second subset ... based on the situational information.'",
+          "If stronger alignment to the disclosure is desired, add that the measurements may comprise RSRP and/or that the reference signals may comprise SSBs or CSI-RSs.",
+          "If you want to preserve more of the disclosed inventive concept, consider adding an optional reflector-identification limitation or a clause allowing the situational information to include UE location, object dimensions, Doppler spread, or confidence bounds."
+        ]
+      },
+      "utility": 0.8350000000000001,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 9,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report, the indication of the configuration being based on a capability indication previously transmitted by the UE to the network entity and indicating that the UE is capable of collecting data at one or more sensors and generating the situational information; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based on the situational information; performing one or more measurements on a first subset of the one or more reference signals received from the network entity based on the situational information and skipping performing one or more measurements on a second subset of the one or more reference signals received from the network entity based on the situational information; and transmitting the beam management report to the network entity, the beam management report including the situational information and the one or more measurements performed on the first subset of the one or more reference signals.",
+      "scores": {
+        "breadth": 0.72,
+        "novelty": 0.91,
+        "detectability": 0.74,
+        "fidelity": 0.8,
+        "abstraction_risk": 0.12,
+        "complexity": 0.18,
+        "unsupported_features": [
+          "the indication of the configuration being based on a capability indication previously transmitted by the UE to the network entity"
+        ],
+        "missing_features": [
+          "explicitly reciting that the beam management report is used for beam management at the network entity as well as the UE",
+          "explicitly stating that the one or more reference signals may include SSBs or CSI-RSs",
+          "explicitly reciting that the measurements may include RSRP",
+          "explicitly reciting that the UE may identify a signal reflector based on sensor data, measurements, or a beam codebook",
+          "explicitly reciting that the report configuration is received from the network entity after the capability indication"
+        ],
+        "feedback": [
+          "The claim is well aligned with the disclosed UE-side core flow: capability indication, report configuration, sensor data collection, situational information generation, beam selection, selective measurement, and reporting.",
+          "Consider replacing 'the indication of the configuration being based on a capability indication previously transmitted by the UE' with a cleaner causal clause such as 'wherein the UE previously transmitted a capability indication ... and wherein the network entity transmits the configuration based on the capability indication.'",
+          "If broader coverage is desired, remove or generalize the 'first subset/second subset' and 'selecting one or more beams' details only if they are not essential to the inventive point; otherwise keep them for fidelity.",
+          "For stronger claim clarity, define whether the situational information is included as part of the beam management report together with the measurements or separately within the same report payload.",
+          "If detectability is important for enforcement, consider specifying the type of reference signals or measurements (e.g., SSBs, CSI-RSs, RSRP) because those are more observable than generic 'reference signals' and 'measurements.'",
+          "The current wording is somewhat long but still reasonably structured; splitting into two independent claims or moving some details to dependent claims could improve readability and prosecution flexibility."
+        ]
+      },
+      "utility": 0.8116666666666666,
+      "accepted": false,
+      "accepted_utility": 0.875
+    },
+    {
+      "iteration": 10,
+      "claim": "A method for wireless communication at a user equipment (UE), comprising: receiving, from a network entity, an indication of a configuration for a beam management report indicating that the UE is to transmit situational information to the network entity in the beam management report; transmitting, to the network entity, a capability indication indicating that the UE is capable of collecting data at one or more sensors and generating the situational information, wherein receiving the indication of the configuration for the beam management report is based at least in part on transmitting the capability indication; collecting data at the one or more sensors at the UE based on the configuration for the beam management report; generating the situational information based on the collected data; selecting one or more beams for receiving one or more reference signals from the network entity based at least in part on the situational information; performing one or more measurements on a first subset of the one or more reference signals received from the network entity based at least in part on the situational information while skipping performing one or more measurements on a second subset of the one or more reference signals received from the network entity based at least in part on the situational information; and transmitting the beam management report including the situational information and the one or more measurements to the network entity.",
+      "scores": {
+        "breadth": 0.88,
+        "novelty": 0.97,
+        "detectability": 0.84,
+        "fidelity": 0.92,
+        "abstraction_risk": 0.08,
+        "complexity": 0.34,
+        "unsupported_features": [],
+        "missing_features": [
+          "Explicitly reciting that the one or more reference signals are for beam management (though implied by context)",
+          "Optional but disclosed detail that the measurements include reference signal received power (RSRP)",
+          "Optional but disclosed detail that the beam management report may be conditioned on the capability indication rather than merely contemporaneous with it"
+        ],
+        "feedback": [
+          "The claim tracks the disclosed UE-side core well: capability indication, report configuration, sensor data collection, generation of situational information, beam selection, selective measurement, and reporting both situational information and measurements.",
+          "To improve formulation fidelity, consider moving the capability-indication step before or alongside receipt of the report configuration in a more explicit causal sequence, matching the disclosure more closely.",
+          "If broader support is desired, add that the reference signals are for beam management and optionally identify them as SSBs or CSI-RSs.",
+          "If detectability matters, consider specifying the measurement type (e.g., RSRP) and, if relevant, the report as an RRC/report-configuration-based beam management report.",
+          "The claim is reasonably concise and not overly abstract, but the 'based at least in part on' language is repeated multiple times; tightening this could reduce complexity without losing scope."
+        ]
+      },
+      "utility": 0.8650000000000001,
+      "accepted": false,
+      "accepted_utility": 0.875
+    }
+  ]
+}
